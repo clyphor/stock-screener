@@ -1,0 +1,4849 @@
+05:30:34 [US] universe: 503 tickers from Wikipedia
+05:31:06 retrying 3 tickers in 5s…
+05:31:12 retrying 3 tickers in 10s…
+05:31:22 retrying 3 tickers in 15s…
+05:31:37 WARNING no price data for: FDXF, HONA, VYLR
+05:33:13 [US] news: 499/500 stocks have headlines, 6801 total
+05:33:25 [US] financial health: 49 refreshed, 451 from cache
+05:33:25 fundamentals filled from statements: {'returnOnEquity': 5, 'debtToEquity': 23, 'freeCashflow': 34, 'revenueGrowth': 1, 'profitMargins': 1, 'dividendYield': 1, 'payoutRatio': 1}
+05:33:26 [US] price check vs Massive on 2026-12-10: 500 agree, 0 corrected, 0 filled
+05:33:26 [US] 500 stocks, 1506 days
+05:33:30 AI: Claude unavailable for this run (400) — trying the next provider. {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Bi
+05:33:30 AI: Claude unavailable for this run (400) — trying the next provider. {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Bi
+05:33:30 AI: Claude unavailable for this run (400) — trying the next provider. {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Bi
+05:33:30 AI: Claude unavailable for this run (400) — trying the next provider. {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Bi
+05:33:30 AI: Claude unavailable for this run (400) — trying the next provider. {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Bi
+05:33:30 AI: Claude unavailable for this run (400) — trying the next provider. {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Bi
+05:33:30 AI: Claude unavailable for this run (400) — trying the next provider. {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Bi
+05:33:30 AI: Claude unavailable for this run (400) — trying the next provider. {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Bi
+05:44:03 WARNING Claude batch failed, using rules for it: Expecting value: line 12 column 29 (char 341)
+05:45:11 [US] AI analyst found 5 events
+05:45:11 [US] macro: 2608 sector/theme headlines, scored by claude
+05:46:52 exchange rates up to 2026-12-11: AUD 1.5403 PKR 276.09 per USD
+05:47:13 members-only: uploaded 1 market lists and 498 stock pages
+05:47:13 {
+ "US": {
+  "test_from": "2026-05-13",
+  "ic_mean": -0.028,
+  "ic_positive_days": 0.48,
+  "top_minus_bottom": -0.0101,
+  "top_hit_rate": 0.5,
+  "as_of": "2026-12-10",
+  "universe": 503,
+  "left_out": [
+   {
+    "t": "GOOG",
+    "name": "Alphabet Inc. (Class C)",
+    "why": "not enough price history to score yet"
+   },
+   {
+    "t": "FDXF",
+    "name": "FedEx Freight",
+    "why": "no price data from Yahoo this run"
+   },
+   {
+    "t": "FOXA",
+    "name": "Fox Corporation (Class A)",
+    "why": "not enough price history to score yet"
+   },
+   {
+    "t": "HONA",
+    "name": "Honeywell Aerospace",
+    "why": "no price data from Yahoo this run"
+   },
+   {
+    "t": "NWS",
+    "name": "News Corp (Class B)",
+    "why": "not enough price history to score yet"
+   },
+   {
+    "t": "VYLR",
+    "name": "Vylor",
+    "why": "no price data from Yahoo this run"
+   }
+  ],
+  "news_method": "claude",
+  "screened": 500,
+  "news_coverage": 1.0,
+  "ai_used": {
+   "Gemini (gemini-flash-latest)": 2,
+   "Gemini (gemini-flash-lite-latest)": 91
+  },
+  "ai_scoring": "on",
+  "currency": "USD",
+  "index_name": "SPY",
+  "kind": "stock",
+  "price_date": "2026-12-10",
+  "model_used": false,
+  "weights": {
+   "ml": 0.1,
+   "fundamental": 0.45,
+   "news": 0.17,
+   "peers": 0.1,
+   "macro": 0.18
+  },
+  "track_n": 75,
+  "track": {
+   "BUY": {
+    "n": 75,
+    "avg_excess": 0.0136,
+    "win_rate": 0.56
+   },
+   "SELL": {
+    "n": 45,
+    "avg_excess": 0.0349,
+    "win_rate": 0.38
+   },
+   "AVOID": {
+    "n": 657,
+    "avg_excess": 0.0413,
+    "win_rate": 0.33
+   },
+   "SHORT BUY": {
+    "n": 168,
+    "avg_excess": -0.0364,
+    "win_rate": 0.62
+   },
+   "LONG BUY": {
+    "n": 92,
+    "avg_excess": -0.0095,
+    "win_rate": 0.51
+   }
+  },
+  "track_avg_excess": 0.0136,
+  "track_win_rate": 0.56,
+  "track_open": 1115,
+  "perf": {
+   "index": {
+    "1D": -0.0293,
+    "1W": -0.0483,
+    "1M": -0.0619,
+    "3M": -0.0773,
+    "YTD": 0.0397,
+    "1Y": 0.0411,
+    "5Y": 0.6444
+   },
+   "sectors": [
+    {
+     "name": "Energy",
+     "n": 21,
+     "ret": {
+      "1D": -0.0157,
+      "1W": -0.0152,
+      "1M": -0.0068,
+      "3M": -0.0422,
+      "YTD": 0.452,
+      "1Y": 0.4304,
+      "5Y": 2.0083
+     },
+     "score": 68.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 9,
+      "AVOID": 4,
+      "SELL": 0
+     }
+    },
+    {
+     "name": "Consumer Defensive",
+     "n": 31,
+     "ret": {
+      "1D": -0.0153,
+      "1W": -0.0165,
+      "1M": -0.0084,
+      "3M": 0.1173,
+      "YTD": 0.2063,
+      "1Y": 0.206,
+      "5Y": 1.0295
+     },
+     "score": 51.7,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 7,
+      "SELL": 1
+     }
+    },
+    {
+     "name": "Communication Services",
+     "n": 19,
+     "ret": {
+      "1D": -0.0215,
+      "1W": -0.0214,
+      "1M": -0.0167,
+      "3M": -0.0971,
+      "YTD": -0.0862,
+      "1Y": -0.0848,
+      "5Y": 0.9133
+     },
+     "score": 52.5,
+     "labels": {
+      "BUY": 1,
+      "WATCH": 3,
+      "AVOID": 6,
+      "SELL": 0
+     }
+    },
+    {
+     "name": "Utilities",
+     "n": 30,
+     "ret": {
+      "1D": -0.0188,
+      "1W": -0.0385,
+      "1M": -0.0178,
+      "3M": 0.0247,
+      "YTD": 0.0482,
+      "1Y": 0.057,
+      "5Y": 0.7269
+     },
+     "score": 50.4,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 2,
+      "AVOID": 4,
+      "SELL": 0
+     }
+    },
+    {
+     "name": "Real Estate",
+     "n": 30,
+     "ret": {
+      "1D": -0.0186,
+      "1W": -0.0121,
+      "1M": -0.0264,
+      "3M": 0.0151,
+      "YTD": 0.1525,
+      "1Y": 0.1548,
+      "5Y": 0.5365
+     },
+     "score": 47.9,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 8,
+      "SELL": 1
+     }
+    },
+    {
+     "name": "Industrials",
+     "n": 74,
+     "ret": {
+      "1D": -0.0366,
+      "1W": -0.0554,
+      "1M": -0.0335,
+      "3M": -0.0314,
+      "YTD": 0.1229,
+      "1Y": 0.1381,
+      "5Y": 1.6024
+     },
+     "score": 46.8,
+     "labels": {
+      "BUY": 1,
+      "WATCH": 10,
+      "AVOID": 11,
+      "SELL": 0
+     }
+    },
+    {
+     "name": "Healthcare",
+     "n": 59,
+     "ret": {
+      "1D": -0.0224,
+      "1W": -0.0151,
+      "1M": -0.0462,
+      "3M": 0.1104,
+      "YTD": 0.3103,
+      "1Y": 0.3664,
+      "5Y": 1.5259
+     },
+     "score": 58.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 6,
+      "AVOID": 15,
+      "SELL": 0
+     }
+    },
+    {
+     "name": "Basic Materials",
+     "n": 19,
+     "ret": {
+      "1D": -0.039,
+      "1W": -0.0459,
+      "1M": -0.0526,
+      "3M": -0.0012,
+      "YTD": 0.1385,
+      "1Y": 0.1994,
+      "5Y": 0.6619
+     },
+     "score": 48.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 6,
+      "SELL": 0
+     }
+    },
+    {
+     "name": "Financial Services",
+     "n": 72,
+     "ret": {
+      "1D": -0.027,
+      "1W": -0.0321,
+      "1M": -0.0556,
+      "3M": -0.014,
+      "YTD": 0.0378,
+      "1Y": 0.0753,
+      "5Y": 0.9001
+     },
+     "score": 45.6,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 3,
+      "AVOID": 18,
+      "SELL": 2
+     }
+    },
+    {
+     "name": "Consumer Cyclical",
+     "n": 55,
+     "ret": {
+      "1D": -0.0211,
+      "1W": -0.0575,
+      "1M": -0.0611,
+      "3M": 0.0089,
+      "YTD": 0.0013,
+      "1Y": 0.0186,
+      "5Y": 0.4074
+     },
+     "score": 44.7,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 2,
+      "AVOID": 14,
+      "SELL": 3
+     }
+    },
+    {
+     "name": "Technology",
+     "n": 87,
+     "ret": {
+      "1D": -0.0375,
+      "1W": -0.0706,
+      "1M": -0.0813,
+      "3M": -0.1276,
+      "YTD": 0.1959,
+      "1Y": 0.1737,
+      "5Y": 2.1372
+     },
+     "score": 50.2,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 8,
+      "AVOID": 20,
+      "SELL": 1
+     }
+    }
+   ],
+   "industries": [
+    {
+     "name": "Communication Equipment",
+     "n": 6,
+     "ret": {
+      "1D": -0.0418,
+      "1W": 0.0121,
+      "1M": 0.1046,
+      "3M": -0.0234,
+      "YTD": 0.5141,
+      "1Y": 0.4904,
+      "5Y": 1.7621
+     },
+     "score": 51.1,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 2,
+      "SELL": 0
+     },
+     "sector": "Technology"
+    },
+    {
+     "name": "Advertising Agencies",
+     "n": 2,
+     "ret": {
+      "1D": -0.0019,
+      "1W": 0.0791,
+      "1M": 0.0973,
+      "3M": 0.3268,
+      "YTD": -0.2727,
+      "1Y": -0.292,
+      "5Y": 3.3733
+     },
+     "score": 56.3,
+     "labels": {
+      "BUY": 1,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Communication Services"
+    },
+    {
+     "name": "Furnishings, Fixtures & Appliances",
+     "n": 1,
+     "ret": {
+      "1D": -0.0084,
+      "1W": -0.0433,
+      "1M": 0.0898,
+      "3M": 0.535,
+      "YTD": 1.2058,
+      "1Y": 1.2411,
+      "5Y": null
+     },
+     "score": 49.3,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Utilities - Regulated Water",
+     "n": 1,
+     "ret": {
+      "1D": 0.006,
+      "1W": 0.0182,
+      "1M": 0.0579,
+      "3M": 0.1552,
+      "YTD": 0.2441,
+      "1Y": 0.2669,
+      "5Y": 0.0362
+     },
+     "score": 46.4,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Utilities"
+    },
+    {
+     "name": "Oil & Gas Midstream",
+     "n": 4,
+     "ret": {
+      "1D": -0.0219,
+      "1W": -0.0125,
+      "1M": 0.0569,
+      "3M": 0.0122,
+      "YTD": 0.3448,
+      "1Y": 0.3374,
+      "5Y": 2.6035
+     },
+     "score": 61.5,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 2,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Energy"
+    },
+    {
+     "name": "Information Technology Services",
+     "n": 9,
+     "ret": {
+      "1D": -0.0183,
+      "1W": -0.0071,
+      "1M": 0.0445,
+      "3M": 0.1703,
+      "YTD": -0.0727,
+      "1Y": -0.0975,
+      "5Y": 0.8529
+     },
+     "score": 46.5,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 3,
+      "SELL": 0
+     },
+     "sector": "Technology"
+    },
+    {
+     "name": "Mortgage Finance",
+     "n": 1,
+     "ret": {
+      "1D": -0.0363,
+      "1W": -0.002,
+      "1M": 0.0291,
+      "3M": 0.1282,
+      "YTD": -0.2319,
+      "1Y": -0.217,
+      "5Y": 0.0645
+     },
+     "score": 34.5,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Financial Services"
+    },
+    {
+     "name": "Telecom Services",
+     "n": 6,
+     "ret": {
+      "1D": -0.011,
+      "1W": 0.0037,
+      "1M": 0.0252,
+      "3M": -0.0493,
+      "YTD": 0.0023,
+      "1Y": 0.0346,
+      "5Y": 0.41
+     },
+     "score": 50.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 2,
+      "SELL": 0
+     },
+     "sector": "Communication Services"
+    },
+    {
+     "name": "Entertainment",
+     "n": 7,
+     "ret": {
+      "1D": 0.0002,
+      "1W": 0.0185,
+      "1M": 0.0228,
+      "3M": -0.0025,
+      "YTD": -0.0785,
+      "1Y": -0.0506,
+      "5Y": 0.2545
+     },
+     "score": 52.7,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Communication Services"
+    },
+    {
+     "name": "Food Distribution",
+     "n": 1,
+     "ret": {
+      "1D": -0.0124,
+      "1W": -0.0366,
+      "1M": 0.0196,
+      "3M": -0.042,
+      "YTD": 0.1052,
+      "1Y": 0.122,
+      "5Y": 0.2891
+     },
+     "score": 53.5,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Consumer Defensive"
+    },
+    {
+     "name": "Auto & Truck Dealerships",
+     "n": 1,
+     "ret": {
+      "1D": -0.022,
+      "1W": 0.0455,
+      "1M": 0.0171,
+      "3M": 0.0739,
+      "YTD": -0.1201,
+      "1Y": -0.1862,
+      "5Y": 0.3979
+     },
+     "score": 31.3,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Utilities - Diversified",
+     "n": 1,
+     "ret": {
+      "1D": -0.0323,
+      "1W": -0.0279,
+      "1M": 0.0146,
+      "3M": -0.0377,
+      "YTD": -0.0788,
+      "1Y": -0.0724,
+      "5Y": 0.5199
+     },
+     "score": 58.9,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Utilities"
+    },
+    {
+     "name": "Restaurants",
+     "n": 6,
+     "ret": {
+      "1D": -0.0128,
+      "1W": -0.0078,
+      "1M": 0.0126,
+      "3M": 0.1148,
+      "YTD": 0.0842,
+      "1Y": 0.106,
+      "5Y": 0.2564
+     },
+     "score": 44.3,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Waste Management",
+     "n": 2,
+     "ret": {
+      "1D": -0.009,
+      "1W": 0.0019,
+      "1M": 0.0124,
+      "3M": 0.1273,
+      "YTD": 0.1463,
+      "1Y": 0.1841,
+      "5Y": 0.7459
+     },
+     "score": 35.7,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Household & Personal Products",
+     "n": 6,
+     "ret": {
+      "1D": -0.0184,
+      "1W": -0.0152,
+      "1M": 0.0123,
+      "3M": 0.1773,
+      "YTD": 0.2231,
+      "1Y": 0.2484,
+      "5Y": 0.2431
+     },
+     "score": 50.9,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Consumer Defensive"
+    },
+    {
+     "name": "Aerospace & Defense",
+     "n": 12,
+     "ret": {
+      "1D": -0.0177,
+      "1W": -0.0133,
+      "1M": 0.0101,
+      "3M": 0.0288,
+      "YTD": 0.0619,
+      "1Y": 0.1231,
+      "5Y": 2.4326
+     },
+     "score": 57.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 3,
+      "AVOID": 2,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Biotechnology",
+     "n": 4,
+     "ret": {
+      "1D": -0.0297,
+      "1W": -0.0039,
+      "1M": 0.0084,
+      "3M": 0.2772,
+      "YTD": 2.0742,
+      "1Y": 2.235,
+      "5Y": 0.7645
+     },
+     "score": 58.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 2,
+      "SELL": 0
+     },
+     "sector": "Healthcare"
+    },
+    {
+     "name": "Scientific & Technical Instruments",
+     "n": 6,
+     "ret": {
+      "1D": -0.0283,
+      "1W": -0.0618,
+      "1M": 0.0065,
+      "3M": -0.0668,
+      "YTD": 0.2949,
+      "1Y": 0.2746,
+      "5Y": 1.1525
+     },
+     "score": 46.6,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Technology"
+    },
+    {
+     "name": "Trucking",
+     "n": 1,
+     "ret": {
+      "1D": -0.0473,
+      "1W": -0.0899,
+      "1M": 0.006,
+      "3M": -0.0599,
+      "YTD": 0.0825,
+      "1Y": 0.14,
+      "5Y": -0.0291
+     },
+     "score": 52.3,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Electronic Gaming & Multimedia",
+     "n": 1,
+     "ret": {
+      "1D": -0.0612,
+      "1W": -0.0148,
+      "1M": 0.0052,
+      "3M": 0.0479,
+      "YTD": -0.1181,
+      "1Y": -0.0922,
+      "5Y": 0.3992
+     },
+     "score": 44.7,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Communication Services"
+    },
+    {
+     "name": "Discount Stores",
+     "n": 5,
+     "ret": {
+      "1D": -0.0139,
+      "1W": -0.0181,
+      "1M": 0.0049,
+      "3M": 0.1731,
+      "YTD": 0.1995,
+      "1Y": 0.1728,
+      "5Y": 1.5446
+     },
+     "score": 51.9,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Consumer Defensive"
+    },
+    {
+     "name": "Real Estate Services",
+     "n": 2,
+     "ret": {
+      "1D": -0.0529,
+      "1W": -0.0179,
+      "1M": 0.0035,
+      "3M": -0.0275,
+      "YTD": -0.2626,
+      "1Y": -0.245,
+      "5Y": 0.0952
+     },
+     "score": 44.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Real Estate"
+    },
+    {
+     "name": "Engineering & Construction",
+     "n": 4,
+     "ret": {
+      "1D": -0.0598,
+      "1W": -0.11,
+      "1M": 0.0002,
+      "3M": -0.1457,
+      "YTD": 0.2726,
+      "1Y": 0.1944,
+      "5Y": 5.2466
+     },
+     "score": 64.3,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 3,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Medical Distribution",
+     "n": 4,
+     "ret": {
+      "1D": 0.0028,
+      "1W": 0.0168,
+      "1M": -0.0012,
+      "3M": 0.1705,
+      "YTD": 0.2493,
+      "1Y": 0.2818,
+      "5Y": 3.7389
+     },
+     "score": 60.4,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Healthcare"
+    },
+    {
+     "name": "REIT - Healthcare Facilities",
+     "n": 4,
+     "ret": {
+      "1D": -0.0079,
+      "1W": -0.0051,
+      "1M": -0.0012,
+      "3M": 0.0396,
+      "YTD": 0.3126,
+      "1Y": 0.2552,
+      "5Y": 1.9714
+     },
+     "score": 47.2,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 2,
+      "SELL": 0
+     },
+     "sector": "Real Estate"
+    },
+    {
+     "name": "Confectioners",
+     "n": 2,
+     "ret": {
+      "1D": -0.0115,
+      "1W": -0.0088,
+      "1M": -0.0017,
+      "3M": 0.0508,
+      "YTD": 0.1749,
+      "1Y": 0.1838,
+      "5Y": 0.2257
+     },
+     "score": 49.9,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Consumer Defensive"
+    },
+    {
+     "name": "Auto Parts",
+     "n": 4,
+     "ret": {
+      "1D": 0.0038,
+      "1W": -0.0002,
+      "1M": -0.0021,
+      "3M": 0.045,
+      "YTD": -0.0458,
+      "1Y": -0.0747,
+      "5Y": 0.7409
+     },
+     "score": 49.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Insurance Brokers",
+     "n": 6,
+     "ret": {
+      "1D": -0.0231,
+      "1W": -0.0276,
+      "1M": -0.004,
+      "3M": 0.1362,
+      "YTD": 0.0503,
+      "1Y": 0.0878,
+      "5Y": 0.4135
+     },
+     "score": 39.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 5,
+      "SELL": 0
+     },
+     "sector": "Financial Services"
+    },
+    {
+     "name": "Integrated Freight & Logistics",
+     "n": 5,
+     "ret": {
+      "1D": -0.0326,
+      "1W": -0.0715,
+      "1M": -0.007,
+      "3M": 0.0162,
+      "YTD": 0.2119,
+      "1Y": 0.2527,
+      "5Y": 0.262
+     },
+     "score": 47.5,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 2,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Credit Services",
+     "n": 6,
+     "ret": {
+      "1D": -0.0223,
+      "1W": -0.0107,
+      "1M": -0.0078,
+      "3M": 0.1109,
+      "YTD": 0.1238,
+      "1Y": 0.1927,
+      "5Y": 1.0767
+     },
+     "score": 47.1,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 2,
+      "SELL": 0
+     },
+     "sector": "Financial Services"
+    },
+    {
+     "name": "Oil & Gas Integrated",
+     "n": 2,
+     "ret": {
+      "1D": -0.0128,
+      "1W": -0.0054,
+      "1M": -0.008,
+      "3M": -0.0187,
+      "YTD": 0.3946,
+      "1Y": 0.4241,
+      "5Y": 1.7681
+     },
+     "score": 64.9,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Energy"
+    },
+    {
+     "name": "Grocery Stores",
+     "n": 1,
+     "ret": {
+      "1D": -0.0072,
+      "1W": -0.0018,
+      "1M": -0.0087,
+      "3M": 0.1627,
+      "YTD": 0.1072,
+      "1Y": 0.0998,
+      "5Y": 0.6891
+     },
+     "score": 59.3,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Consumer Defensive"
+    },
+    {
+     "name": "Consulting Services",
+     "n": 2,
+     "ret": {
+      "1D": -0.0069,
+      "1W": 0.0352,
+      "1M": -0.0104,
+      "3M": 0.1301,
+      "YTD": -0.1077,
+      "1Y": -0.074,
+      "5Y": -0.1792
+     },
+     "score": 48.4,
+     "labels": {
+      "BUY": 1,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Financial Data & Stock Exchanges",
+     "n": 9,
+     "ret": {
+      "1D": -0.0271,
+      "1W": 0.005,
+      "1M": -0.0107,
+      "3M": 0.126,
+      "YTD": 0.0777,
+      "1Y": 0.116,
+      "5Y": 0.4586
+     },
+     "score": 45.7,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Financial Services"
+    },
+    {
+     "name": "REIT - Residential",
+     "n": 6,
+     "ret": {
+      "1D": 0.0002,
+      "1W": -0.0092,
+      "1M": -0.011,
+      "3M": -0.002,
+      "YTD": 0.0308,
+      "1Y": 0.0883,
+      "5Y": -0.1473
+     },
+     "score": 43.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 1
+     },
+     "sector": "Real Estate"
+    },
+    {
+     "name": "Home Improvement Retail",
+     "n": 2,
+     "ret": {
+      "1D": -0.0192,
+      "1W": -0.031,
+      "1M": -0.0115,
+      "3M": 0.1368,
+      "YTD": 0.0143,
+      "1Y": 0.0101,
+      "5Y": -0.0248
+     },
+     "score": 43.3,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Packaged Foods",
+     "n": 5,
+     "ret": {
+      "1D": 0.0016,
+      "1W": -0.0135,
+      "1M": -0.0124,
+      "3M": -0.006,
+      "YTD": -0.0112,
+      "1Y": -0.0025,
+      "5Y": -0.162
+     },
+     "score": 46.7,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 3,
+      "SELL": 1
+     },
+     "sector": "Consumer Defensive"
+    },
+    {
+     "name": "Conglomerates",
+     "n": 2,
+     "ret": {
+      "1D": -0.0403,
+      "1W": -0.0378,
+      "1M": -0.0131,
+      "3M": 0.1242,
+      "YTD": 0.1541,
+      "1Y": 0.1465,
+      "5Y": 0.4125
+     },
+     "score": 40.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Oil & Gas E&P",
+     "n": 9,
+     "ret": {
+      "1D": -0.0119,
+      "1W": -0.0166,
+      "1M": -0.0137,
+      "3M": -0.0624,
+      "YTD": 0.3283,
+      "1Y": 0.2985,
+      "5Y": 1.104
+     },
+     "score": 70.5,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 4,
+      "AVOID": 2,
+      "SELL": 0
+     },
+     "sector": "Energy"
+    },
+    {
+     "name": "Utilities - Regulated Electric",
+     "n": 23,
+     "ret": {
+      "1D": -0.0166,
+      "1W": -0.0362,
+      "1M": -0.0139,
+      "3M": 0.0471,
+      "YTD": 0.0959,
+      "1Y": 0.1076,
+      "5Y": 0.5002
+     },
+     "score": 48.6,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 4,
+      "SELL": 0
+     },
+     "sector": "Utilities"
+    },
+    {
+     "name": "Insurance - Property & Casualty",
+     "n": 8,
+     "ret": {
+      "1D": -0.0194,
+      "1W": -0.0151,
+      "1M": -0.0165,
+      "3M": 0.0559,
+      "YTD": 0.181,
+      "1Y": 0.2187,
+      "5Y": 1.4422
+     },
+     "score": 44.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Financial Services"
+    },
+    {
+     "name": "Computer Hardware",
+     "n": 8,
+     "ret": {
+      "1D": -0.0574,
+      "1W": -0.106,
+      "1M": -0.0168,
+      "3M": -0.2958,
+      "YTD": 1.0114,
+      "1Y": 0.9639,
+      "5Y": 4.905
+     },
+     "score": 54.5,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 3,
+      "SELL": 0
+     },
+     "sector": "Technology"
+    },
+    {
+     "name": "Consumer Electronics",
+     "n": 1,
+     "ret": {
+      "1D": -0.0308,
+      "1W": -0.0156,
+      "1M": -0.0196,
+      "3M": 0.0283,
+      "YTD": 0.2603,
+      "1Y": 0.2361,
+      "5Y": 1.1361
+     },
+     "score": 52.5,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Technology"
+    },
+    {
+     "name": "Beverages - Brewers",
+     "n": 1,
+     "ret": {
+      "1D": -0.0172,
+      "1W": -0.0136,
+      "1M": -0.0197,
+      "3M": 0.1742,
+      "YTD": 0.0643,
+      "1Y": 0.0242,
+      "5Y": -0.3018
+     },
+     "score": 47.6,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Consumer Defensive"
+    },
+    {
+     "name": "REIT - Retail",
+     "n": 5,
+     "ret": {
+      "1D": -0.0128,
+      "1W": -0.0115,
+      "1M": -0.0208,
+      "3M": 0.0607,
+      "YTD": 0.2005,
+      "1Y": 0.2262,
+      "5Y": 0.5507
+     },
+     "score": 47.6,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Real Estate"
+    },
+    {
+     "name": "REIT - Office",
+     "n": 1,
+     "ret": {
+      "1D": -0.0166,
+      "1W": -0.0166,
+      "1M": -0.0209,
+      "3M": -0.0275,
+      "YTD": -0.0448,
+      "1Y": -0.056,
+      "5Y": -0.2677
+     },
+     "score": 47.2,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Real Estate"
+    },
+    {
+     "name": "Pollution & Treatment Controls",
+     "n": 1,
+     "ret": {
+      "1D": -0.0236,
+      "1W": -0.0352,
+      "1M": -0.0228,
+      "3M": 0.2293,
+      "YTD": 0.1628,
+      "1Y": 0.1805,
+      "5Y": null
+     },
+     "score": 29.6,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Lodging",
+     "n": 2,
+     "ret": {
+      "1D": -0.014,
+      "1W": -0.0075,
+      "1M": -0.0241,
+      "3M": 0.2325,
+      "YTD": 0.3284,
+      "1Y": 0.4377,
+      "5Y": 1.8032
+     },
+     "score": 38.7,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "REIT - Hotel & Motel",
+     "n": 1,
+     "ret": {
+      "1D": -0.0148,
+      "1W": -0.0148,
+      "1M": -0.0251,
+      "3M": 0.1469,
+      "YTD": 0.5097,
+      "1Y": 0.5639,
+      "5Y": 1.0509
+     },
+     "score": 50.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Real Estate"
+    },
+    {
+     "name": "Building Materials",
+     "n": 3,
+     "ret": {
+      "1D": -0.0439,
+      "1W": -0.0495,
+      "1M": -0.0293,
+      "3M": 0.0564,
+      "YTD": -0.1578,
+      "1Y": -0.1559,
+      "5Y": 0.7116
+     },
+     "score": 52.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Basic Materials"
+    },
+    {
+     "name": "REIT - Industrial",
+     "n": 3,
+     "ret": {
+      "1D": -0.0188,
+      "1W": -0.0215,
+      "1M": -0.0297,
+      "3M": 0.019,
+      "YTD": 0.1278,
+      "1Y": 0.1377,
+      "5Y": 0.0205
+     },
+     "score": 44.9,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Real Estate"
+    },
+    {
+     "name": "Leisure",
+     "n": 1,
+     "ret": {
+      "1D": -0.0239,
+      "1W": 0.0489,
+      "1M": -0.0311,
+      "3M": 0.2894,
+      "YTD": 0.4721,
+      "1Y": 0.5116,
+      "5Y": 0.4527
+     },
+     "score": 50.3,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Internet Content & Information",
+     "n": 3,
+     "ret": {
+      "1D": -0.0259,
+      "1W": -0.0332,
+      "1M": -0.0313,
+      "3M": -0.131,
+      "YTD": -0.0924,
+      "1Y": -0.0981,
+      "5Y": 0.985
+     },
+     "score": 57.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Communication Services"
+    },
+    {
+     "name": "Drug Manufacturers - Specialty & Generic",
+     "n": 2,
+     "ret": {
+      "1D": -0.0287,
+      "1W": 0.0134,
+      "1M": -0.0319,
+      "3M": 0.148,
+      "YTD": 0.0377,
+      "1Y": 0.1443,
+      "5Y": 0.013
+     },
+     "score": 59.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Healthcare"
+    },
+    {
+     "name": "Utilities - Regulated Gas",
+     "n": 2,
+     "ret": {
+      "1D": -0.0119,
+      "1W": -0.0256,
+      "1M": -0.0332,
+      "3M": 0.0498,
+      "YTD": 0.0492,
+      "1Y": 0.0575,
+      "5Y": 1.088
+     },
+     "score": 49.7,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Utilities"
+    },
+    {
+     "name": "Travel Services",
+     "n": 6,
+     "ret": {
+      "1D": -0.0281,
+      "1W": 0.0028,
+      "1M": -0.0338,
+      "3M": 0.0711,
+      "YTD": 0.0451,
+      "1Y": 0.146,
+      "5Y": 1.2429
+     },
+     "score": 46.1,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 2,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Specialty Chemicals",
+     "n": 9,
+     "ret": {
+      "1D": -0.0312,
+      "1W": -0.0476,
+      "1M": -0.0341,
+      "3M": 0.0667,
+      "YTD": 0.1741,
+      "1Y": 0.2439,
+      "5Y": 0.366
+     },
+     "score": 41.9,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 4,
+      "SELL": 0
+     },
+     "sector": "Basic Materials"
+    },
+    {
+     "name": "Drug Manufacturers - General",
+     "n": 9,
+     "ret": {
+      "1D": -0.0201,
+      "1W": -0.0121,
+      "1M": -0.0347,
+      "3M": 0.1295,
+      "YTD": 0.3126,
+      "1Y": 0.3895,
+      "5Y": 2.4787
+     },
+     "score": 59.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 2,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Healthcare"
+    },
+    {
+     "name": "Security & Protection Services",
+     "n": 1,
+     "ret": {
+      "1D": -0.0303,
+      "1W": -0.0509,
+      "1M": -0.0347,
+      "3M": 0.1971,
+      "YTD": 0.1621,
+      "1Y": 0.1748,
+      "5Y": 0.5251
+     },
+     "score": 41.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Oil & Gas Refining & Marketing",
+     "n": 3,
+     "ret": {
+      "1D": -0.0143,
+      "1W": -0.0336,
+      "1M": -0.0349,
+      "3M": -0.0843,
+      "YTD": 1.1173,
+      "1Y": 0.905,
+      "5Y": 4.3386
+     },
+     "score": 78.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 3,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Energy"
+    },
+    {
+     "name": "Beverages - Non-Alcoholic",
+     "n": 4,
+     "ret": {
+      "1D": -0.015,
+      "1W": -0.0111,
+      "1M": -0.0354,
+      "3M": 0.0524,
+      "YTD": 0.2451,
+      "1Y": 0.2438,
+      "5Y": 0.7334
+     },
+     "score": 53.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Consumer Defensive"
+    },
+    {
+     "name": "Insurance - Diversified",
+     "n": 4,
+     "ret": {
+      "1D": -0.0149,
+      "1W": -0.0202,
+      "1M": -0.0365,
+      "3M": 0.0965,
+      "YTD": 0.1089,
+      "1Y": 0.1385,
+      "5Y": 1.0225
+     },
+     "score": 44.4,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Financial Services"
+    },
+    {
+     "name": "Specialty Business Services",
+     "n": 3,
+     "ret": {
+      "1D": -0.011,
+      "1W": 0.0221,
+      "1M": -0.0387,
+      "3M": 0.0711,
+      "YTD": 0.097,
+      "1Y": 0.1204,
+      "5Y": 0.6416
+     },
+     "score": 38.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Farm Products",
+     "n": 3,
+     "ret": {
+      "1D": 0.0046,
+      "1W": -0.0304,
+      "1M": -0.0392,
+      "3M": -0.1161,
+      "YTD": 0.1021,
+      "1Y": 0.1076,
+      "5Y": 0.0977
+     },
+     "score": 54.3,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Consumer Defensive"
+    },
+    {
+     "name": "Tobacco",
+     "n": 2,
+     "ret": {
+      "1D": -0.0253,
+      "1W": -0.0217,
+      "1M": -0.0397,
+      "3M": 0.016,
+      "YTD": 0.2392,
+      "1Y": 0.3044,
+      "5Y": 1.6129
+     },
+     "score": 56.3,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Consumer Defensive"
+    },
+    {
+     "name": "Insurance - Reinsurance",
+     "n": 1,
+     "ret": {
+      "1D": -0.0251,
+      "1W": -0.0306,
+      "1M": -0.0425,
+      "3M": 0.0879,
+      "YTD": 0.2128,
+      "1Y": 0.3252,
+      "5Y": 0.6773
+     },
+     "score": 41.7,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Financial Services"
+    },
+    {
+     "name": "Steel",
+     "n": 2,
+     "ret": {
+      "1D": -0.0514,
+      "1W": -0.0435,
+      "1M": -0.0431,
+      "3M": -0.053,
+      "YTD": 0.4603,
+      "1Y": 0.508,
+      "5Y": 1.9862
+     },
+     "score": 58.7,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Basic Materials"
+    },
+    {
+     "name": "Diagnostics & Research",
+     "n": 12,
+     "ret": {
+      "1D": -0.0314,
+      "1W": -0.0289,
+      "1M": -0.0438,
+      "3M": 0.1405,
+      "YTD": 0.1911,
+      "1Y": 0.2022,
+      "5Y": 0.078
+     },
+     "score": 58.1,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Healthcare"
+    },
+    {
+     "name": "REIT - Diversified",
+     "n": 1,
+     "ret": {
+      "1D": -0.0181,
+      "1W": -0.0225,
+      "1M": -0.0444,
+      "3M": -0.0199,
+      "YTD": -0.1057,
+      "1Y": -0.0795,
+      "5Y": 0.1503
+     },
+     "score": 50.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Real Estate"
+    },
+    {
+     "name": "Apparel Manufacturing",
+     "n": 1,
+     "ret": {
+      "1D": -0.0258,
+      "1W": -0.0562,
+      "1M": -0.0445,
+      "3M": 0.1292,
+      "YTD": 0.0885,
+      "1Y": 0.0853,
+      "5Y": 2.5327
+     },
+     "score": 51.5,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Oil & Gas Equipment & Services",
+     "n": 3,
+     "ret": {
+      "1D": -0.041,
+      "1W": -0.0512,
+      "1M": -0.0454,
+      "3M": -0.1756,
+      "YTD": 0.1482,
+      "1Y": 0.1317,
+      "5Y": 0.8643
+     },
+     "score": 66.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Energy"
+    },
+    {
+     "name": "Industrial Distribution",
+     "n": 3,
+     "ret": {
+      "1D": -0.0363,
+      "1W": -0.0347,
+      "1M": -0.0462,
+      "3M": 0.0916,
+      "YTD": 0.3047,
+      "1Y": 0.3267,
+      "5Y": 1.3243
+     },
+     "score": 37.1,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Building Products & Equipment",
+     "n": 5,
+     "ret": {
+      "1D": -0.0438,
+      "1W": -0.0849,
+      "1M": -0.0464,
+      "3M": -0.0722,
+      "YTD": 0.0571,
+      "1Y": 0.0634,
+      "5Y": 0.7799
+     },
+     "score": 44.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Railroads",
+     "n": 4,
+     "ret": {
+      "1D": -0.0298,
+      "1W": -0.0617,
+      "1M": -0.0472,
+      "3M": 0.0004,
+      "YTD": 0.2616,
+      "1Y": 0.2624,
+      "5Y": 0.5846
+     },
+     "score": 41.2,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Rental & Leasing Services",
+     "n": 1,
+     "ret": {
+      "1D": -0.1024,
+      "1W": -0.1028,
+      "1M": -0.0508,
+      "3M": 0.0622,
+      "YTD": 0.3061,
+      "1Y": 0.3382,
+      "5Y": 2.2155
+     },
+     "score": 46.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Personal Services",
+     "n": 1,
+     "ret": {
+      "1D": -0.0244,
+      "1W": -0.0109,
+      "1M": -0.051,
+      "3M": 0.0553,
+      "YTD": -0.3824,
+      "1Y": -0.361,
+      "5Y": 0.2091
+     },
+     "score": 32.5,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Beverages - Wineries & Distilleries",
+     "n": 1,
+     "ret": {
+      "1D": 0.0007,
+      "1W": -0.014,
+      "1M": -0.0527,
+      "3M": 0.1135,
+      "YTD": 0.1502,
+      "1Y": 0.011,
+      "5Y": -0.5446
+     },
+     "score": 52.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Consumer Defensive"
+    },
+    {
+     "name": "REIT - Specialty",
+     "n": 7,
+     "ret": {
+      "1D": -0.0309,
+      "1W": -0.0106,
+      "1M": -0.0543,
+      "3M": -0.0195,
+      "YTD": 0.1388,
+      "1Y": 0.1415,
+      "5Y": 0.1461
+     },
+     "score": 54.3,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 4,
+      "SELL": 0
+     },
+     "sector": "Real Estate"
+    },
+    {
+     "name": "Medical Care Facilities",
+     "n": 3,
+     "ret": {
+      "1D": 0.0029,
+      "1W": 0.0274,
+      "1M": -0.0611,
+      "3M": 0.0914,
+      "YTD": 0.0422,
+      "1Y": 0.0002,
+      "5Y": 1.0461
+     },
+     "score": 60.2,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Healthcare"
+    },
+    {
+     "name": "Agricultural Inputs",
+     "n": 2,
+     "ret": {
+      "1D": -0.0148,
+      "1W": -0.0405,
+      "1M": -0.0621,
+      "3M": -0.1394,
+      "YTD": 0.3464,
+      "1Y": 0.3585,
+      "5Y": 0.7495
+     },
+     "score": 53.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Basic Materials"
+    },
+    {
+     "name": "Resorts & Casinos",
+     "n": 3,
+     "ret": {
+      "1D": -0.0079,
+      "1W": 0.0224,
+      "1M": -0.0648,
+      "3M": -0.1217,
+      "YTD": -0.3259,
+      "1Y": -0.3342,
+      "5Y": 0.0359
+     },
+     "score": 40.5,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Medical Devices",
+     "n": 10,
+     "ret": {
+      "1D": -0.0258,
+      "1W": -0.0179,
+      "1M": -0.0666,
+      "3M": 0.0592,
+      "YTD": -0.1077,
+      "1Y": -0.1014,
+      "5Y": -0.0099
+     },
+     "score": 55.6,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 3,
+      "SELL": 0
+     },
+     "sector": "Healthcare"
+    },
+    {
+     "name": "Utilities - Independent Power Producers",
+     "n": 3,
+     "ret": {
+      "1D": -0.0375,
+      "1W": -0.0752,
+      "1M": -0.0686,
+      "3M": -0.1522,
+      "YTD": -0.2942,
+      "1Y": -0.3091,
+      "5Y": 4.6462
+     },
+     "score": 63.1,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 2,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Utilities"
+    },
+    {
+     "name": "Residential Construction",
+     "n": 4,
+     "ret": {
+      "1D": -0.0364,
+      "1W": -0.0325,
+      "1M": -0.0706,
+      "3M": 0.0013,
+      "YTD": -0.0701,
+      "1Y": -0.1148,
+      "5Y": 0.4999
+     },
+     "score": 40.3,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 1
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Specialty Industrial Machinery",
+     "n": 17,
+     "ret": {
+      "1D": -0.0498,
+      "1W": -0.0908,
+      "1M": -0.0709,
+      "3M": -0.1024,
+      "YTD": 0.0494,
+      "1Y": 0.0533,
+      "5Y": 0.8473
+     },
+     "score": 44.1,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 2,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Specialty Retail",
+     "n": 5,
+     "ret": {
+      "1D": -0.0179,
+      "1W": -0.0212,
+      "1M": -0.0711,
+      "3M": 0.08,
+      "YTD": 0.155,
+      "1Y": 0.1223,
+      "5Y": 1.0776
+     },
+     "score": 45.7,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Electrical Equipment & Parts",
+     "n": 3,
+     "ret": {
+      "1D": -0.0711,
+      "1W": -0.1699,
+      "1M": -0.0735,
+      "3M": -0.3011,
+      "YTD": 0.424,
+      "1Y": 0.2193,
+      "5Y": 5.0587
+     },
+     "score": 47.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Farm & Heavy Construction Machinery",
+     "n": 3,
+     "ret": {
+      "1D": -0.0607,
+      "1W": -0.0809,
+      "1M": -0.0748,
+      "3M": -0.2177,
+      "YTD": 0.1,
+      "1Y": 0.0894,
+      "5Y": 1.4884
+     },
+     "score": 45.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Packaging & Containers",
+     "n": 6,
+     "ret": {
+      "1D": -0.04,
+      "1W": -0.0546,
+      "1M": -0.0786,
+      "3M": -0.0111,
+      "YTD": 0.0605,
+      "1Y": 0.1385,
+      "5Y": 0.1095
+     },
+     "score": 44.1,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Internet Retail",
+     "n": 3,
+     "ret": {
+      "1D": -0.0302,
+      "1W": -0.035,
+      "1M": -0.0787,
+      "3M": -0.0311,
+      "YTD": 0.0752,
+      "1Y": 0.0888,
+      "5Y": 0.4453
+     },
+     "score": 49.4,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Software - Infrastructure",
+     "n": 17,
+     "ret": {
+      "1D": -0.0361,
+      "1W": -0.0522,
+      "1M": -0.0787,
+      "3M": -0.0496,
+      "YTD": 0.117,
+      "1Y": 0.0804,
+      "5Y": 1.4684
+     },
+     "score": 49.8,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 6,
+      "SELL": 0
+     },
+     "sector": "Technology"
+    },
+    {
+     "name": "Apparel Retail",
+     "n": 3,
+     "ret": {
+      "1D": -0.0323,
+      "1W": -0.0484,
+      "1M": -0.0806,
+      "3M": -0.0113,
+      "YTD": -0.0908,
+      "1Y": -0.0829,
+      "5Y": 0.8887
+     },
+     "score": 47.4,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 2,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Auto Manufacturers",
+     "n": 3,
+     "ret": {
+      "1D": -0.0041,
+      "1W": -0.1667,
+      "1M": -0.0833,
+      "3M": -0.0517,
+      "YTD": -0.2112,
+      "1Y": -0.2012,
+      "5Y": -0.0228
+     },
+     "score": 41.3,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 1
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Medical Instruments & Supplies",
+     "n": 8,
+     "ret": {
+      "1D": -0.0305,
+      "1W": -0.0375,
+      "1M": -0.0844,
+      "3M": 0.078,
+      "YTD": -0.0385,
+      "1Y": -0.0221,
+      "5Y": 0.0517
+     },
+     "score": 57.9,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 2,
+      "SELL": 0
+     },
+     "sector": "Healthcare"
+    },
+    {
+     "name": "Insurance - Life",
+     "n": 4,
+     "ret": {
+      "1D": -0.0594,
+      "1W": -0.0608,
+      "1M": -0.0849,
+      "3M": -0.0282,
+      "YTD": 0.1135,
+      "1Y": 0.1339,
+      "5Y": 0.9138
+     },
+     "score": 42.5,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Financial Services"
+    },
+    {
+     "name": "Capital Markets",
+     "n": 5,
+     "ret": {
+      "1D": -0.0314,
+      "1W": -0.0363,
+      "1M": -0.0871,
+      "3M": -0.2128,
+      "YTD": -0.05,
+      "1Y": -0.0516,
+      "5Y": 1.3179
+     },
+     "score": 47.1,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Financial Services"
+    },
+    {
+     "name": "Electronic Components",
+     "n": 5,
+     "ret": {
+      "1D": -0.0566,
+      "1W": -0.1183,
+      "1M": -0.0887,
+      "3M": -0.2063,
+      "YTD": 0.0719,
+      "1Y": 0.0356,
+      "5Y": 2.3272
+     },
+     "score": 55.7,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Technology"
+    },
+    {
+     "name": "Asset Management",
+     "n": 13,
+     "ret": {
+      "1D": -0.0451,
+      "1W": -0.0742,
+      "1M": -0.097,
+      "3M": -0.087,
+      "YTD": -0.069,
+      "1Y": -0.0756,
+      "5Y": 0.3866
+     },
+     "score": 45.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 3,
+      "SELL": 0
+     },
+     "sector": "Financial Services"
+    },
+    {
+     "name": "Tools & Accessories",
+     "n": 2,
+     "ret": {
+      "1D": -0.0441,
+      "1W": -0.0578,
+      "1M": -0.0981,
+      "3M": 0.0194,
+      "YTD": 0.198,
+      "1Y": 0.2222,
+      "5Y": 0.332
+     },
+     "score": 47.4,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Gold",
+     "n": 1,
+     "ret": {
+      "1D": -0.0615,
+      "1W": -0.0299,
+      "1M": -0.1013,
+      "3M": -0.1498,
+      "YTD": 0.0867,
+      "1Y": 0.1532,
+      "5Y": 1.3225
+     },
+     "score": 64.9,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Basic Materials"
+    },
+    {
+     "name": "Software - Application",
+     "n": 15,
+     "ret": {
+      "1D": -0.0281,
+      "1W": -0.0424,
+      "1M": -0.1052,
+      "3M": -0.0892,
+      "YTD": -0.1719,
+      "1Y": -0.1966,
+      "5Y": 0.0251
+     },
+     "score": 49.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 2,
+      "SELL": 0
+     },
+     "sector": "Technology"
+    },
+    {
+     "name": "Banks - Diversified",
+     "n": 5,
+     "ret": {
+      "1D": -0.0289,
+      "1W": -0.0538,
+      "1M": -0.1068,
+      "3M": -0.176,
+      "YTD": -0.065,
+      "1Y": -0.0133,
+      "5Y": 0.9192
+     },
+     "score": 45.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 2
+     },
+     "sector": "Financial Services"
+    },
+    {
+     "name": "Luxury Goods",
+     "n": 1,
+     "ret": {
+      "1D": -0.0506,
+      "1W": -0.0875,
+      "1M": -0.1123,
+      "3M": 0.0161,
+      "YTD": -0.0489,
+      "1Y": 0.028,
+      "5Y": 2.3174
+     },
+     "score": 57.2,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Health Information Services",
+     "n": 1,
+     "ret": {
+      "1D": -0.0211,
+      "1W": 0.0109,
+      "1M": -0.1151,
+      "3M": 0.0304,
+      "YTD": 0.2113,
+      "1Y": 0.1655,
+      "5Y": 0.0304
+     },
+     "score": 65.9,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Healthcare"
+    },
+    {
+     "name": "Healthcare Plans",
+     "n": 6,
+     "ret": {
+      "1D": -0.0275,
+      "1W": -0.0332,
+      "1M": -0.1154,
+      "3M": -0.0741,
+      "YTD": 0.1347,
+      "1Y": 0.1705,
+      "5Y": -0.0044
+     },
+     "score": 61.7,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 4,
+      "SELL": 0
+     },
+     "sector": "Healthcare"
+    },
+    {
+     "name": "Footwear & Accessories",
+     "n": 2,
+     "ret": {
+      "1D": -0.0354,
+      "1W": -0.0588,
+      "1M": -0.1183,
+      "3M": -0.0661,
+      "YTD": -0.4175,
+      "1Y": -0.4113,
+      "5Y": -0.6321
+     },
+     "score": 46.9,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 0,
+      "SELL": 1
+     },
+     "sector": "Consumer Cyclical"
+    },
+    {
+     "name": "Banks - Regional",
+     "n": 9,
+     "ret": {
+      "1D": -0.0345,
+      "1W": -0.0631,
+      "1M": -0.1293,
+      "3M": -0.1584,
+      "YTD": -0.0259,
+      "1Y": 0.0085,
+      "5Y": 0.1956
+     },
+     "score": 52.7,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 2,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Financial Services"
+    },
+    {
+     "name": "Chemicals",
+     "n": 1,
+     "ret": {
+      "1D": -0.0425,
+      "1W": -0.0794,
+      "1M": -0.1319,
+      "3M": -0.0587,
+      "YTD": 0.2085,
+      "1Y": 0.2227,
+      "5Y": -0.3327
+     },
+     "score": 41.6,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Basic Materials"
+    },
+    {
+     "name": "Airlines",
+     "n": 3,
+     "ret": {
+      "1D": -0.0327,
+      "1W": -0.0671,
+      "1M": -0.1348,
+      "3M": -0.0107,
+      "YTD": 0.057,
+      "1Y": 0.1074,
+      "5Y": 1.0855
+     },
+     "score": 40.5,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 1,
+      "SELL": 0
+     },
+     "sector": "Industrials"
+    },
+    {
+     "name": "Copper",
+     "n": 1,
+     "ret": {
+      "1D": -0.0469,
+      "1W": -0.0457,
+      "1M": -0.1484,
+      "3M": -0.2758,
+      "YTD": 0.0206,
+      "1Y": 0.1571,
+      "5Y": 0.4834
+     },
+     "score": 62.5,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Basic Materials"
+    },
+    {
+     "name": "Semiconductors",
+     "n": 14,
+     "ret": {
+      "1D": -0.0389,
+      "1W": -0.1247,
+      "1M": -0.1505,
+      "3M": -0.2834,
+      "YTD": 0.1598,
+      "1Y": 0.1524,
+      "5Y": 3.4783
+     },
+     "score": 50.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 3,
+      "SELL": 1
+     },
+     "sector": "Technology"
+    },
+    {
+     "name": "Semiconductor Equipment & Materials",
+     "n": 5,
+     "ret": {
+      "1D": -0.0727,
+      "1W": -0.1403,
+      "1M": -0.1725,
+      "3M": -0.3383,
+      "YTD": 0.1148,
+      "1Y": 0.1049,
+      "5Y": 1.6999
+     },
+     "score": 52.0,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 1,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Technology"
+    },
+    {
+     "name": "Solar",
+     "n": 1,
+     "ret": {
+      "1D": -0.0381,
+      "1W": -0.0815,
+      "1M": -0.2223,
+      "3M": -0.3267,
+      "YTD": -0.4612,
+      "1Y": -0.4446,
+      "5Y": 0.3793
+     },
+     "score": 54.9,
+     "labels": {
+      "BUY": 0,
+      "WATCH": 0,
+      "AVOID": 0,
+      "SELL": 0
+     },
+     "sector": "Technology"
+    }
+   ]
+  },
+  "index_level": 703.5,
+  "timings": {
+   "index list": 0.3,
+   "prices": 63.6,
+   "fundamentals": 20.8,
+   "company news": 75.3,
+   "financial health": 11.9,
+   "model": 4.7,
+   "news scoring": 687.7,
+   "sector & politics": 13.3,
+   "scoring & labels": 0.8
+  },
+  "downloaded": 500,
+  "missing_prices": [
+   "FDXF",
+   "HONA",
+   "VYLR"
+  ],
+  "macro": {
+   "method": "claude",
+   "sectors": {
+    "Energy": {
+     "score": 0.3,
+     "n": 79,
+     "why": "Higher oil prices and supply risks offset by potential de-escalation and drilling policies.",
+     "headlines": [
+      {
+       "title": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVRqY09mRE90SU5sVFV4OTdwakVvUlA4dkIwRUtzaXlTTkZqX3pYaFVycjV1RFFMS2lXSUJTaVc1cloxV0daN05GaFo3QS1uWE1Mcm9KZG1OSlN2WUxTaHdrbUx2Vk9jNTYzbWNNQ3VSS3RJWXBZVTE1UTNxaVJOMzdtWDQ1YkxzOVJodVJkSlZPYzhvd2J0aGZURUdSdG1OVnQ5dDVUZlhjdWY5QW1TcTlvQWplZw?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONElTVE1jTEhhYkdzRDM5Q2FNbXRXbjFZejBSTVVMY0c1cVZnTm5RSDJaekc0R1lENV81X0lRNUVqMEhwdWdBVDRNLVI2cDhyNmJ2aEZ3dFhuaTdqc0VtbW1WcXZaTmJXQXBVeGZ2aFJXdk15N0Rqb1Z1N3R5M2VBa3kzcmg0OXBvNlZMeFRJSk9NNFRkUExDc2s5a2ppYnA2ZU1xV0ROamNzMUk2dGdVQXRGOUFzSHRoaF9MZFJHdXVjMWYwaW8yVEhxa25xQ19VOVFZ?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5",
+       "publisher": "CNBC",
+       "date": "2026-12-11",
+       "score": -0.6
+      },
+      {
+       "title": "Tech Futures Fall After Bearish Market Move; What To Do",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlZiT0g4NUtJRE50RU5lcUpROWVnNGQ1c2xwMVV3b0ptU2JKNlVtZ1gyZ193ZkE1X25vbmhBeThOTFNTSjByeVhUTF9fVlNkdFNGS1dxN2xXLVVmQm9jWHVXVGppT1ZpQjFnU3ZkUTY2cXpaZ3pFcnNMT0VRSUZjcFVJZzZsalFFbTZzUDA4WnQyR3NLTU9LNlRoN0gwV292UENhRHFlclVZUGFwaUdnT0dkMVY?oc=5",
+       "publisher": "Investor's Business Daily",
+       "date": "2026-12-11",
+       "score": -0.67
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang\u2019s apology does little to calm roiling anger on Capitol Hill",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2h2bUd1Y1RXVGFKamp6My1BUmE4amlCRndub1pFdURoVEhFUWhfLTlHdTFrNG1oZFN5QVRUckFiWnlLa25rVXFyV1FzbkRuRzBNYmNub2VERVAxS3dRS1ZFZ3Z5WVcxWDYwbGRLVjVtMWZYajRBRVZ4djd2OTU0NG5RbG84cDMxT1NpSmE4LVlPeTQ5TXh1dUN3?oc=5",
+       "publisher": "AP News",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "China\u2019s War on Fake Goods Takes a Twist: Now It Hunts Those Exposing Them",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3Z1Q1JxV1RBTnpUS3BGMzByaDdRQ2NKLVJZYXR2dTRsV18tZHpUVDkyMGtGd3o2LTBBM0RHLWV1SWZJVzFIS3pjOTJ2emIteHp6Y0NVUXYwRWdGTXBwSEFGanZFRDhPM2xvWnRrTjQ3dFNJY0IzRFg4cm1RMEZuc2U4ODNxZGdpMVBWeGZUallybmx4SHFROWRoQTRvX2VBem84UXpZZWRET1BBS3JQV2pR?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": 0.0
+      }
+     ]
+    },
+    "Basic Materials": {
+     "score": -0.6,
+     "n": 45,
+     "why": "Plunging commodity prices and broader market selloff heavily impact miners.",
+     "headlines": [
+      {
+       "title": "Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2YyY0pkZDBnX1gxLUYycmpPdzFGZEw4TGM4aVBDRExNWTRNNTNkeHNmeEh3aUljQS1mWUpidG1DREtqVWVPQ3l1YldHWVFqNURORE9VaFhiZFg1STFhZmx0dlVUUlVELXdsaUpSQmxmUXlRclBSWGM3cG9fWGxfRWhqd2phTHlNNDhsbkwtVWl1OExyMndWVHl6TVI3c3N0aHVHVnRn?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen By Reuters",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnpCYU5ZcjZsLVlnR25aV2xCSnVoNkRxSl9sMGNHaWhuM2d2bTNlYlgzN005dDdnbk94SDJfVWhEUHNqT3o3UmNDbzZxTkRIdnRuOWJOUXBReFhSTVNYSGgzUU11ZkVmVHRDZ1BKa284aXBrTm9hbHA2TGEtQnpLY3gweVhDRW1jZWJIYTZNRmJtd21STElMR1RfODdjdFRKOXJ6MDRZUnVPdGwwTEo5RW52eFBfeG8?oc=5",
+       "publisher": "Investing.com",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "5 reasons Wall Street tumbled 3% on Thursday: what Asia traders need to know",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcXYwWUFxT20xVEpRUW53MktOQVNaWEF2d0Q2NHp4STcwWTJ2MU9MSVFpUUR6dFVHbG1uZ1Q5bDBTMmVOdEF2b0VpUEN0Rl9Ed0pnUGtBUUZtUXlMVW0teXdJazJ1cHpzWXNQcldWa1h0b0tDbmRFSzVIVGVaTkdUY29idG5pb3hoWkFoZmFPT21HNEx6Nlh6ZXVnU2RzUnlJclBiZ0NqMHVsMDAwVTRNdU1Cc0R0aFgyUV82d0t3?oc=5",
+       "publisher": "investingLive",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Gemini Predicts Bitcoin, XRP, Solana, and Ethereum Prices if the Fed Hikes Twice in 2027",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN3FjX2plVGh1cG16RXRCOXZtclpGUjdhVkFIaU4yd0w5dGhRYVhGSVFYQzRzdmd6a2VoNWQ2dmVjZVNqc2V3TzZHVVBjRjhDU3FMczhGX1h1d3hrR2c3VGJ2MzZOSXhhdjBSZWU5R3BnMVZlMUZ0ZGtUUUYzVTBkSEYtSGtKSFZWVEdLdXZyUGhONktMX1FIR2FzbXRvel9fY3E3X2JfRVRqdmZ2MzExMjR3c1cxZjdMNkEyT20tWGZWY0RLVlFVWEpjYzVsQU5OM0lfai1wYU1ad21K?oc=5",
+       "publisher": "24/7 Wall St.",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "AI Can\u2019t Escape Copper\u2019s Ancient Curse",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSEhCQ2JnZGlqamFEOVJrelBZbFNKdXdqLVFBcVZrMTlnT1hiMXdBb0N5TjlsODF1UVhEdnJZZ1AwMnN2NV8wMnZDMXlLMVZJeE94Y09CYUI4cWlCNDNKQVBqOWs2dGtWRkdrMzhpLTNXMTRsT08zaWRzbWxVZ2tOcjhlbmdNNkpEWUlxVld5ZC1qaE5kRVpR?oc=5",
+       "publisher": "Bloomberg.com",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Comex Gold Settles 1.43% Lower at $3722.20",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNWFwZVI0dUhaUUU2QS1yZDlhY3J2SllMUkZ5Y3o5T3JqdDVnSS1JcXZHT2MwOC1IaXp3aG5pbmg4RkZybFlJVlpwMTBScnNSaGZNNThMdW1WR2pDUzl6RWZlVEs1czR5NUZMbnRmRTc3TVhGUVAzS1plREU5MHQ2X0FWSHBiNG1rYndsMlhFdkdEZVZMbHFMZC1fbnkyQQ?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-10",
+       "score": -0.5
+      }
+     ]
+    },
+    "Financial Services": {
+     "score": -0.4,
+     "n": 83,
+     "why": "Rate hikes and market liquidations pressure financial institutions despite capital rule relief.",
+     "headlines": [
+      {
+       "title": "Asian Currencies Weaken as U.S. CPI Data Firms Rate-Hike Bets",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM25LTVBReFJpYnBwQTdOcHFqLXB6REJtZVQ4UjVfZVB0RlJxakRqc1lwRTJUTHhxWFVKSGg3VFlTMGtUVEVpRThwUUs5M1VaM0Q2Y3FsdVI1WEkyNTZpQWRrdVZEQnVoUmVBdFZtZ09wM3AxdGp5Qm1LRlA0a3FUQ21lM01qbEUzb1ppcEdObTlhU3hT?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Motives behind cyber attacks are more than just data",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR01QeHpvb3F0WXdhQUVKT2dvczkyU2RWY0tSMldmV09jdWdHX0hwNlVnbjBYZ0s3bC1wUFNEOWdaN1E2VkVfbldnVzNQVEl4eU5ZWi1vVlJfT3lHdkVPbXE4b3doX0hLSmNKNEs0YkFLS2drTnR4bS1Mc1BtdDRPUThtNE10VTVUTEdQUTdUZ2l1RDdhLXh5LUpIZXhrejB4R2dtS2EtQml5SjlYRWc?oc=5",
+       "publisher": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Skydance Snags \u2018Avatar\u2019 Director Cameron for New Films",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTV9RTGdKVGNLR0tmMlNGaGxXN0hUbnp2b1I3aHk0bkRyOExQcld1enF6Ukl0Z3U1NnhPY19DQnF1T1lhSDRDRzVoTmZfSDY3U1F4RUE3ZThWUzZtT1ZPTzcxUUtNeTV5U2VKZDlpaUloTUJCNWhERUlVNFJ2aUFPb2VSYnBERnNaMUU5R3o0OEFDREtzTk9xakw1bDFVekp3VzgxWEJ2SmNUVXQ0YVFsb1NWdw?oc=5",
+       "publisher": "Bloomberg.com",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "From Rotation To Liquidation (SPX)",
+       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uS2pscVVZeFpnZWVTeUdUT013Rng5NldpZkRDVkZhYktBV1c3elQybFNpQ21FT0hjLU9DYkNvRzFzNktHak5zdGdVSjdodk1Kc294bEYwVjZ4cDNQLU94dm01VUxKaDdtMXE4dF9rS3gtRjhvRlJyTA?oc=5",
+       "publisher": "Seeking Alpha",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "FSOC 2026 Annual Report",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCYnVNWTlTYWNNTF94clNMMWRWOWFXV2E1RHBqUkdnNjFBUGRpWXB5c0pPRE5obThEUnhkOHBlazJTblpudjI3MlJmQTh6NHZ4Y2p2RllRNTNZcUp5UUQ2Rk0yUDJlTXAzQ2RYY2hyLWJ2Yk9iblE?oc=5",
+       "publisher": "U.S. Department of the Treasury (.gov)",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Costco Profit Tops Wall Street Estimates on Tariff Refunds",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbkZjN1RwNHhJWE1CbmREM29WWXh2RkxwYW15WXUyc2VJN196OXFmbjhha3RPMlNKbDB3ZlJQTFBCY19DUHZweXBrRkhMeWx0SzhaWm1weHZsbVhpa1I1RlYwMGY3dGROcWdTVG1wMFRTR2tjQW1TZFlzRXBkR1NaMFVkSlR2MUZFSWxQNld4czlDYUpxT2hSVTNCTlI0RVN0WGtiVEE1alczbkJXaGc?oc=5",
+       "publisher": "Bloomberg.com",
+       "date": "2026-12-10",
+       "score": 0.25
+      }
+     ]
+    },
+    "Technology": {
+     "score": -0.9,
+     "n": 77,
+     "why": "Severe AI funding concerns, export control probes, and massive tech rout crush valuations.",
+     "headlines": [
+      {
+       "title": "Tech Futures Fall After Bearish Market Move; What To Do",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlZiT0g4NUtJRE50RU5lcUpROWVnNGQ1c2xwMVV3b0ptU2JKNlVtZ1gyZ193ZkE1X25vbmhBeThOTFNTSjByeVhUTF9fVlNkdFNGS1dxN2xXLVVmQm9jWHVXVGppT1ZpQjFnU3ZkUTY2cXpaZ3pFcnNMT0VRSUZjcFVJZzZsalFFbTZzUDA4WnQyR3NLTU9LNlRoN0gwV292UENhRHFlclVZUGFwaUdnT0dkMVY?oc=5",
+       "publisher": "Investor's Business Daily",
+       "date": "2026-12-11",
+       "score": -0.67
+      },
+      {
+       "title": "Asian markets tumble on fears of further US rate rises",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNC1jOEs5cTd2M3dlcjFpZWJkOGRYaENTOHhRdDgxb1F5TmFaYnJvRWE3UVMzOEpDQUtuR296dzJWRWI0MktVQ0wtSzdFRjJReC1zZFBTbXltNndkQUVLM0VLcjRTZGxaMXR3WXE5UXdnSFoyaGZFZ3VZM1NTa0VWT2d4YTY?oc=5",
+       "publisher": "Financial Times",
+       "date": "2026-12-11",
+       "score": 0.5
+      },
+      {
+       "title": "Wall Street faced its steepest single-day drop in over a month due to AI funding concerns and Federal Reserve rate hike fears, with major indexes plunging and tech stocks leading the declines. The selloff also impacted Asian markets, raising investor caution globally. READ HERE:  https://www.financialexpress.com/market/global-markets/us-stocks-tumble-kospi-sinks-4-9-how-nvidias-ai-warning-sparked-a-global-selloff/4407071/?utm_term=Autofeed&utm_medium=Echobox&utm_source=Facebook#Echobox=1796958817",
+       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZzdfcWFoejJMeHI4azRDTVdOY2tUQks0X1ROcEFiWDJzOGFGYjA2R2xPeFpYNUsySTJ3NkxkM2Y0RDFWRWRtXzV1aDNHNC1KeDNfOFg2b2VlSXdEZ29ManhSZkFzTW5sVXRVa1NJSmNWdVF5dVJvZU5zQWxWVWoyb0xjeG9aQVFLUUswSzJPajN2ZEt1RDAtV3EyOWNNQXpIN3h1d1ZyTldhNUQ5Q2xhTzVIWC1WTF9RVHh1ZXZDMjVjUlNGWl84dExjYk9yc3ZfeHhFV1h0VjRheU11VEY4TnVGNA?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": -0.75
+      },
+      {
+       "title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens \u2014 Trump Slams Fed\u2019s \u2018INSANE\u2019 Rate Policy",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Wall street tumbles 3% amid AI fears and interest hike; Trump blames Fed's 'insane' policy rates",
+       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOMnVKLWIxUjlTWVh6QnFJWUJJa2d3NkdlbTFyS2Qyd1BPOC1OTmllNmF0X2JrSmMzNURPQUVpTlZNM3N4NU1LcTBvQ0NaSFZmRFJLcXZRay0zTnU1Uy12VWhYMjU3Slc4QUlDSlhPZlVBS0kwTm8tVy1JblpkZ3NIRnJEeFBoVjBiYjlzdGFzVWFLRlJMeW5iQ1VNYXZtaG84MHg2S3Y2RTFNaE9JamI2QkJMamtJYXBrVzd4QlpTeGpsVU5BLTFueVBaZ1ctSGlRU3ZEVEZtTFZoLWNraTg2WFM1T3lXbVM4bkNaWTZzVnU0c2wzRTNmb0NaSWJfQWQzWWRNbFdBcDAzNmxBQXhkT0Zla9IBmAJBVV95cUxObjFTeHZlOF9tdnluZGZPWTNuRWRwYV92RElWWlB5dFNDU0NfRHBjN2NtdWJhTktJbGZ5MHVGY3ppT0lfMWVPd3Q3NGYxZUVBZHdfNS1nQVNJemtLSWVaRGxOVnRnTDVNMG5pN0tBd0RRa0ZhbFl1TWx1WEFibE9TSGlnTlpYcGt0akQ3ak9HeDdnMWQxYzZYdWZrcHhPSVJaY1ZWU29ZSkRxdjlOSDdZRUdFbXhWZkZkRFBiZjJfQVVraVljLWtwWnVqZFI2NHFqUDc4cWkzT1A1UHJXcm45MVNvWGJhcFJMVUpHTWNtY09ueVJCYWZNVFhDSk4wS195NVRRZ3JpX09xMV9PcWk0dTZXXzdlbzhO?oc=5",
+       "publisher": "The Times of India",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+       "publisher": "Reuters",
+       "date": "2026-12-11",
+       "score": 0.0
+      }
+     ]
+    },
+    "Healthcare": {
+     "score": -0.2,
+     "n": 63,
+     "why": "Caught in broader market volatility and defensive sector rotations.",
+     "headlines": [
+      {
+       "title": "Print Edition | Wall Street Journal",
+       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yM19LWkwzX2ZNWU9xeGVUNzBTVko2YzV1ZG9KYkVpdDkzVWhjR0tLOF9zWXpwcUJIQlZMWjY1YldtQUJyZVR0Mk1kaEc2MWQ1cExsWl9Wc3FfY3hnZ1AtZkJ3?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Asian Currencies Weaken as U.S. CPI Data Firms Rate-Hike Bets",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM25LTVBReFJpYnBwQTdOcHFqLXB6REJtZVQ4UjVfZVB0RlJxakRqc1lwRTJUTHhxWFVKSGg3VFlTMGtUVEVpRThwUUs5M1VaM0Q2Y3FsdVI1WEkyNTZpQWRrdVZEQnVoUmVBdFZtZ09wM3AxdGp5Qm1LRlA0a3FUQ21lM01qbEUzb1ppcEdObTlhU3hT?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "China\u2019s War on Fake Goods Takes a Twist: Now It Hunts Those Exposing Them",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3Z1Q1JxV1RBTnpUS3BGMzByaDdRQ2NKLVJZYXR2dTRsV18tZHpUVDkyMGtGd3o2LTBBM0RHLWV1SWZJVzFIS3pjOTJ2emIteHp6Y0NVUXYwRWdGTXBwSEFGanZFRDhPM2xvWnRrTjQ3dFNJY0IzRFg4cm1RMEZuc2U4ODNxZGdpMVBWeGZUallybmx4SHFROWRoQTRvX2VBem84UXpZZWRET1BBS3JQV2pR?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Oil Declines; Robust Supply Expectations Likely Offset Mideast Conflict",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZzZfa1ItOFRsM1A5a0Vfbkw2cjQ4Q2RIYkc4M2J0REFwR3VvOEhNdWVqSHNtalVVcWVodjh3ZVlPUWNmY18wR3JZdXppV3EweVhlQWVySGNUZ3NzRkxLNDhfQ3MtOTA3dVp1SV9zRnJnNDY1VlY0M1p6elFRYTNGZmUyTlkxV2pzNzB5c09oeFdkdjlmeFVpcnloMmI2WFg5NUY4TjZHMENjRExMR1l6a0pQc2tXcmpRc3J3?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": -0.5
+      },
+      {
+       "title": "Gold Falls on Further Rate Hike Expectations",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQblVEOTNfWDhJTHpSRUJRVmQybm52MXlVQzFEMHY2cWpOczFmZVl0NzZWQTZ1aTNUM3dETW1fN0NtU3VLdjk0MjZUYmRSX2Q1aHExZ0tqZ0I3LU5mSVFqYVJVaHJqX0dDdEN5TnZTUDdiTVFiM3NOQkFuWmJvejhwWVVkdC1vTElwNkpkdDdCaHA2OWFrUEVkM3ptSWkyQk5vWEpB?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": -0.5
+      },
+      {
+       "title": "Exclusive | The Bitter Feud Among Top Trump Appointees That Gripped Mike Waltz\u2019s U.N. Outpost",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHhrVERDUlRDUXA0ekF6REpDOHZBVURyUlVmTEsteWpSREFUU01NaW1uaFlBeWlNcjBBVFlLQ1hlVEFsLW8zOUhmbXFTZVk5TFZSLUR5dTF4cmc4UDE0QkpZbmgtMWFmNjVGWjcySmJOUnVrZ1RBbzhnMnVOZHp3QmxjS1R6bWkyaHJVQ3B5RXNyajNVUjlmMHlxMjJ4bnVpQ3N5aWN5dV9oR2xUaDk3YldqcU93ZHo1V05jYjkweEYzZw?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": 0.0
+      }
+     ]
+    },
+    "Industrials": {
+     "score": -0.5,
+     "n": 70,
+     "why": "Data center capex pauses and economic slowdown fears drag down industrial suppliers.",
+     "headlines": [
+      {
+       "title": "China\u2019s War on Fake Goods Takes a Twist: Now It Hunts Those Exposing Them",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3Z1Q1JxV1RBTnpUS3BGMzByaDdRQ2NKLVJZYXR2dTRsV18tZHpUVDkyMGtGd3o2LTBBM0RHLWV1SWZJVzFIS3pjOTJ2emIteHp6Y0NVUXYwRWdGTXBwSEFGanZFRDhPM2xvWnRrTjQ3dFNJY0IzRFg4cm1RMEZuc2U4ODNxZGdpMVBWeGZUallybmx4SHFROWRoQTRvX2VBem84UXpZZWRET1BBS3JQV2pR?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Financial Services Roundup: Market Talk",
+       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZGVENm5HYlpJdDEzUV9oVF92MzU1Z3VKdXRSRkdNLVkwTmw1QVhLSWRnbmI4SzQ5NHJleFViNTNMTFF6NW9MRzRoN1dQa2ZkUTRBZVZfQk5xeldIVUtrME5DN1pVRmlfWVhmdjlfQW1ReGU3OWFIOVY4VWNfNy1WeWxR?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2YyY0pkZDBnX1gxLUYycmpPdzFGZEw4TGM4aVBDRExNWTRNNTNkeHNmeEh3aUljQS1mWUpidG1DREtqVWVPQ3l1YldHWVFqNURORE9VaFhiZFg1STFhZmx0dlVUUlVELXdsaUpSQmxmUXlRclBSWGM3cG9fWGxfRWhqd2phTHlNNDhsbkwtVWl1OExyMndWVHl6TVI3c3N0aHVHVnRn?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "5 reasons Wall Street tumbled 3% on Thursday: what Asia traders need to know",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcXYwWUFxT20xVEpRUW53MktOQVNaWEF2d0Q2NHp4STcwWTJ2MU9MSVFpUUR6dFVHbG1uZ1Q5bDBTMmVOdEF2b0VpUEN0Rl9Ed0pnUGtBUUZtUXlMVW0teXdJazJ1cHpzWXNQcldWa1h0b0tDbmRFSzVIVGVaTkdUY29idG5pb3hoWkFoZmFPT21HNEx6Nlh6ZXVnU2RzUnlJclBiZ0NqMHVsMDAwVTRNdU1Cc0R0aFgyUV82d0t3?oc=5",
+       "publisher": "investingLive",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHZsN2NnRXQ2ellRS2Q5cWFfdDR0VjVxQ1RWaDJmVTFWQUJxZHp5b3VxYm1jOF9tTkRaOVlTUEYyMFlMS1ExMTdfeGp5S2tETVBoUEV3WUdjblNzZ1pSc3JHZHdtZGtXMFBzZEEtUlFKR1QySWxfNkxldm9OeHhTMF9wTWlGRWpyanFsc0d3by1zSkgyR0xSeGIzb2s1alI0NFV5alJhcFh0amszcndTZkZn?oc=5",
+       "publisher": "Bloomberg.com",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcTNXeXlmV2hVRUxOaEhqY18yZXRVTjZLYnpaN2t2dDNOd2hCOTB0QjZaMjFuMHc4MVJMa1o2NHdjSHlKdUtNSFZaVUxpME8wYVZpZ3VPX3dBalMxQ1doQW04eFl0N2xWOWlGR1lJZkx0eGZGamwxem1aQjBDdjVOZ3N4a18?oc=5",
+       "publisher": "Barron's",
+       "date": "2026-12-10",
+       "score": 0.0
+      }
+     ]
+    },
+    "Consumer Cyclical": {
+     "score": -0.4,
+     "n": 40,
+     "why": "Sticky inflation and economic volatility weigh heavily on discretionary spending.",
+     "headlines": [
+      {
+       "title": "Xi Puts AI Job Risks on China\u2019s Economic Agenda for First Time",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFJUV2dEM0pHcHUwUl96Y0NsSmZMRXZsTmpqZjY1ZEFzLUVHNW9WSkhhd0E2WGhnYkxmZTZ3Mk9GR0ttYWFPYmRMakl1TVA0bHNXRVJoeXNTZlVESXFjZnFLRzJoN1Q4cW5GckNMZ3lUWjlGQUFhWFZucXBoR3RDUnRKMlR3LWhrQmZSaFZvTVZhX0xETldzNmZYYXlJNXJrVDNDQlFTSnFiSW14aElCVQ?oc=5",
+       "publisher": "Bloomberg.com",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Costco tops quarterly estimates on resilient demand heading into holidays",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnhDSF93VUllRkViRnhLbExEMEYtVDBuaWtUZW5VT2hnMXBFWEZGY3hrNzBLOENhU1RsWVdpY3lQSmZ0SnpZWTZxLURNNHBZTDhhOUF4cVV6VURDYi0zVTNGcEZZZ0tpeFZGcnQwREtEU0RsVmxPV2k2ZzZXeF9CelVRYmFtVEtlSW83WFBvSV92eDhuVm1xWG5OcUVfRk9yRFVoa1RYUzFHODhPOUk4?oc=5",
+       "publisher": "Reuters",
+       "date": "2026-12-11",
+       "score": 0.5
+      },
+      {
+       "title": "Exclusive | Fintech Company Plaid Plans Long-Awaited IPO Next Year",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUWJEanR0TlFDVUJWNFBIZkJ3N1NpdjB0OTdQNTdtTmVaNGxzT1pDMUdUaS1ZQURTZ2daSHkxY0JjS21YQXZpYzZFa1lPX3BSZm1wUW1sVWw1NWQ3aW9iZlFPdHJfSGpWaDliVk1HNFQzOHd1REhkYU5CUVNmel9lZkVJSUZqTExpQW5Ddy1HZDN5c1RXM1E?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "St. Charles School District superintendent to resign",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTS1ZRnVNZG1xYVVmYVpDTTk5bTVENlNMSkxWdUxEelVGQnFLckhBc180b2JvWkttUWJRNlF0cVIwLTBiM3ZfbEpOSTJ4MDBQdnQ1XzA3WVU3a1U5VEJBdmkzUEp2MEEtU21xU3JYZ2JPMzdXMVB3elluZi01UEpxeUtOTUhWbzZtSXM4YXl2eFhfOTg?oc=5",
+       "publisher": "kaaltv.com",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Costco earnings beat expectations, boosted by gas sales and customers stocking up on emergency provisions",
+       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYkR5Mi1oQzdBUURLT3k3NXVfSE5TY2ljQnhSRk1LeG1DckZTdEtWY1Z4RWZ0UlZOMWZSR2prV1BhbU91ZVdvY1kxMmpXaDFyZS1hdnhDZ050QWVzUDJoNGxqMDhWTnlIQ1Mzeks5QTNJY1NRYTRvRmgzVW9sZUhCaG1PWG5hRTJrSEdzbDRGRS14b2h0T2tzeHVFOHA3bmZKZjlnQTR1VkE1YWhicjNTMXJkdWpDV0VSYU1ScUwtX3VlVEZlWHZoYmV4R1lvUjF3THNJNGJlSTNURHhCcERQbTlGVGh2M1ppQjBEOG1oWkpLQnc?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-10",
+       "score": 0.5
+      },
+      {
+       "title": "Costco Earnings Rise Above Views On Surging Sales",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHhQRjM2OFp2NjFsbl9GdnBtOHdJWThaak5EMXRPWjZSaGYyNlptVGxBNkJTWlpkTlpBM2t0OXEzZ1RfdldacnR3WTlqeGdrdTBpVnBKV095M292ai1TdFlwZzBYSmZrc1VEdy15THRDYkY5eV8wYjRmYXBQVWV6dlNWN0NocDktLXNheG1EazBjc3oy?oc=5",
+       "publisher": "Investor's Business Daily",
+       "date": "2026-12-10",
+       "score": 0.5
+      }
+     ]
+    },
+    "Consumer Defensive": {
+     "score": 0.2,
+     "n": 51,
+     "why": "Resilient demand and safe-haven appeal support steady staples performance.",
+     "headlines": [
+      {
+       "title": "You\u2019d do just about anything to keep your pet healthy. And you know who\u2019s counting on that? Private equity firms. They\u2019re buying up local vet clinics and jacking up prices. I have a bill to stop these vulture practices.",
+       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ib20zYlNCazFka0ZGajYzVDNtT2ZnTzJaQUVTRVpxY1RrMkQ4T19yc0hVNXBRTVJOWUtBYWtaTnRIdTh5b3M4bXFqUXZiYlBOQmc?oc=5",
+       "publisher": "Instagram",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+       "publisher": "Reuters",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "From Rotation To Liquidation (SPX)",
+       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uS2pscVVZeFpnZWVTeUdUT013Rng5NldpZkRDVkZhYktBV1c3elQybFNpQ21FT0hjLU9DYkNvRzFzNktHak5zdGdVSjdodk1Kc294bEYwVjZ4cDNQLU94dm01VUxKaDdtMXE4dF9rS3gtRjhvRlJyTA?oc=5",
+       "publisher": "Seeking Alpha",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Bank of America warns a 5-year S&P 500 buying wave is running out of steam",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSkY0QTh4WmNhR1hSQm1qRE5fTTB1ck1CM2Uza1NKRm4tOUxOS1ZzSVd0aUdEb00wbW5xMDdfVWRXN2JHT3B1ek5tQ3BGWWgzV3lxTTJPVFVmRGRGczU4OFA1Q0lyZ3hPSFBUaS02N2lkN2MyaW1FeVlxTVVnZDlVenJKRDh1SHpkdHFhZWlR?oc=5",
+       "publisher": "TheStreet",
+       "date": "2026-12-10",
+       "score": -0.5
+      },
+      {
+       "title": "Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets",
+       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSzF3TUdtTElTSURVZWxHNWN6SjlnQXJMUGpwZklGRVRua2NXVkFLU2JoNjZ5d0ROa1o0eHc2eTBiYm1XN0N4QWhmWDJwV19MNXU3Mkg5UW9SWlhPaG8wX0pnRUROM3dUNVZ1V2ZabVozRjItTVNGVmpjZS05WXV4TjBDUXY0XzBaaTVKVDhrSzVJTW9BU1kyeGQ1MmRUU05DQ1pNN01JRTQwdDRXMVl0bDBqWlhVampITGFYNkNUY3ZWRmcyTXRoajhHNzN0VjN5U2VRQ0lQVk1XWFo5b0FwaUYyajlDU013UVlZQjVFZ1l0Tk5m?oc=5",
+       "publisher": "The Motley Fool",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Broad selloff in US stocks and other asset classes as markets digest higher rates.",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmJqRWxkTkdmQm1KdmNRVDQzOFlXTU9vMmdpTzVNVlZiZkNXdDctTWk2ZzFVY20yY1RDNVkxemRvWEFQSnh6cmFUZVQ2NW91M1VlZTJKQThyOUlycGpTcl9PcmZpU3dHMzF2c2VkZFN3MDlzd0h2LUREY25PaDkwOUxsczdnNnBZbGFQMk5QZ1Z4MjgtUGtDcnlUdk1lZVlpSkVLYTFrS2lYNXV6VGdCMg?oc=5",
+       "publisher": "investingLive",
+       "date": "2026-12-10",
+       "score": 0.5
+      }
+     ]
+    },
+    "Utilities": {
+     "score": 0.1,
+     "n": 38,
+     "why": "Grid upgrade demands and AI power needs balance out broader market losses.",
+     "headlines": [
+      {
+       "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5",
+       "publisher": "AP News",
+       "date": "2026-12-10",
+       "score": -0.5
+      },
+      {
+       "title": "Louis Navellier: AI\u2019s Selloff Wasn\u2019t About Fundamentals",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVTlXQkgzT2VlMHhUWUJPMHU5QWg0YThpeTY0U1lQaHE1bVRxQ0cwdDRFN19IYVgweGZNVTRuamppc1RwLWpMR0Vuc09SYW95Mkd6aXdNVzVxR1djTnRRYzN2TEFfOFhGTHRQNjFVRDh2NFBIWnlKRWIwdEduMl9LQ2g4NngyaHFha1ZzVm1zdjA?oc=5",
+       "publisher": "InvestorPlace",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "These 2 Utility Stocks Are Cashing In on the AI Boom, but One Relies More Heavily on Wall Street",
+       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUkdVbUxhbWpFMThhdE5IZ3NkMVRCRFVySzlUSkdTNFBjWF9wbzVLQi14SGtrMEtXQzVHTXZ6Q0RicUVRNlI3UU1sNTJwNW16ekhjV2VRS0plYkRrXy1VWmIzazE3a18xSzRYekJCTUdfek9fTVVrallaWnR2bmFibnRfbE9zZUp5NGdwSHNDOTZGcVZTcDZPUVZRYS1GbUVjZVVyZ0U1QXlfQ29iV3MwdzRKNTBMejFNdGcwLTl1YTdlbmhkSVRfeDdydEFzejBHLTE2bEVsSEo4LUprTTA0YzRyWkV4amt1dk9YMUtUblBEVkNudzFOdnB3WHVLaDU4UmRiR2E1OEJBbVk?oc=5",
+       "publisher": "The Globe and Mail",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Nvidia\u2019s 10-Q: The bad, the ugly and what the market may be getting wrong",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT2MyQXRsNm1qS19VNVJwa2ZlY29IRVJfbzk0aFZsSC1PdnhseWFsRUdsdXliZjRMVGw0ZzYwbHdBbmZsaEl5RDdhNVJwTFg1N0xvMThvQjB6MWl4clJla3JSTzFFaUxiTjVLQ2NSSng0M3BFc3VRUnZuR0J6c0c1elpvcnFxVGtWU3NLQ2hLTjdpTV94eHJPRVBhQ2RvZE12RmdHUnhfNkh0aEpScHluU1BMYW5BRjNVYmRQTGtHUjlwYnpJ?oc=5",
+       "publisher": "Investing.com",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "2 Utility Dividend Stocks That Could Add $15,000 a Year to Your Social Security Income",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLTcwdS1aSmdXRm55OHhSUEs4X0p5NU91YWxtdG04RmE4Z0pfbWswcjVnWUdFczBtV05QZGJMTmJKQ1BmVUxaRU9yRlI0VWdnREhDM2tvWUxVOUdCel9VTDM2MXNONHBld2QzamVFUnJuSVN1aHkyT2VaYmRYdHVfMUJyd2JOODBQTXhubVJKM19USEV3djd2OGVJN082SGhabndwd0pzZHpqd2R4LWRIMmNIWkdCQVR2YmtscWwwZC1uY0dfYTFF?oc=5",
+       "publisher": "24/7 Wall St.",
+       "date": "2026-12-10",
+       "score": 0.5
+      },
+      {
+       "title": "November CPI Inflation Steadies at 3.7% as Gas Prices Ease. What It Means for Fed.",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3ZMV2w4UU9tRXlsd2JJb19OUHJHTlJXVlpGbkMwSUctYkdJRlZWQW4xblV5YzJyV3JtOW5jbm4wT3JHbHBYaVRBaWVrbU8wWTVTbmpEbndJNWtMeWs1QUMtN0w1VWlhQmFYbDAxLVgycWU2N1ViNlB4RUQ5R0ZuZGRnTWptdw?oc=5",
+       "publisher": "Barron's",
+       "date": "2026-12-10",
+       "score": 0.0
+      }
+     ]
+    },
+    "Real Estate": {
+     "score": -0.5,
+     "n": 22,
+     "why": "Rising mortgage rates and financing worries squeeze property valuations.",
+     "headlines": [
+      {
+       "title": "Stocks dive on AI financing worries, lifting bonds and dollar",
+       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+       "publisher": "Reuters",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "As Oklo Signs a New Nuclear Battery Power Deal, Here\u2019s How You Should Play OKLO Stock",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORUFWZWg5Z3VvX1ZyVmpFUGxEcEhEdGJ6cFFpWHJwYWV2OHpvRXFWMzhyZlNUT1RnRXVTSFEtSDVNaHVEdWlDSjhveVUxLWV5amlYbk5JeE5zVnhwQ0lQRGtJU0RPemZUNl9kNy12d0h3TUh0VzB4SHFuMlhDY2tVRnEyUTlyQi1QYkg4TUZhVkRVWk42N1dWUEpCd2wyaUxEZ2VFdnQwOEREUFF2OEdhMUhPN2JJZ0dVQUZFMXItOEw3WWZFb2c?oc=5",
+       "publisher": "Barchart.com",
+       "date": "2026-12-10",
+       "score": 0.5
+      },
+      {
+       "title": "MSFT Stock Has the Most at Stake as OpenAI\u2019s Sales Stall. Sam Altman Warned \u2018Someone Is Going to Lose a Phenomenal Amount of Money\u2019 on AI.",
+       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQV0FFTjgxU2h1Wkp1bEl5RERBM0ViZlAzMUVhRUlqZUNKdkM5MGJOQ18yVGJFcllkNEJHdk94dGstMUh0NVhXUUp5NEpMcVFaTWVlVVA3aE1LM3BNRlZqcnVvQ3BIUVBMRFJfR3NZZTZfNUlfdVNrUnJmWW1wVGZ6RlNROXNrcTdSVklzVkRuRkpNcmpENUs4OE9zY3B3bFVPeWN3eHJFSEh2d2REa0pvWWlxb194dkQxX2E5V0w0OW9SaHEzRUpFZjltNDd3QkY5eHAwY195bGJYRjh6YTlqanBRYlBDMFByakNYZWhMdERkOXpyS0p6S1QxaXRZUjJrakZnQXdHOXQ?oc=5",
+       "publisher": "Barchart.com",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "A $30 Billion Reason to Buy IBM Stock Today",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS1RUSXU3MTNpZDRkUWZtN1puUHNQUEVIcDE4ZjVQektEZ1FzdHRqbWcyOFpLWlRQajBJVUxUVWNfS3RSVWFGcE5za2x2aHRJcFlIYmNDb0RobkJQb2lOQmQ5RWxkRExxdWNOVjVYZF9zXzFtMGNvM3NiVjNFWkNxUnQ4OWdHQzJ3MzJ2SFd3bw?oc=5",
+       "publisher": "Barchart.com",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Trump brags that the economy is booming. His dire warnings signal that he\u2019s worried.",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+       "publisher": "Politico",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
+       "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBBTy1pM1poaEROWTVTNDVTYVdvTDZEWmM1VDhGdlUzWW1OUXNvQ3RmZTVZQ3BGVlhvbTlWNFNhUQ?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-10",
+       "score": 0.0
+      }
+     ]
+    },
+    "Communication Services": {
+     "score": -0.4,
+     "n": 99,
+     "why": "Tech selloff and regulatory scrutiny weigh on telecom and media stocks.",
+     "headlines": [
+      {
+       "title": "Print Edition | Wall Street Journal",
+       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yM19LWkwzX2ZNWU9xeGVUNzBTVko2YzV1ZG9KYkVpdDkzVWhjR0tLOF9zWXpwcUJIQlZMWjY1YldtQUJyZVR0Mk1kaEc2MWQ1cExsWl9Wc3FfY3hnZ1AtZkJ3?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Asian Currencies Weaken as U.S. CPI Data Firms Rate-Hike Bets",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM25LTVBReFJpYnBwQTdOcHFqLXB6REJtZVQ4UjVfZVB0RlJxakRqc1lwRTJUTHhxWFVKSGg3VFlTMGtUVEVpRThwUUs5M1VaM0Q2Y3FsdVI1WEkyNTZpQWRrdVZEQnVoUmVBdFZtZ09wM3AxdGp5Qm1LRlA0a3FUQ21lM01qbEUzb1ppcEdObTlhU3hT?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Oil Declines; Robust Supply Expectations Likely Offset Mideast Conflict",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZzZfa1ItOFRsM1A5a0Vfbkw2cjQ4Q2RIYkc4M2J0REFwR3VvOEhNdWVqSHNtalVVcWVodjh3ZVlPUWNmY18wR3JZdXppV3EweVhlQWVySGNUZ3NzRkxLNDhfQ3MtOTA3dVp1SV9zRnJnNDY1VlY0M1p6elFRYTNGZmUyTlkxV2pzNzB5c09oeFdkdjlmeFVpcnloMmI2WFg5NUY4TjZHMENjRExMR1l6a0pQc2tXcmpRc3J3?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": -0.5
+      },
+      {
+       "title": "Gold Falls on Further Rate Hike Expectations",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQblVEOTNfWDhJTHpSRUJRVmQybm52MXlVQzFEMHY2cWpOczFmZVl0NzZWQTZ1aTNUM3dETW1fN0NtU3VLdjk0MjZUYmRSX2Q1aHExZ0tqZ0I3LU5mSVFqYVJVaHJqX0dDdEN5TnZTUDdiTVFiM3NOQkFuWmJvejhwWVVkdC1vTElwNkpkdDdCaHA2OWFrUEVkM3ptSWkyQk5vWEpB?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": -0.5
+      },
+      {
+       "title": "Exclusive | The Bitter Feud Among Top Trump Appointees That Gripped Mike Waltz\u2019s U.N. Outpost",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHhrVERDUlRDUXA0ekF6REpDOHZBVURyUlVmTEsteWpSREFUU01NaW1uaFlBeWlNcjBBVFlLQ1hlVEFsLW8zOUhmbXFTZVk5TFZSLUR5dTF4cmc4UDE0QkpZbmgtMWFmNjVGWjcySmJOUnVrZ1RBbzhnMnVOZHp3QmxjS1R6bWkyaHJVQ3B5RXNyajNVUjlmMHlxMjJ4bnVpQ3N5aWN5dV9oR2xUaDk3YldqcU93ZHo1V05jYjkweEYzZw?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+       "publisher": "Reuters",
+       "date": "2026-12-11",
+       "score": 0.0
+      }
+     ]
+    }
+   },
+   "themes": {
+    "war": {
+     "label": "War / geopolitical conflict",
+     "heat": 0.8,
+     "n": 98,
+     "why": "Iran conflict risks and Strait of Hormuz shipping disruptions dominate macro headlines.",
+     "headlines": [
+      {
+       "title": "Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONElTVE1jTEhhYkdzRDM5Q2FNbXRXbjFZejBSTVVMY0c1cVZnTm5RSDJaekc0R1lENV81X0lRNUVqMEhwdWdBVDRNLVI2cDhyNmJ2aEZ3dFhuaTdqc0VtbW1WcXZaTmJXQXBVeGZ2aFJXdk15N0Rqb1Z1N3R5M2VBa3kzcmg0OXBvNlZMeFRJSk9NNFRkUExDc2s5a2ppYnA2ZU1xV0ROamNzMUk2dGdVQXRGOUFzSHRoaF9MZFJHdXVjMWYwaW8yVEhxa25xQ19VOVFZ?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81b2VlTHRlZjdCcVB1U2pEcW41OXRzRkN3NzJ6SVpKZXppMGtTTENleFZiVVJMWkllWWV4VEozSXRhSDdzaktfOFR5R0NZMW9ESk1ZdHRjTDM0NXcyMlU2MGs4M1IwZXd6QmM1dVdVSdIBdEFVX3lxTFBubUIzRWFZWFRyNWFjVnA0QnFrYThsNk9yeDVtV0ItTldqX3czaHZ4M2RFc3NpZmlOdjBiRUc0YmxFVEpRTEF3QlNjalRSRFVKQ2x0QlRZWlFFMnQ3WUdNNUhpTWZFT0RSRTlMYk1XX3BJRUVf?oc=5",
+       "publisher": "CNBC",
+       "date": "2026-12-11",
+       "score": -0.5
+      },
+      {
+       "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5",
+       "publisher": "CNBC",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Crude oil slides as US House moves to curb Iran war, Netanyahu loses power in Israel",
+       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQLWgxR3FWS1M2NlZSbXJvSU9lNFZ1RGNUbW52ZDlpdTBvNEVlUEp5UEFxX3lpYU5jVGMwOXhRLVlYYnJFc2plTTcyQVFoZnhOelNpWXVRUUV4Rzk1QVdrZnBNLXNrVDlQZ1JDdzJ0WDBHOGN4V0hFMGVZbW01LUpSSkhYaEU2S2JaUk5GVHlkTEg2VEE0dURMWnJyejFIQzhhcnlzVTk4dnA3T1ZSMFVZU0dDYUVyMkgwVDZDYUlDaDc0bWNMV3ZfcWxHMkViMWg3cnZ5SkNGbE1ieEE4dUZMUlhjVmNaejRWVUh0N0hadHBtcjJHV0JaTl9VMDNESmxNVXhvY0JMbVLSAY4CQVVfeXFMUC1XZGN6MDF3Z21USGZPQUNfejNqQ2ZyS1JKa2ltNWEzU0xiU3BhMkhLUzBaMHdteGloODB0T195MTNpdUhxb1E4Nmp5TUVMR19JNXZldHliX2lXSnVLV1ZPYnpZeUhHWV9zdXo2ak40RXZqZTN4aG8zOEFfdnlwUEg0QjdLTHZZTG03ZkpBekREMmVTSGpsSGkwT0gyWERicWF0WTU5dWM4ZS1ObHdtT0VXNjNHaVdUcVR5bTdQaVRIcF9qVFF2My13aWliTUtSbmxjU3c2Slk5SUZLVWdxT1hINDNUVU5fSWpNWGppZmVpeUtvUF8tTFBIa3d2Wmc0NzZMOW92S2tDWENtbVJB?oc=5",
+       "publisher": "The Times of India",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "PISTONS at 76ERS | FULL GAME HIGHLIGHTS | December 10, 2026",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DNEZ1OFNDNW9jR29pb0xubmxKQlFZTTc0enpELXNPYmQ5QWhtUlJRaWhWTTk0aUhjcHdZMmd2eEE0bFRBMXM2V0hJYWR0dWExT21PcUZR?oc=5",
+       "publisher": "YouTube",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster By Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDFWeU5jaXEwdWJIcDYweTFrcW8zc3ZOYnFzYjQ4aEZpN3EzUDdSZTdDb3JVbVNUMVVQR2hycWxIUjZaeDE3Qk05bXp3NzlBZl9Yb3FhQ1pRZ01Mc2d3WFZBSXR0ZjV6NlVfRWZ4ZUJZb3RVWHJXbDQ5amx1eE5XZl80bFJoRklTa3QwRGhCVE1GVW8yM21XcjZtR0V0ZEdETXI1M3NvV0ZtcEE3WEU4V3h4NHpNaFplME5r?oc=5",
+       "publisher": "Investing.com",
+       "date": "2026-12-11",
+       "score": -0.5
+      }
+     ]
+    },
+    "ceasefire": {
+     "label": "Ceasefire / peace deal",
+     "heat": 0.5,
+     "n": 39,
+     "why": "Hopes for Iran war de-escalation and U.S.-China trade truce extensions.",
+     "headlines": [
+      {
+       "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5",
+       "publisher": "CNBC",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "College sports bill blocked in House, probably ending its chances this year",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaGpwVzB3cW5QX0Q0Zy1lNmNROWFUbnJ5YUg1M0labnJuVEFVcW1QZHU5MVVCNk41UERfSUlFcUxWTkNESThBemJaYWl2YlctTGdGREJ5X1d2a1EzS0pmMUxUcTU5eEEzTWx3MXg1QzgxTi1IWDZDY3d4YWVDb0Izd3BVdXNDYTEzUzNuV2I2SW5QelRQRFR6QXQ2NFFTOEUyMDl2RFBCaXJNOWtoQ05va08wcUQwYVhCVzBoM3V3?oc=5",
+       "publisher": "The Washington Post",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Westpac tackles issues at its SME business to win APRA peace deal",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQUh2c2FLYng5WDdWOU4zdWIxR0M2OGhLdXNlX1QtaFFGTVpYQVJxU3EyazcwVUQzRHlRYTFoM3B0c0lwXzZUQlVCWHdBd3JMa0dIY0syaEkzVnJwbUprVklpSWppcUUwdDZJbjFnUkEzNkY0Wl8taERBQ0hpMDVnOUdSYXIxbTlqNDU1bzJRaGRTcHFIcXRCd2gzbnRkUVBUZ3FvMnF2ay1vaEZNNEp2dmhqVQ?oc=5",
+       "publisher": "AFR",
+       "date": "2026-12-11",
+       "score": 0.67
+      },
+      {
+       "title": "Corn Hits News Lows as USDA Hikes Carryout: Beans, Wheat Hold Gains",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdFZIYUlqMThxLVBXUTRjaDJxUVNkRUJrUno2b1JQd3BYQ3l2Y2dGU2pvU1ppejEwcDhSeHg1cTVTSnowMWgwR0ROX015S0l4cThwdVRGclJ5WXQ4b013WUtFWFJVWFg3T2YyYVEyd3dfcmlrY2p3ZjYtcmdkVFRPUlBpOXlWYVRxQTFHd1FVUUhfZGZxdzQw?oc=5",
+       "publisher": "AgWeb",
+       "date": "2026-12-10",
+       "score": 0.5
+      },
+      {
+       "title": "Trump Says US Will Extend Its Trade Truce With China",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
+       "publisher": "Bloomberg.com",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Corn sinks near 6-month low after USDA slashes exports",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc1BRYVpTX05nblFDQXVsMnk0ZzVZd1o5bDZlaS1DOUY5cDYzSHVWems3YVc2b3Y4YThPTjdlejVQSjAwMWJFY25ZdjJWWUpVTnNrOWduTzVUMjV0bVI0akowcnkyMzQ4ZGpMLTJTdm41YmRDYzN1ZjhMYUxQVFlvby1fUHBjWkhfTlVleTcwYw?oc=5",
+       "publisher": "Farm Progress",
+       "date": "2026-12-10",
+       "score": -0.5
+      }
+     ]
+    },
+    "china_tensions": {
+     "label": "US\u2013China / Taiwan tensions",
+     "heat": 0.6,
+     "n": 83,
+     "why": "Chip export violations and tech curbs keep cross-strait tensions elevated.",
+     "headlines": [
+      {
+       "title": "HR Manager (1 year Contract), Taipei, TW - TaipeiSpaces, Taiwan, Taiwan",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRFA0S0xhMjF3UVRzNUpVdUpzb3hGZ2NLQW05QW1LU29IV1RIOEhqQ2lVT2h5X01JdTRaeFVaM0YycDQ2NHQ0RUkwdFRuSWlGOEhHVzNhc1dzRWtBSTBaN002blZBaVl5dXkwSFM4NDBkY255NEVjWERUNTZUVzIzcHo5UmtpNl9jWUhETw?oc=5",
+       "publisher": "Cognizant Careers",
+       "date": "2026-12-11",
+       "score": 0.5
+      },
+      {
+       "title": "Lithuanian lawmakers urge Vilnius not to sacrifice Taiwan ties",
+       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Oa3hHaXlYVUFyeUZoNWxnekU0WjNEazI4SGpGQ3JOVVh1Y2xVUmpGMlBOaWYwXy04UVJXVHlmanFwdHppZlBETTFxeGg3TnNqWklrbnlUTGd4VWxGZW5kOXIya0E1LXptOEprZnVOZ04zeFFLSmo5ajN3?oc=5",
+       "publisher": "Taipei Times",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Morris Chang says TSMC operational core will stay in Taiwan https://t.co/MrmbtiEBvI",
+       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83YzFPRDJiYUZhN3EzbS1SQTM1UFA5T2R5UUgxZDc5SmpUcm4wa2F3c3VSaGFYbEhUWWlfeU1nM2g2azZOOHhtaGZIclYzWGE5aFhxT2ZsYU1JZUYxMlBqM3JBaw?oc=5",
+       "publisher": "X",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Taiwanese-American HIV pioneer David Ho receives UNAIDS Humanitarian Award",
+       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBY0ZRMmU5UlFaYmxBWl94b1FGdzRNX1ZWMWdlbFUxQnZzVFBRd2FRcUZGb3JBdkd0UEtTSzZUS2VZclplYVlJNjBUa2tPanA5bTZWU0Rscw?oc=5",
+       "publisher": "Focus Taiwan",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "MAC dismisses Chinese complaints over ROC flag in GTA 6",
+       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tNG9MaDV5d0MwYmszN3VIWHNiN01HY1lfcjdEV0RhdUsyTzVHNlVRc2U1UkFwRFZaTFlUN21QNVE1N2xGY2tuT1BYUGxGczVTUG4wMENzdEctRTB2TWFKNDZNNDZCOERSMWVlQ1pXSklKeld6YVFRYWZn?oc=5",
+       "publisher": "Taipei Times",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "From Sanger to Taiwan: Teen's water innovation earns international recognition",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZMOUFFb0FJN290alc4dVRQbTdjcHZQVGttVmp2LXdhaVVmWVljc3M3UXhiZXZOZTZMVml6a2tQazhRRElBSS1vbEJPWUtyVW1BYUFfaHViOF9vRmFTbkFIaFZFZnY2M2k5VGxXazRuUC1Hemx0aWI2S0kxTUxnMTJYM2RaX3dRRnVRYWI1RUZsamlBRkladzNJM0VRRDNqRVhDN0s4d2hzQ0hNMjFJMENn?oc=5",
+       "publisher": "kmph.com",
+       "date": "2026-12-11",
+       "score": 0.0
+      }
+     ]
+    },
+    "critical_minerals": {
+     "label": "Critical minerals / rare-earth deals",
+     "heat": 0.4,
+     "n": 8,
+     "why": "Export bans and supply chain shifts in Congo and globally.",
+     "headlines": [
+      {
+       "title": "The rejected lithium idea that now has $4bn to make it a reality",
+       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZmFhSm5TNlV3aEhjNU1RUUVXYnhVMVFPOUtJYW1OcFBWVzJuakVfUkVmemVMbWtRcGZBOW0tZGZYZ2x3eE4wdW56T2Roc1JmQTBhR0otbkx2QklWTGtERXRVaVRTakpibmZiWE1vYXpTMGVILWNsemJJdndKcHdiaVJqdElwS2UyYkl0d21fZG9lX2tHWjhVVVlfWmp3d1lLVGR2QV8wRFZNWVBiRmN1MVZUT1pUZjBpLVdVT3pLd3gyQ3RNMWNEZ1VXaGdXTHRNUllDQVFaRGlNa3ZwSmpGWkNkMGJrSTV3WWtycXNUNXU0cTBXMUpOVko4alRtVktXa1VyX3NvYXFydnFDcEJJZWR3?oc=5",
+       "publisher": "The Australian",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "US critical minerals deal stalls as Barrytown gets fast-tracked",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbWk5ekJudk1od3dHNUc3ak5iVFZxX1JxTFlzZVFfNGd3YnpnczhhQ1VYUjNkMUxVRGpJVE5nNkZMSDRIYlotS3NjdE5BVGpvQ1lnelNIb0VmS2VEcW5YbDFILV85SnliRnQxNGd2THJVRG9MQVZaVGI5MUdldWN2UUpNUF9Vb3FqSGg2Yktka09BOXJjM2c?oc=5",
+       "publisher": "B2B News",
+       "date": "2026-12-09",
+       "score": 0.5
+      },
+      {
+       "title": "Rainbow values Phalaborwa rare earth project at $858M",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3NXMGt0Vml3ZmdXVzZBemFic2NzZTl6bVg3bTQ0YnJkcUdMUGtvdnZ0OUg4TEpLX0FSM1U0V0xxcTJrTmwwR2h3QjhmTDhwWFpjQk9NcVRWX3o3Y3hKbVZIZXEzRElmekg2MllpMnVXelRHT0xCLWE2N0RSaFdRYVNYa0dOXzctVjNLbkJFby1yTzdWS1dtVHNBRk9ZcHNS?oc=5",
+       "publisher": "The Northern Miner",
+       "date": "2026-12-09",
+       "score": 0.0
+      },
+      {
+       "title": "Critical minerals trade booms, but export controls drive volatility",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd1A2VXJ3d1EyT3hLOG5POUhaOHdWUTJheC1jUXFaUVVwNHNta0QwWFM4dDhUYlFSQ3JtMUV0YlF3S1JoWW1kQ0ZlZXQxQzR4dkhub1c4dkxNeHM3S1dUSTlBQlIzenZCb2t2UU9jRldJRUFnWmVXd3VSX21sS1BBcjMwRWFnci0yWmhSUmotZUJaQWV6SEZUdEE2TmlzNHNQMG5XUlFGUQ?oc=5",
+       "publisher": "Global Trade Review (GTR)",
+       "date": "2026-12-09",
+       "score": 0.0
+      },
+      {
+       "title": "Congo Reimposes Full Cobalt Export Ban as Prices Slide Below $20 a Pound",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KNVFNRTA0dWdvMEFMMDR6azR4YzhkZktDaXZySEFoM0dxbGZ2b2Z3UjE1ZnM0TFVlcHI1ZFg1cmdKSldnTmlRVmFQNjllcEV2TTdwemFnbENPUlBFaWlCUGVlbjVsNU1KSVNDd3J4ajNMaFlOMFE?oc=5",
+       "publisher": "BigGo Finance",
+       "date": "2026-12-08",
+       "score": -0.5
+      },
+      {
+       "title": "Op-Ed: Congo juggles cobalt prices and politics with renewed export ban",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWlFTSndRcC1HQnFIcXFFUWRNaUZHZ0d3cmFMaVpRNFdfU18wNWlHT25JREVuRGk3d284YS1rVGFHemZsM1BFWmVRT2JUcTA2aGRqYm5VTW9WX282eWJhb21vR3ZYVC0zTXRHS1Npb19rRTAxMndpM01JMWduRE1rXzYzWktzSDEtWlZFaEJpOThncE9BRl9DbVdrMERrOHc?oc=5",
+       "publisher": "Mining.com",
+       "date": "2026-12-07",
+       "score": -0.5
+      }
+     ]
+    },
+    "sanctions": {
+     "label": "New sanctions on major producers",
+     "heat": 0.7,
+     "n": 46,
+     "why": "U.S. tightening oil sanctions on Iran and targeting shadow fleets.",
+     "headlines": [
+      {
+       "title": "U.S. tightens Iran oil sanctions as Trump vows to keep up pressure | ANC",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QdGVfTUdqbWZMX0o1bkplQjJpT2w4a2N2ZERUaThSYlRPZ2JCd0F3QS15bURHRFVYM3g2aVk4QVJOVUUxaERSNEc0VWJ1NE9xdmJOaDdB?oc=5",
+       "publisher": "YouTube",
+       "date": "2026-12-11",
+       "score": -0.5
+      },
+      {
+       "title": "ANC 24/7. . U.S. tightens Iran oil sanctions as Trump vows to keep up pressure | ANC \n\n #ANCAlerts",
+       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeDFFWURERk1yZ2JZTkxoZGdZZ1pnZjI3ODdnbVhMTkY3b0pQYlhqV0RUaC1YeVRnRTVXeEhsT2ZwRUdtY0hyNmJ0VnB4UXgyUWs3UDZqNE8yUG9wUVlDZUVuU0FxZDBqMlE4MG9qRW9GTG5fTTVZZlo1bHo0eVBTN194a3FaSFROVU5iWHFmOXF1N0N4RnRrWm9vYWNKRzRNRmJNWVlBMVJqaWFqZU9kX3N3MGwtNUpTZjctN1ZQNU5fcjdJSldqR1ptdUNiQ3FlOXh0Nw?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-10",
+       "score": -0.5
+      },
+      {
+       "title": "How Iran Bypasses US Oil Sanctions Through Hidden Trade Networks | Dr. Ahmad Salehi | Asia One News\n\n#Asiaone #Asiaonenews #Iran #USSanctions #IranOil #OilTrade #ShadowFleet #IranEconomy \n\nIran parallel oil trading network | Iran bypasses US sanctions | Iran oil sanctions | Iranian shadow oil trade | Iran oil exports | US sanctions strategy | Iran sanctions evasion | Global oil trading network | Iran shadow fleet | Washington Iran policy | US Iran economic tensions | International oil trade | Dr Ahmad Salehi interview | Asia One News",
+       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbmpJLVhNdVJKSVpsenRzNV9aa001ZkN5bXUwcUk3NURVYTFmS2NTdkd4cjRuWDNubXVLUkRZY0ZaWnVsd0FodWJDaldTU2tCNl9mcUFubUNmOU5WeExWSnB1WkdfY1BscDA4TmVMUXpNNWxlUjFwd24wVXRFZURIbFpXVzNvSXduOC1MMjdfNjljRWthalJscHFVanlZdnBXdmp5MnRtOTRSbzRLUlg0VVlZYmFOODVjbi05UEpWeEJRMjNOUWY2OVhCWHduMXd6ZlB1NjFIbzZfQ3N3ZXZtb3gwNm1YZw?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-10",
+       "score": -0.83
+      },
+      {
+       "title": "How Trump\u2019s War Is Squeezing Iran\u2019s Economy",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNVpNWFlIZkFvODlUTnpyaEdIbFltS1l2ZlN4NXZhZjRHZjhONjJRVHlNTWwzbUZYUmVsWFFzWXhUbE9SYk5JemtKb2ZObE5neGJyN0tERW1ZeXd0QWE0R1RtYTE0OHZSOTg1M1pUQnhNMWZqZURqUzRhZ0o5akhGaVREQ1hpdmpfR0I5VjV2R0l4cmhoSHh1YzVqZzZ0T2lBUXRaVmdHa29Mb1VmSFJBQzlDZmdvRFhjclFuRGdHZm8?oc=5",
+       "publisher": "Bloomberg.com",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Oil Market Rises on Houthi Attack and New Iran Sanctions",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZVZNYm94QW4zZWpBSHBIZUhfRzhMV0sxeXJPY0pvdW5mQlBNcjVvTlExLURXT1A3MTZhM0VkZHUxVjdhTkE1Nm4zZEl0d3ZVZHFzVzdKb1NXeWJWZ0ZtVkJ2bkV5SHlTX3h5d3M1RkNLNU13Wi1CcXdYOWd4MjZJdHdQYTVHUVhBUk4tYXltVTI?oc=5",
+       "publisher": "Sprague Energy",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "CENTCOM says blockade cost Iran over $35b. in oil revenue, Iran may enter 2027 with none",
+       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95U3FFaWJ0T095dlkwZmNrM25yVGxzZkFOczR6UVozdGdLQUlBbEtJeTFobmZmVGFGY2JPQ2liNXl4NHo2bnhBREs0TXVzX1R3Vk0tbHpYSG9NTG9oNjh1clJSQW94NkhrS3c?oc=5",
+       "publisher": "The Jerusalem Post",
+       "date": "2026-12-10",
+       "score": 0.0
+      }
+     ]
+    },
+    "oil_supply_down": {
+     "label": "Oil supply disruption / OPEC cuts",
+     "heat": 0.8,
+     "n": 71,
+     "why": "Tanker fires and naval mine strikes near the Strait of Hormuz threaten supplies.",
+     "headlines": [
+      {
+       "title": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVRqY09mRE90SU5sVFV4OTdwakVvUlA4dkIwRUtzaXlTTkZqX3pYaFVycjV1RFFMS2lXSUJTaVc1cloxV0daN05GaFo3QS1uWE1Mcm9KZG1OSlN2WUxTaHdrbUx2Vk9jNTYzbWNNQ3VSS3RJWXBZVTE1UTNxaVJOMzdtWDQ1YkxzOVJodVJkSlZPYzhvd2J0aGZURUdSdG1OVnQ5dDVUZlhjdWY5QW1TcTlvQWplZw?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "\ud83d\udd25 Oil tanker catches fire after striking naval mine east of Strait of Hormuz, Iranian navy says\n\n\u2693 Navy says vessel entered prohibited area after disabling positioning systems to conceal its route, leaving it unable to continue sailing https://v.aa.com.tr/4155231",
+       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRWdFWlFlUzk4TVJSV0pLejJScmhqYXBiRUljOFhtTFBTNFFPZkpibVNyZDdwQm9PaFRpaUF0V3hMS1ZGeEs1ZDNPcVI2Z1JEVTdYaWlWejRhY0RwZEtJdkVWcWdIY0NDd0RQc3J2QmJFdE9mRldhNkJGOHBaTGdpUXVueDlSR2tzTWh1VU1OSzJhX1dMVTVXM2N2TURrUXBkTXVCUmZyQlZvVnlCOHp5Q1lPMllPV0R6eVlEYXl1eHl3STJMNlA1U19HZmd1RHJYYWNiaks2NDNsMU8xLXM2aTNLTl8?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVjBlaEtYZDVORnQyLW9LY3oxQ0RvU3pFNlNKSGdNVm5aa0dfd2RwY3pzcXRhS2s4cTdqRnpqcGRSb3k1NnRDZk5fWTVxLVAzem9qY29PejBEZ2hza3JXLWZDZDN2TnMtbTFWdTNqZTFTOS1NbWxmUjAzb0lNLTJibGpHSk42YS1mMU5RZ2tjQjdiUFlyRnIwMVExWjZwUC1zZlN0a0RNemNzYnY5VU85SUhGYi1PZG44?oc=5",
+       "publisher": "Anadolu Ajans\u0131",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Israel\u2019s new prime minister promises change after toppling Netanyahu",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3dkRzc5MTZad3JwdzM0Z2lrZ1plN0lmTUNTRmlWajRQaHdzTXMwUF8zXzU0MHZ4UTM3cm5INTNrV3ZMRjFqVEc5UjN3LWVDZkR1ZnU3ckttVG1vTlBSNDYtbkU1LUdaS0RJT0RHOWtRamdrM3c5akxPcWNvRUo0WTV3eERUS1R2ejd5blR4MDRObzE3VFVQQU1TR0tzYlRGNkRFSWtqQQ?oc=5",
+       "publisher": "AP News",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Iranian Guards Claim Three Oil Tankers Caught Fire in Strait of Hormuz | Dawn News",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56cU5zdThTVHo0SmtGMlo0a3hHUjhmRjQ0Mmw4dExPcXYtUk9zNDZEVEtLNFpONTlubmFrX2RlQlRzLWRxR3dITnVORDIySUltZ3l4ck9B?oc=5",
+       "publisher": "YouTube",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNzRGbWtLaG9sMHNBVjdURVVvMk5LamtpbHJqN0ZLa0hPQjBHUW1rem5SNU1zMVJLbmpRLUhzUFJBU3hqWjhxajRUZXdzSW9jZmtzOXA0WmtfWDdRXy1XaXBSSng2N2hER19WOGRXTlc5V1pVTHUtU0tFZGRNVl9KbWszUUFleWt4ZlJRb0h5TWptLWM1YXZkRC0yYzVpc0FlQ2NibWl0N1hfQzU5Smh0Q0VR?oc=5",
+       "publisher": "gCaptain",
+       "date": "2026-12-10",
+       "score": 0.0
+      }
+     ]
+    },
+    "oil_supply_up": {
+     "label": "More oil supply (new reserves, OPEC hikes, Venezuela/Iran barrels)",
+     "heat": 0.4,
+     "n": 3,
+     "why": "Emergency reserves and Venezuelan cargo imports offer partial buffers.",
+     "headlines": [
+      {
+       "title": "China Imports First Venezuelan Oil Cargoes Since Maduro\u2019s Ouster",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLTE1V2NfOTNsOUZfM2lhcGZ3SmFnb2VNcjVUSHJhRXR1MVlRd0FWWDQ0czl4a1FRajREWXpnUTVpNmJyLUwyNktabm9mQ2FGMkxibENkcmo0aHA0N2p2T0kwcnBiQ29vWkdZTGZKUHJlanNER1JsYWpSVXNMS3JDaTAtaURVXzhHY1hfRF9acHFtX2YydUU3d2pnYWhvQm4tN21rN1NVeTB1UFhZMFVtYkswZng3QQ?oc=5",
+       "publisher": "Bloomberg",
+       "date": "2026-12-07",
+       "score": 0.0
+      },
+      {
+       "title": "IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzFtVE53cVpoZVdYX3lseGJEUWwtYnlwd2FSU0JVazltdmhTT1hmRWhOSHNGZ1RoQnVYaHlVdlRGVlgzREI5WFhPRHU4QVNPM2QwUW9FVGxKOUM4TXhmOGZONHpRaXIyRGhsb3hTN1F1NmdkUGN6LUZ4LW56MnJfWmV0RGJWQUFUa1RPYld1a3dVYkxZQjNxdUFuRGpsT2M?oc=5",
+       "publisher": "EnergyNow",
+       "date": "2026-12-05",
+       "score": 0.0
+      },
+      {
+       "title": "US emergency oil reserves fall to lowest level since 1982",
+       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfQTMwZmUySTBDV3RDbW96aFdZTXhXN0VacnJZVTFaLUhhcDdGeXUyQzZKdGp1cDZJQkhucFdCOU15YjREVUJVZjRCa2ExY1lwbkE?oc=5",
+       "publisher": "Iran International",
+       "date": "2026-11-30",
+       "score": -0.5
+      }
+     ]
+    },
+    "drilling_policy": {
+     "label": "Pro-drilling / LNG approvals policy",
+     "heat": 0.3,
+     "n": 4,
+     "why": "Regulatory reviews and export volume approvals shape domestic energy expansion.",
+     "headlines": [
+      {
+       "title": "Oil Industry Protests Norway's New Limits on Arctic Offshore Drilling",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0o3VjVoMzEzT0NxU3FnZENyUUtCNGRVaVlOU1l0M3diZEhEcGpGVHhycFUyWng0Q1BuUTZRMDl0MlQ0RmdkZGhNczg2LWhLNnk3YVVjdUZWMUdRMklXMWh2cmxoamVIdUdPNzc2UkNOZ3ZZekxsejI2M3NldVh2eXZLYXBieU80WW52YTlSQ0VaTE52cnFqczVhQmo4UTA1MFFzenRTcmx1SV9O?oc=5",
+       "publisher": "The Maritime Executive",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Trump\u2019s Push for New Offshore Drilling Off California Faces Growing Opposition",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMnZ1ak80ZmM1eHZTRHlydENHMDgzVHh0aGZ2bmFxaHVFRkFjUEpiVDJ2TEFncnVSTVhKQWZWWTItN3F1b1NJQnZjWUtycFpXTjVNQ3FFTElwVWstbDRnSkl0aHg4TFluQjJNUGVCNWZueEIzVk4ybXRvaEtyNElSMVg5SkxVQVVtU2FKRC1HclZfSEdPUjRiYlN2M1htLXd1N0RrdlpER0JNUldy?oc=5",
+       "publisher": "EnergyNow.com",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Federal review targets California coastal program and says state agencies are hostile to oil and gas",
+       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPajJsWExMV1hwZWZqS2dhM3BWWFkxb0J3ZmJRd0MwZlZvbF9MNURCbHdPQ0JxUDYxT1Z6R0VLNzdhRDBxbXAxcE0tZDY1NzY3N2tCbHNkd2ZEYjBOUVM3czQxVVVrQmJ4VHNCT1NzdjllclpCSzJVZFhaLTl2V3EzaWZWUmtmSjNoUC1obkNQNUhWMF9CeGg2WDhvanhmZ3dpbDVKWGRCenFFeEZ6REtkVzEyZXYyamZWQW9pbHFpYTZiUl9Ud1hpTng5dmRjanQzQkhEZ2RCUUs?oc=5",
+       "publisher": "MyNorthwest.com",
+       "date": "2026-12-09",
+       "score": 0.0
+      },
+      {
+       "title": "DOE Approves 15.45% Increase in Corpus Christi LNG Export Volumes",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQmtsX0xNc1lIOWFIRVhaVWctb0FaNzhGZDE4NldHMjRsellrTlJsNlhiaWxRbTg1cl9LSXdRNHV2ZHAwM1doTGNLX0dVV2IwWFI2bUJQOVJZNjlJYUdCM19adkdDNmlTRmVHcE1yVUFTVUJlbHE5ajVlckJ5ZTN4Tzd3dER4OV9aWEpYcXU0Vlc5SWtyLWc?oc=5",
+       "publisher": "PrimeXBT",
+       "date": "2026-12-07",
+       "score": 0.0
+      }
+     ]
+    },
+    "climate_policy": {
+     "label": "Climate & clean-energy policy",
+     "heat": 0.3,
+     "n": 59,
+     "why": "State-level net-zero policies and renewable energy reforms face pushback.",
+     "headlines": [
+      {
+       "title": "Fortescue. . It\u2019s energy. \u26a1\n\nWhy are we incentivising burning diesel while cutting support for household renewables?\n\nIt\u2019s time to get off the fossil fuel treadmill and build energy security for all Australians.\n\nCap diesel fuel tax credits for Australia\u2019s biggest miners and free up $2.5 billion a year to help make it happen. \n\nWe can\u2019t afford not to.",
+       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMHViX0xWXzVkeGdsSS00XzRiRFhYT2pObDBQOGlmSU96UUtIRV9LWXZsWFdpVGlnWlVxcEtwVWpDZklmb3JubjV1U2xlbXkyendWV20tQ1ZTS19faGtxbUNMRnpnc2d4eWtUcms5SFp6cFRsamxFZ2xLVDR1MVExRDNtRDB6d2hYaUZyMkhBOWZiaHJKOUxvVE15UEpuRTA4ZDZPc2V5RDZvaXR6VUQ2cS1UZ2hfXzBLTnNPQjUwNEJrLWU5ZDE2RFE0RnJtSlVoNThxVmh1N0djdnZBNXFpVndPN1pUeGFpY3c?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Edison International Board Elects Steven D. Powell as Next CEO; SCE Board Elects Jill C. Anderson President",
+       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbjRzcFNWZjJuNU5VY3VwWVNReDE3a3NWQTc5bkRLbWE1b2tsS1k5R1lnNEdBWXNlODRkdm5pUmE0NXoxX20xbXU5UXFpMm1iWGV1eXBYekJUOUhrLUxYdFVFQ2E5TGlZNVRMV3BsX1JVNEhsRjI2bnR4V0F2ejh1enVsU29Xb0tGemI0RVBERFpOLXMwS0FDNlFVbU9SM0VlSVhTT3FZaDZOUTdkMEVNYUJrVS1BNjdNYTNzSmhocmY4WmpZcXdDZGotLWczWXdkdWdTaTZKWDc?oc=5",
+       "publisher": "Edison International | Newsroom",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "New Mexico Gov.-elect Haaland names new heads of state environment and health departments",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQclpIMExTS0RCd1lVRGFUZHYwOHZiTzBxTWM3aHhyWUJQNFhnellTM0pHTE5DcjFsTlFDY2FTS20zWk1CQzdtalZsVWduSHpmeEUwRTRSTWJldDRucDJxTDQ1RHNhbDZ4b0FaRGE4VlJYNzhIY25YSE1xa0ZWcUlIa29SazdyR012eXBnX1l0ZWRlNk16SGozRFJsNXRIWE4yM2hzLWl3ckJTYlFxZ1ZEX3NTakxhdnpVbzNuaG9n?oc=5",
+       "publisher": "Source New Mexico",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US",
+       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZlktZzB1ZEI0elV3Qlg2WHpUSXZQcmpMMTVYVGhxeTF4aFNNWU5pLUxRT3dISnBsZWJCWHVmZmFBNDVJM2E0d1VnaXZHTnlsRTRFQmlKdXdzTWF4clFTUWVUVkJEV0hSdzgyMzBVYUdURVpzb0YyYlNjbFJGamczSXI4bTRLWF82ZFdiZ21VQk9FNnhqeVBUR0JncFc5bVRTbGRZY1l4RjRUZ3NPSVprUHF3cWgxekF0NXp4d3J1S0poU1RJcWlVVHJQOEl1RmFUdXpfcVJNUG40dVo0ZFFpMEE4aw?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-10",
+       "score": -0.5
+      },
+      {
+       "title": "Germany approves renewable energy reform package",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclpiQngzbE5VZzBRY2t4TXpLcmFYZnBGc2JGLVVNLWt1cGlhaE1fYVN0T1ptYksta19rQ3EwQWw4T21mV3J1X2t3R3E2VUM4MUZiekNlSUJ3X1JmMTk0QzdyS1RkSS1fMFQ0M2pRQ1ZqM2dXa3NLSWo0ZWIyVzFGLVRBR3JTSjRfU3NfOFF2UEkzZWMzVmtUcjF4Y1laNGQ5Rmc?oc=5",
+       "publisher": "Reuters",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "In a World-Herald op-ed, David D. Begley urges the Greater Omaha Chamber to seek repeal of OPPD\u2019s net-zero policy, arguing it threatens affordable, reliable electricity and Omaha\u2019s economic growth.\n\nFull story at the \ud83d\udd17 in comments.",
+       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbUw1bnpldXUxWVFOSW0wMkxydFl4Wmt2WUJNYjFjZy0xVFFyeE5FRW5CZU50bUlmSjl6TGh1c3lWQW5KOUJCQmFvOEM4dC1FYW9WeUtxaEt5WmFOaWltMHdDNkhpWHluMUYzMXJiSDRrc2tRbV93akV4THVhWE9FQmhRUE5zRlg1OUdZZzdEdUw3QjRWeFVtMkthbkZHcUk1NUpCdkZ1NWRmM3VjOWFuczlUMlR3bVJjYndZS3dXWFJSZjBWdGZqamR6cGRJTmJSb1NYTHVncng?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-10",
+       "score": 0.5
+      }
+     ]
+    },
+    "tariffs": {
+     "label": "New tariffs / trade war",
+     "heat": 0.7,
+     "n": 67,
+     "why": "Impending auto tariffs and trade deficit pressures drive trade war anxieties.",
+     "headlines": [
+      {
+       "title": "New auto tariffs? | CTV News Windsor at six for Dec. 10, 2026",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CWFRFem1wazNETXREMS1OXzNQdDJ0WGE5M2tTVlR0WnRCdUljaGM0cTY1TEFnc3dCbVFGX0tGakZyVVVKRXJQVFBtUk5uc010THdJZlF3?oc=5",
+       "publisher": "YouTube",
+       "date": "2026-12-11",
+       "score": -0.5
+      },
+      {
+       "title": "CPI Report Live Updates: Inflation Edges Down",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLU5ubDR3ZUpVYWduQTlwMHJ0UHhMWXBxcUhVUVpKM1lLSkt6Ykxpa2hWN3dzMDVRMldVcVQzZHduMGhXdF9nWk5FSjRXN0txVmhBYTFoOGlDVlVRTDV2LW03T0V6SEUxUFp1ZkF3YkhzMWItRHVZWExMZUZGY190NHBiNVI?oc=5",
+       "publisher": "The New York Times",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Costco profit tops Wall Street estimates on tariff refunds",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXhUdmZuWHRaakVUNHlsZmU2Yy1KNzctcGZRdk43UmJBVzJpY3pEdTBfM1k4ZWFTZFVrbHNkclhoTmt6SkZ6Y0k5dzBBVjBjNDEyVFlpenlSUktLd05EMV93eXhOUGFWQVRUNFhQdUloN1FyX21yeW5sMFEwdjVHdk1kVmtTY1NYYnRrdHVWVUtwRDBtSFNiMjgwZERPbFVhcnpBbWxiVQ?oc=5",
+       "publisher": "The Seattle Times",
+       "date": "2026-12-11",
+       "score": 0.25
+      },
+      {
+       "title": "Impacts of potential new auto tariffs",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wcXZUaUNTbjhObXhLek9jQzlKZ3NTS2hRLXZiY1dPT1hYWkFQdVoxeWFsdlBEVlJGTF9YZHJ6RzktYmtVdk1OTG9SQm9XT3R2d1Q4STdR?oc=5",
+       "publisher": "YouTube",
+       "date": "2026-12-11",
+       "score": -0.5
+      },
+      {
+       "title": "U.S. ambassador warns higher auto tariffs likely coming Jan. 1",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSUlqenRjRWhWS01pM0ZfMkp1THJRcl94TGhOOFNTNFhWbFhlWFpteHltTUNvLUJVbE1GNkx2QzZnZDVUU0JqU1RmTnh0bW96S1ZYVW9oLUdRVlBGWFl0c2ltRUZraFFKeS1TakFOdGpsQl9sTUFLUDM0REVpX0MyVnIyWlpwVEM0UlZrSWk4TnVJclZL?oc=5",
+       "publisher": "Toronto Sun",
+       "date": "2026-12-10",
+       "score": -0.25
+      },
+      {
+       "title": "India-EU Mega Trade Deal! 90% Tariff Cuts Could Open Massive New Markets for Businesses | News 18",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHSXMtQ1JucjBXajlCZFFQRVgxaHBNQnZRNnNwd2NERHUxRTl2VUF4ajc4cTQzemtPTUJmZ095WWszMTBmV3BxTDZnd3I4QmxzOEZROGJR?oc=5",
+       "publisher": "YouTube",
+       "date": "2026-12-10",
+       "score": -0.25
+      }
+     ]
+    },
+    "trade_deal": {
+     "label": "Trade deals / tariff relief",
+     "heat": 0.5,
+     "n": 45,
+     "why": "U.S.-China trade truce extensions and targeted tariff relief negotiations.",
+     "headlines": [
+      {
+       "title": "India\u2019s Modi visits Canada with a free trade deal in sight 2 years after diplomatic expulsions",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQTZMcmRvX3hheXlpdzRLOURGbmktUk9pY3ZVQk5UUlhmNmV1V0c2X0lCZDRsbmJoR1MyM2JqQ21hNjdySzc2aV9LaEJiWmtfS3MwWVllVUI2ZGEtZ1VMQzdlS0FMbUhGci1LNC1YY0REbm10dElVSDRqYjktMTVDOGQxVFdfeXpCX0ZaQnM2cFpGRnduU1VVaVdzZENXUUlFM09Sc19B?oc=5",
+       "publisher": "Midland Daily News",
+       "date": "2026-12-11",
+       "score": 0.5
+      },
+      {
+       "title": "India's Modi visits Canada with a free trade deal in sight 2 years after diplomatic expulsions",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01aUlfX0xwU1ZaOXAteVp2QWJoR0U3UXdJbDBiVGtMbWVyUS1IbmdZd3hpX3E0LS1sS1c4Y2xIcU1zcXdORmFHa1gwWUVGdlpjNWYwYS1HME5sT0pHQV9VVEk4MWNwMzE3UkFJYldZamlHZTBGQ0hkNEhlbVZyUQ?oc=5",
+       "publisher": "Newsday",
+       "date": "2026-12-11",
+       "score": 0.5
+      },
+      {
+       "title": "A trade deal sounds simple\u2014until both countries have to agree on the details. \ud83c\udf0d India and Canada are working towards a CEPA, with agricultural tariffs, rules of origin, market access and labour mobility still under discussion. Swipe for the editorial breakdown,",
+       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ENU9QR084aUE0Y2t4MUJYNENsazdvd1BfajB5d1FFejRkNFg3V081Qk9IY3g1V2FIREpybXdDQkZ6c1VLTnJZM05BdDdldmIySFE?oc=5",
+       "publisher": "Instagram",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "President Donald Trump says that the US will extend the trade truce with China, ahead of a meeting with President Xi Jinping next week.",
+       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWnA4M1o2alA4SklBUHhOS19SaEpNT0xwb25yZUE5d1MyTmdEQ25HOUdCSFFyOG9feG5ILTFhaXpiSTUyemtydWFWNE5ncURURlZ4cnE4N1NSRUxDakZKeEdIamJLYjlwU0hvcDZaUEljRTBuQzMxX2Z3TEVHZU1aYVJGLXp4dW00ZDhPeXJ4Nm8weXpsUGtlUVlrU0lOX0NPcmtRZ21IQUwwTHViRkhIc0xjREt5V2lRcXByMWlzWDVvWUNMdHdDb0c5Q1h3M0tEU2tyVUpvNFBjQXA4UXg5eQ?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Trump says U.S. will extend its trade truce with China",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQTllamt0MXRuQU50a2lpc3k0aUNtWWxNYkE0d3VJS2k0SWRTV1pOZE40bEJ2bWJ5aURJTEt4dm5Yb3ZacnV6cnlNOWlMbEpHLS1oTDlZcG9BVkVra1Q4Unl2UkRldTYyVk5TQjdyOXJjMWlQSEQ1TnJWS3JHaXRLQ2g3TFVRMjBq?oc=5",
+       "publisher": "The Japan Times",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Trump says he will extend U.S.-China trade truce",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVnJ3S3Z5X2VQcTFKX3JVN1ZsbDRIY0xoaVpvX0oweGdrWkhxNmlJVzYxVTBUSEd3M3QyaHlfaWJYWjZ3bkZYU09hNmtsNFhTSHVfTTdrNmN3OGRVcjNfaTZLWkJ0aC16RUhFTFBuT3oxWnp5MUVWWUpOR2xZSHZBeEpqQkpyRnNCMFEyeWVNN1Y?oc=5",
+       "publisher": "KFYR-TV",
+       "date": "2026-12-11",
+       "score": 0.0
+      }
+     ]
+    },
+    "chip_controls": {
+     "label": "Chip export controls / tech restrictions",
+     "heat": 0.9,
+     "n": 62,
+     "why": "Sweeping investigations and congressional scrutiny over semiconductor smuggling to China.",
+     "headlines": [
+      {
+       "title": "Jensen Huang Pledges to Remake Chip Business to Prevent Smuggling",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnZSR0RQLW80RTBybDVfaXVBUk43RDhOMmlLemNncTBES0Z1V2tWZUFhSTNVdF81SndFMnZXSV9xX0ZicnNqRmRjZHhUSWxHVlAwMTV3d3VNZUYtX0dUSXphMWdtWDluOFAwS05KVXdfRVVlVnNOakc0VFVBRThYaE9Sd2Y4cklEWmIzZW1oY3JsX3FpZnpRTHU3ZnkzMzRfcll4ZExfbWJ5cmVWSFNJWENNUQ?oc=5",
+       "publisher": "Slashdot",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "China\u2019s Strategy in the Race for AI Chip Supremacy",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR2loMnFVdTE3ZFVhcHhLeHdfQWxRczNsNGZFUmZKa0UxdUVOb3NLQUhOcnRuQ1BVSWlXSEdydVVMVUctUnNPQ0pGNDd5X3VXa09Jc1ZMT0lVeTNiNTFlZ2k0YzgzN0pwdmV3VDk4c1VUeVpDN3F3R3BkaUpMNUFTTU9nN0hyY1VrTnh0MjNDUGJxMXFFS3RkUDBmdmMtZ2R3bU5V?oc=5",
+       "publisher": "Bloomberg.com",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Looking For 'Clear Answers' From Lutnick on Export Controls, Says Budd",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lSldTVGJKZ3BlVDB4UUFIOW9aUmgzbVE5V29lR3lpRWVOcEY3NkNFU2x4bzRQdS1zVHI4QmJVb1EwbkhrZXdUdGVMakhnSTdpby1aMGJR?oc=5",
+       "publisher": "YouTube",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Nvidia docks Jensen Huang\u2019s pay to $1 a year",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZWx6SU1Zc0NFQ3dvQnFmSEVFTGZ2SWlJYkhoYmdJTVRmZmx2ODJCYl9YWEhuOExqWjQ3VkJWdGlsaUh1M3BtSE0tbGNVRUU4NDZnellBa0FvNGd6MDBuU1hGQjI4MWc5RzZ2V2QxVGhKZFdyUU5DVmR1MWN4alVMWGVhbEtFZHpYV1hucEcwSkdLcjd4?oc=5",
+       "publisher": "Los Angeles Times",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Lawmakers air concerns over AI, export controls heading into 2027: 4 takeaways",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQUpXekJuSDU4RlVwYVhhUER3TGVCY011VDNjTHlIOTJmUTZHOFdQWHZzR2R4dEFmdFhyUUlzN0p2ZV9sQTg2cXZHVTZrV3paZVZtT1plRTJOUDVpU3I1a2VoM3g3NU14S005STV1SG5KeUxsclZwWnZFX2pfaFFSeUtXMHBXNkZySUl2VTZn0gGTAUFVX3lxTFAxa3k2bkplOVY3bG5fLU1UYTE5OFZ3cF9PNWY1TFBWQlBZb29zWF81NGFfa3NaLXpkNlhsdGt3NG5CcnlUbkkyTFdZLTNfdWJrZl9jY2lzaWVwdlB6VFY1VWtURHZkcGY1NXpRTkxIWERObDh4OXQ3aWhSX0hERTFSYTFYcENwR1FMNkJuSHE1YUVrUQ?oc=5",
+       "publisher": "The Hill",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
+       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbEJoS0hrODZ3WVg2YW15bVBJZmpCTmEyeUdLMFJFdDBXQTc3RUtqcExHQTRSb2lyNkZJajZwdmROdnUxYVNwSmpOazE0QU8zenVXMDV1dGJjNmo0X0lrOU1MX3lpWFU3TXlsaDNXR193RHNuTGVCZEFJZS1PdVE0OF9WRHNYOFJJYkVTOFRUazVsNloxdk1pTGJnNVc4LVFIMGVocnB1RmZDUF9lQzlzUWxtM1hudXdYM2F2QUJOTG41WWp2ZklTTWh0VmJnRUdQcDFIRFo0dERuU3R1Q21uXzNyVU8ycU5qbVE4?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-10",
+       "score": 0.0
+      }
+     ]
+    },
+    "shipping": {
+     "label": "Shipping chokepoints / freight disruption",
+     "heat": 0.7,
+     "n": 88,
+     "why": "Record tanker freight rates driven by Middle East shipping risks.",
+     "headlines": [
+      {
+       "title": "Goldman sees tanker freight rates staying above historical norms through 2027",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcW9ocWlDc2ROV29WOTJMNFJITEJIUFJTUTc4VDhOME1Bc0dxLVllYmo5cGJjUnlrZlRTMmhQUHJjRDNlVXN0czhoWTVROEVUOUhVN1U0NThBbi1QSHN0UVMwd0REdjhjUV80REVoUFo3MG9QVm0zdXdNSVZGcFFyWjMzb0pIVllqUzhNUXJPai1LeEJQOGtPckRKNmFxRkZObUFKUS1UZE56ZXluS091dTB4NHNXTERzRkc5aU9XRWxvbzBo?oc=5",
+       "publisher": "Zawya",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "High freight rates keep bulk carriers away from ship-breaking yards",
+       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObkdUbW9nbGFUQmVraVpQWmlKNng0SXR3MWVFWGo2UkY2TlBwOXFIUFFEd1NiSThUa2ctYXhKdXkzLUw2R2ZOMFgweG56MkdINmtVdTdBYnBaSGh1MldQX0Z6X1MxY3R0eDU1bWZYZ2tWNmotU3dGQks5OVlqbGR1YmpYQXJMaDFXa1E5MFdVYWZ5RWpRa3BIX0ZTemppMHIzamV4cFRWTzdZM0ZJaEVoeE52aUN0eVJsd2NoWGhfSjdjNVJCMjJMUm9Wbm95aVpjTEIwVl81YjnSAdgBQVVfeXFMTXlwSnR0bmJhRVNqM3B6SzR4d25Qc1NIbktQMVhVY2s3NG5IbU9JOUg3V256SF9SUDFGbnJSWjRiSWpLZUdTaGo0LUEtdE83VVh1WWlzNXFzdDJnX3JSUmx3dWsydGp4Y2ROM01meTB2c0VxLVc4dk9XZUV1MVI0RGt2X2pCRjJjdVFQUXpWNzQ0NjJKVmVWbEpDT2paWnpFR3h6Q1BBZVZuZDVtOF8xbkhBTlNiX3Y1UmVKSGg0OU1vaDhxRzdYX1o0LTMyZmFoU3JDQ0hQMkQ4?oc=5",
+       "publisher": "South China Morning Post",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "The war has triggered a surge in tanker demand and sent freight rates for some voyages through the Strait of Hormuz to record highs of US$1.4mil a day.",
+       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOXMzeTVnMXpDUUhWR1N3UWVZSjVuenh4YUFKTVRVM2F5U0s2cTdkUTFwa1pMcVMxdEtGSFBqVnBwTXRuUGF5TncycXBDUUoydG9pYkFMazFmbHFydklJanVLZ2NRR2d2UXc4Rlc3c0JnalJWc3Z6U21NYk5nOGtUdGNVMXVyZnVzNURXeVowSktaTUJFdFhrY3NNX2U2NmJvVVotTlRHM3ZfRUdPUVFpX1Q3eGM3aE5fcldLSzc5TkJWY29QUWx3Z2JnN1I2aUN3M2NWdDZuY1hsNXM?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.67
+      },
+      {
+       "title": "Will AI Lower Freight Rates for Truckers",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQk10cW1SU2czcDRUNzdud2ZKX0FVUmtvbUd2LXVtQXhlSHpiX3dOUnVHeWJ2X2FiOVpZaVg0d0VxUExjdk96UW03MTQ0OVkxZXZnZDZwX19GUXNfUjQzY2FWdzNETGVzTERselk2WTNVWV9kbS1heGdwY2p1UFNDYTRfaDgzSno1cmhOOTk1aW9abmV2THZTdWdubk4tYXNmazVMVkstMEtXQTc3OTZNWFNhSF80OTltZFE?oc=5",
+       "publisher": "LinkedIn",
+       "date": "2026-12-11",
+       "score": -0.5
+      },
+      {
+       "title": "Montakhab Suez Petrojet vs. Pyramids FC Odds & Predictions (Dec. 10, 2026)",
+       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41WE5IUDdZblZVb1E1MGN2TDVOSW1LYmtxODNwN1g5WFZXNFZGRDh4dm14Zno3emctdXZlSEtoVFBWVUUtZHFTc3lqNTZMcjk5bzJzZ3NCTUUxWW1qVmlmVnVtUXJIODlOX1E?oc=5",
+       "publisher": "Polymarket",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Higher freight rates look great on paper\u2014until you check your actual margins! \u3164 On What The Truck?!?, DataTruck's JJ Heredia explains why calculating true cost per mile and profit per truck is a moving target. \u3164 #Trucking #CostPerMile #FreightRates #What",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mZlNXck9qeXBpTlV6akZ1emo3Z3o4dXNaNEh3VzN0emtYczFreHMzdVJiZXA0b0pDamhPcnpnanZsOTQ5a3RhS1JoUzZIdDhHLTdQODNB?oc=5",
+       "publisher": "Instagram",
+       "date": "2026-12-11",
+       "score": 0.67
+      }
+     ]
+    },
+    "rates_down": {
+     "label": "Interest-rate cuts",
+     "heat": 0.4,
+     "n": 73,
+     "why": "Trump administration pressure clashes with a hawkish Fed delaying cuts.",
+     "headlines": [
+      {
+       "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane'",
+       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjJ1bTliMkNhTktGaFdRaHE5eU45eEsxUGc4RWxfd05KRGpKNUZ3WHNQdldheXFRU3Uxbkp0UGkwbHlkUkprUk1JbzhoNG1JSVhfMDFuUUhSR3kyQUhwanRBd0FPWU1XQ0ZhQmxPaVQydndFT0pKTGtncXFDNDNNYzhFOXFwX2d2N0xadUtZeERoN2ExUU5lNkNHWFhaZElXOEE3T3ppa1FFQ2R5NUVqTVNoWEMxOXk0eTJJbUp5dl9xMmxQODg3d0hoR2hHWGFlZGlwNTI0UmVaU2c?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Inflation Was 3.7% in November, Helped by Falling Gas Prices",
+       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ycFRUVk1PY3p2MmVldUxFWXo4dllDOUhCVW9meXFYSm0waFpuNlVUb3M4RzFjanJVZ0pieUdkYjc4RnUyWHdpSmVQVklUc3NtaktRem43aWIxQlh6UVBXVEZHN1p3VFFsdVh4TEo0Vy1pejN1djZOZFExTQ?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Trump brags that the economy is booming. His dire warnings signal that he\u2019s worried.",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+       "publisher": "Politico",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Trump Pushes For Rate Cuts As Fed Signals More Hikes In 2027",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdHRET3p3SERFbVcwNXY1S29vRXdqUW9RRW83bzJKOVBfRGJ5NWVfX1V5WmtGZE0tVGJxelk5Z2xvRXVSNW9fVzFwZUlxbnh1QjJPOWxpUE9fR0NIRkRuYmxqTnk4M3lBdTkyRnlPTW1QbFVIQUJuUU1rSzQ3d1MyWDJfLTYyWWxIVFhVRTJydDlQSkdSUUlGQg?oc=5",
+       "publisher": "Forbes",
+       "date": "2026-12-10",
+       "score": -0.5
+      },
+      {
+       "title": "Fed rate hike exposes Trump's dimming influence over US central bank",
+       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWmMxS3BhY1hDdlNwVHk2QXprelRacV9LeFQ2XzNHWG9IbkxkNzI0TFZ1RzQ4YzhGM0h4dVpmS3U3NGxtaXNRb1VfOTFiOXdXYWN6MEl5d1V1ZGowM2pOQU5VeGlkems5eDVScnljWWo5c0tudkozRFRzcnZJYUFBTUZUaW9tMnl5bjBQXzlPNk8wc09sc09udS1tSFozd2NLQ01fUWtfMFJnMGhjTmlLcmlJUWx4TVFsemJYRnU1cEtYVXZWWVZ2bmRtLU9Vcm8?oc=5",
+       "publisher": "The Detroit News",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "November CPI Inflation Steadies at 3.7% as Gas Prices Ease. What It Means for Fed.",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3ZMV2w4UU9tRXlsd2JJb19OUHJHTlJXVlpGbkMwSUctYkdJRlZWQW4xblV5YzJyV3JtOW5jbm4wT3JHbHBYaVRBaWVrbU8wWTVTbmpEbndJNWtMeWs1QUMtN0w1VWlhQmFYbDAxLVgycWU2N1ViNlB4RUQ5R0ZuZGRnTWptdw?oc=5",
+       "publisher": "Barron's",
+       "date": "2026-12-10",
+       "score": 0.0
+      }
+     ]
+    },
+    "rates_up": {
+     "label": "Interest-rate hikes / sticky inflation",
+     "heat": 0.9,
+     "n": 97,
+     "why": "Hot 3.7% CPI print cements rate-hike bets and triggers market selloffs.",
+     "headlines": [
+      {
+       "title": "Asian Currencies Weaken as U.S. CPI Data Firms Rate-Hike Bets",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM25LTVBReFJpYnBwQTdOcHFqLXB6REJtZVQ4UjVfZVB0RlJxakRqc1lwRTJUTHhxWFVKSGg3VFlTMGtUVEVpRThwUUs5M1VaM0Q2Y3FsdVI1WEkyNTZpQWRrdVZEQnVoUmVBdFZtZ09wM3AxdGp5Qm1LRlA0a3FUQ21lM01qbEUzb1ppcEdObTlhU3hT?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+       "publisher": "Reuters",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Gold tumbles below $3,700 as Fed raises rates and signals more increases next year",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVUkyeVJnQXpZZDBYNzNpa2cwclBHT0k2b0hET19udU85LTRtV3l5NEx1bHp6R205cFdIUWdiZnptSGFqMXIzRDViQWlaMTVIcnY0Zmw3NDdLRFItOVF4S3NUb25TOUYwSmVBSlpfZERNUDlWM1dtNm1HcmRXcVJEb0dHeDNhQ0hZY1pDRl9CRng4S2dXSjExbm91czNPeFNkZk5YMjN6Wmw5eFRSWnFNbVp5OU1Ca2lsOUVYWGY3WXF5QQ?oc=5",
+       "publisher": "FXStreet",
+       "date": "2026-12-10",
+       "score": 0.5
+      },
+      {
+       "title": "ASX Preview: Australian Shares to Fall as Fed Rate Hike Bets Rise; Wesfarmers Probes Bunnings Data Breach Affecting 70,000 Records",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDNTYzlWcjk0VmF5dlBxanROdDVUclZVOEZqbHRGMG16ZGxLLXljaE0zUklZVjhsZ1k2OTR2bFRiNkNENExFMG9iU2w4SS1XaXJWMktCcXl2QmJ3NEV2cHdtc1B1S05vb3dQU0FaWmROeE50amYtZ2w4ZGMza0tKbl9pRkYwMmZyX0FJ?oc=5",
+       "publisher": "Yahoo Finance Australia",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane'",
+       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjJ1bTliMkNhTktGaFdRaHE5eU45eEsxUGc4RWxfd05KRGpKNUZ3WHNQdldheXFRU3Uxbkp0UGkwbHlkUkprUk1JbzhoNG1JSVhfMDFuUUhSR3kyQUhwanRBd0FPWU1XQ0ZhQmxPaVQydndFT0pKTGtncXFDNDNNYzhFOXFwX2d2N0xadUtZeERoN2ExUU5lNkNHWFhaZElXOEE3T3ppa1FFQ2R5NUVqTVNoWEMxOXk0eTJJbUp5dl9xMmxQODg3d0hoR2hHWGFlZGlwNTI0UmVaU2c?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Jim Cramer Says Wall Street Keeps Underestimating Fed Chair Kevin Warsh",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYlk4WFdfeGRBcFpURzRqN1NvMGVRM2hodElhanFjX195MXpjNEFROVdWX1dZc2RudjNodnJxYjJpVlRWYXFmOF9hb3VBQkh1U21CVHJEV2pXc3cya1ptRm1vMzNxQmFBck5fX19Gd3BxSGI4Zkh1elFxQzBOcWFqX2VhWHVrNEVYeEwxemFFbXowaVlwY1ZB?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-10",
+       "score": 0.0
+      }
+     ]
+    },
+    "recession": {
+     "label": "Recession / slowdown fears",
+     "heat": 0.6,
+     "n": 52,
+     "why": "Flattening yield curves and aggressive Fed tightening fuel economic storm warnings.",
+     "headlines": [
+      {
+       "title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens \u2014 Trump Slams Fed\u2019s \u2018INSANE\u2019 Rate Policy",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Thunderclap of tax downgrades heralds economic storm ahead",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRFN1a0dwZlpHSGpJRWlJdmVhV1dYZ1NVM0FlemFyRi1kUk8xZTczbnVlSUdRaFc2NGVZVUdVU05UQjZCUTU2ZTdFYlRIN0FqMkl2STB2bmpvd0F3OUdDZzhoaXNrNlFsdjNaTG1jNm9iTW03ZWlyT01jR01ET3BtREI4TzdwNzVoeHlST2FCSVBFZ3VGcTgwN2tZcTBxSWVhV1gyYzNBdkpkSEU?oc=5",
+       "publisher": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Do you think the U.S. will face a recession in 2027?",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2dUR050cVduOGtSa1JvdDF2RHpLaDY4ajJ0WXRldTRVRkJqUmZCeXJxRHFNcmFzT21FWm9NZDBGVzVCOTlZeTZURi1EcEQ4eFBKeXFEZkRKdVBWcXhCZnFVMnZfdk9qQWNvdWd5TFZMVnpVT2FKaU15WFBDSnh6eHpDNXpUemxtSi1iNGg2bVNnbG5BRENRRE1lbHR1OWdDSFBkeFVxTTFaLWFPZHc?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Chalmers says Myefo will be \u2018most responsible\u2019 ever as Labor looks to reset political narrative | Australian politics",
+       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVmctVkZoa1I1aVl5ci1aaHlJSU1HMTRjUElTdms1OHd1ZlVfelN6blB6TWpUU2JnWklKWkRhbzFmcmVWRWN6RThaRkZrQ241SzdQUHpGaTB0ME1mMG5CcDhfNXRvVWNsOE1YRWNPYWFENmZDY0tPNkFWeXpDa1phRzdjQnVCZTZIUUhBM0dUN3dKWUs3WktDbkh4QTRUUGtqOERNNkx3M1hWdVVDSDRNX0puNWtfRWFwM2c3b0htVkVqTW9MTnJ4c19XazFtNW1OY256dEdGQV8wSXZTSG9jaU53?oc=5",
+       "publisher": "The Guardian",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Boeing to lay off hundreds of workers",
+       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51LWZ4LUgxb0drZC1hT3NKZFFPMVBkRTBJeEtkMFR0dUpPX2ZCclJRcjRra3FUQ1M1VzdIOXFqWUJTWjhSNG5kTWNmQWFqdjdjc0Vla2dmeTNSaktvUFRXb1BqSmxXOVFSQUpCYnNfZExUM244TEYwbNIBfkFVX3lxTE9jbWxPU24wXzcxWVJEbHBtaWEySEFxRkM3SXhWck1oTnBFOWFQY1BuTF9PdEJTM1FNZVFEWWtVdUtPRkYwNXJFUDJySnJVV0V5bUNWcTFnOWhUZ1U5S0pXa01STW9ycTdSME5CTXZtY3R4MlJrNmpVdlF6Z1RhZw?oc=5",
+       "publisher": "Fox Business",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "The Bond Market Is on the Brink of Sending a Scary Economic Signal",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzdNWkZ0aW4tRUxHa1drVUpWVi1YNFUtcHhhd1kyWWxHOHExY0NhZjVsT1JhemI0aVVEZE92X0VBOTN5Y2RpOERUYUNFR1lVSDBCUmRQZGg5QmtWVTg0SS05cTZwVEg5ZVlHdjJTbkVzZl9KaDJLYXRzTmd2dXRUQlN0TzFNaUNjZFNhOTlyWDEyYTJ3ekliVkNjWW9kM3JLVGluMUMtUk10ZmZj?oc=5",
+       "publisher": "Barron's",
+       "date": "2026-12-10",
+       "score": 0.0
+      }
+     ]
+    },
+    "stimulus": {
+     "label": "Government spending / infrastructure / stimulus",
+     "heat": 0.5,
+     "n": 55,
+     "why": "Congress races to avert shutdowns amid bitter defense and spending package fights.",
+     "headlines": [
+      {
+       "title": "US House blocks $1.15 trillion defence bill amid dispute over Trump's Iran war",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTng1aDRUWUVaeGU1blVONmNyTHVjQVNRSlpSbS1VOFR0SXVOVVY0T3F2Mkl5MXJiY3pwbU1sZy0xSzVSZ2FtYmxlSjliOVdrcjJMR1NuNk1XV1VSNERyV1l0a016VDRhUG9zMTFQa0JRMDU4dk9sSmxwWG1sbzFWclptX2J1WC0tc0JUUnB1azh1TXRUOVU4emhqQldQRm1zSmtmbXkxTGFRd29GdGlvVzlncHdNNUk0UE45ZElWZVnSAdMBQVVfeXFMTjZuSGU4WDZMUVNyc2VUdkFNazVMYlpPYVFOODMwZUZTVzlHa0kzMVJONnBuNkdSZ3pHRXZIN0VldFp1WUhDZlZjNU44QmZnX19TM29PeVVKeHB4cGR1bno0cWxqbmxqTzRNZDlQd2JEQWxZbEpiR2pITS1iLU1ILWpMb0tKOHItck1nNlY4YXRTYUs1NkhlTUZoU3VuODVrM19NS19ya0FjaDM3ZnNGN21lZE54bGREcHRSMmFuc3NxT0ZxWTVEQ2tlcEtPakVuelU1WQ?oc=5",
+       "publisher": "Gulf News",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "The current budget slashed healthcare and food assistance to support tax cuts. Thursday, Beshear suggested that lawmakers use that money to reverse those cuts. Read more below \u2b07\ufe0f",
+       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZE9OY0EwWE9wUzFCcFBxQW1hbXZfbzFhN3FmcjM3NVJXV2M0dllBSE9GNktoQlh0VU9GeERxUEdPMVQ4Uml1SjNXVGtpWEZIY2sxNDFzMTBiMndxTWxtd1dtLUlnZmQyMkVDb1owYVJ6Q1lrRVRsdEFqMU1YRzNVLW9vVGl4UDFGNDNxcS1wWGZWcVgyZFVQalZpWHlFRF9JbHRpMU9MX1VKd3A4MVV1SG52Nmw3dzR5UW5laXNyWFRBaG1CVmVoN2txQmd1R0EtWFBQYg?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": -0.67
+      },
+      {
+       "title": "The spending package reflects the ambitions of the world\u2019s biggest trading bloc. https://t.co/SjtebTxtoj",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrVFVGcFVlUlBRVm84UlctZHBKLWlRUmZhVW5qcEdVTENnRVd4XzVxbENuYUMzeUltRjUyY1lHemhIMFFuOHg3T3BNSWNUTXcwc1gzNWJEVEpSYnY2VDVma1dSb3o3T0U?oc=5",
+       "publisher": "X",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Gov. JB Pritzker defended infrastructure spending Thursday as village officials stressed that no stadium deal has been reached.",
+       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa3RUc3NIMlh1YlVqN05MLUFUa1h6ZEhUVVE0M3JCbExqS3g1YkpKMFBMLS1RTl9ZSGZmRnJReGdLUVF2Z3lvNTd2cXVlMzN0Zk1LUVN4NjAteU02OWFNLVgyRmp5WkdraFJoelUzLTl2SzRjLWl6T3U2M2ZrQUxOZmlPUzltNUhNRV9LMmZBY1pLQWYtX3BXUGhSUjQzTUZuQV80V2lnOUthOTJEQ2cxTlBXYkJfa0RpNUJzSjR3U25sbEViUTVWbFFpaG5rcTNtbXUwVnIwb2U?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-10",
+       "score": 0.5
+      },
+      {
+       "title": "Hochul celebrates her NYS tax hike plan, claims federal tax cuts make it \u2018only fair\u2019",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXVNbEhkRTNTaWp6dTVsVDgxNWR2WDcwWjAyQVNnbnBSYmcxQjFHckd2NGJOT21Qc0tuNFBKX0tYUUJzRVE4RFZaRUYwVEVHYUpENzE5Ul92Y2lsYVlQaXNvS3dpT0ZyY3c5QVRsa1p4c0RQNGIteU1URFBhemU3anJ2ZDYzNFRfemF4MGlVZU5NVVdnZDJVRGQ2WjRoT0RoY1RENkdBdlZKNG05ZU5zQWZYX19WWHdNSndtRA?oc=5",
+       "publisher": "New York Post",
+       "date": "2026-12-10",
+       "score": -0.5
+      },
+      {
+       "title": "Ryanair Eyes Further Italian Growth As O\u2019Leary Presses For Tax Cuts",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU1RtdU10ZnhqV2tQUlE5TzRwZHAycXA0bWtkMzFIRmZyLVc4Zk91NmF2U1psM1pmM3h0bFZRcUE5TkdSOEpKOG1hc3RWU1l2dFRDODA5Z0pSc184aTdVTHY5Q2djXzdjeHg5SzU3bDBwUGdBZzhoSlVBREh5eTN5dFluejl2UERzU0pHSUw5QWpHenlMWGNXQ2dZTGJVdnpySGU2RzNPd2ozWWNWYzlkc29wcEFMZw?oc=5",
+       "publisher": "Aviation Week",
+       "date": "2026-12-10",
+       "score": 0.0
+      }
+     ]
+    },
+    "china": {
+     "label": "China stimulus / demand",
+     "heat": 0.5,
+     "n": 37,
+     "why": "Central Economic Work Conference prioritizes domestic demand and economic security.",
+     "headlines": [
+      {
+       "title": "Xi Puts AI Job Risks on China\u2019s Economic Agenda for First Time",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFJUV2dEM0pHcHUwUl96Y0NsSmZMRXZsTmpqZjY1ZEFzLUVHNW9WSkhhd0E2WGhnYkxmZTZ3Mk9GR0ttYWFPYmRMakl1TVA0bHNXRVJoeXNTZlVESXFjZnFLRzJoN1Q4cW5GckNMZ3lUWjlGQUFhWFZucXBoR3RDUnRKMlR3LWhrQmZSaFZvTVZhX0xETldzNmZYYXlJNXJrVDNDQlFTSnFiSW14aElCVQ?oc=5",
+       "publisher": "Bloomberg.com",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "China\u2019s War on Fake Goods Takes a Twist: Now It Hunts Those Exposing Them",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3Z1Q1JxV1RBTnpUS3BGMzByaDdRQ2NKLVJZYXR2dTRsV18tZHpUVDkyMGtGd3o2LTBBM0RHLWV1SWZJVzFIS3pjOTJ2emIteHp6Y0NVUXYwRWdGTXBwSEFGanZFRDhPM2xvWnRrTjQ3dFNJY0IzRFg4cm1RMEZuc2U4ODNxZGdpMVBWeGZUallybmx4SHFROWRoQTRvX2VBem84UXpZZWRET1BBS3JQV2pR?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "China quant funds get Abu Dhabi sovereign capital in diversification move",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaUxZb2JEc05zWHZ1OEhVanBuYnF6cGt1dUV1alp4QXRINFlZWjZGRVR3T1dzcVFSZy0yUGQ3czJkU3FfTnA3aWRDc2h2RWhseXROMDAtelpjaEdLSnpXUERKSzJzUm11UmtRczVSbzVZUF94X2lkYmt1WUxlcUJFcHFZak9lcWRBQjZrMHJNS3ZHTlhhSlUzTlg3alMwVUZseDFLMDVVZktrQnhITVNRenJQRWZPSDVBQWM3eWpFbmFYaXRRdnJQT3k0RdIBywFBVV95cUxNVzFTSXdmd2I2b1BjRE5kSGs2aVVJNXB5N1plclZzbzA1WVJOMktkbUZpeE1CdG5zei01RkJqSURUeTM2akdMN1ZhaS0xTGI4Q1pzZTVtOWhLbHFsMEMzME5Odl9xS2JPLWhIQjhwcVprS3BEUjJZamVSYWxaWFRHdEpqX2hTRHVPMkFHR2ttbW1DcmpFSlE5MGhyd0dFbmx4YlRoNTV2b1dSclZkZElueFhtdFJmVGM1dGs3U3BXSFhiSXJkaGlFU1ktOA?oc=5",
+       "publisher": "South China Morning Post",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "China says domestic demand, employment are top 2027 priorities",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUFVkUEYyQW9BWUhFd25SVDFVZG1tdTBwbWdGWWhtamE0OWhFSklXV3Z3NXZCWWVSRlBxSW5zeVJwQjg0TWRkX1k4X2t4Snc4YkJvLUllX3FiUzRLQjRNTFg1bnpRZzVmVkd3Um9TWjVWWGl4SEI5ZTF6S0FxOEZEYWkxWVFya3ZCSGdjWmlfSkliQ3dGWE1GVQ?oc=5",
+       "publisher": "Nikkei Asia",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "China\u2019s luxury boom is over",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb0Z3VHRNUnZndWtKVjgtb2s2QlJXbGx1Y1c1YnpIYWlmamhyNUlsa1Q0M1o5TWFUWkpWQTYtelJXVGZvS3RSYlF5NzNRbktMb3BwZmFtNFY1Q3VVVW1HUjBNM0hfZ1p6bDNDellRbUZEWnBhT0NKYV9VaE9PVDl3M3dtX0U?oc=5",
+       "publisher": "Financial Times",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "The socialist market economy",
+       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5WmI4dXB3VzhCYTV5MjA1V2ZuSG9tZlpfMmp2aWFCOUpXZlJMNGVwb3ZEQ0tIQmxRcUpPSFZ4TVVkNjdoODU1Nk9YQm9DS1dqVG5vdktscnVwbXY2QXJTS3RONXU0OG9yeE85WHBQRExpQQ?oc=5",
+       "publisher": "Global Currents | Jostein Hauge",
+       "date": "2026-12-10",
+       "score": 0.0
+      }
+     ]
+    },
+    "ai_capex": {
+     "label": "AI / data-centre spending boom",
+     "heat": 0.9,
+     "n": 90,
+     "why": "Massive infrastructure investments tempered by sudden funding pauses and valuation fears.",
+     "headlines": [
+      {
+       "title": "A $50 billion SpaceX data center is one step closer to becoming a reality in southern Arizona. Here\u2019s why the proposal has sparked debate. \ud83d\udd17 Full story in our bio",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuVDV3aThLSnprUElzX0J2b25EX1R5U2Y5N1lJVF96NFFIOGZkdTZQaW9yZ3Z2M2RiU2tvc0RuSEJqbTFmYU15a2szMGxiMEs1UkQ4RVhn?oc=5",
+       "publisher": "Instagram",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "An $18 billion data center project could transform Lufkin\u2019s economy, but some residents are raising questions about what the massive development could mean for their community.",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaFRpNjVjQXBQQWplTlY2aURYNzhfNTM1LVJWNjVObHV1a1c2YVAtLUxuVjRWNzdtR1E5cEhnTEFYTlNtdnVLNUZPZlJCZ2YwUnI5Y2V0RU5JNERGQkt1eHhCT2U3YkY4cUx5NUJXM1dzQUpFckt4TDVRNFNycDZreEJUQmZtei12bk4wN2tlb21TRWNGeXlmc0pBeHBNQ3pLVjNFTnZWdV9za0tyX0VBZkxhTUhpNlV1cm5oaGwySWRCN0x4Z0RQZjMzdTIwTVlySEtIUTVn?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Texas power demand could triple over next 8 years on data center boom, grid operator says",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
+       "publisher": "Reuters",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "KETK NBC. . An $18 billion data center project could transform Lufkin\u2019s economy, but some residents are raising questions about what the massive development could mean for their community.",
+       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeC1QV1ZfYkhKRm9XZWxQZlBSeUJEQUNNRFVXTmRkcTduWmVwUmVuZ1gxVVJtbXc4Q3JEejZidGZucDJydmF5LWdKWkNsQnJ0SHV3YTRCRmFScWUwaGY0ZjlTMW1Xd3R5SDBNTEJBejlncFNVSkpobjEtNHJPbVdSeWhzdWV5WEFHM3dCVENGUUxaNFc4bjhwcXRBOG1MN2JDYzVZSm9EbWhUTjY0UkF1Q1I5ZExjNC00SGFoTUxaRlhWUWQ5TmRsUlJQbUZPeFBhS1Rlcg?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "$18 billion data center project in Lufkin draws support, concerns from residents",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFVTVRZng2ZE1HX2tJdDZFX0hVLVN5TmdscUVCWGd4cmt0OTlKX3JDSmw2aGZIUlRJV2dEcElYbkhfZmk5UURESVZYM1VqMktXVGNuYkl3?oc=5",
+       "publisher": "YouTube",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Google's $15 Billion AI Data Centre Sparks Backlash in India's Coastal City | APT",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Sa2dCT19xT2dCYUhRZi1HcmMwc3Nna2RETDg0SGVrZlEwZng3V3B2d1FFNUpEQW5RRUdFRHU3R0U1eXQ3ZDZnX19GcEdZR21Hc0RLTU53?oc=5",
+       "publisher": "YouTube",
+       "date": "2026-12-11",
+       "score": 0.0
+      }
+     ]
+    },
+    "defense_spending": {
+     "label": "Defence spending increases",
+     "heat": 0.6,
+     "n": 89,
+     "why": "Record defense budgets and AUKUS partnerships drive military spending.",
+     "headlines": [
+      {
+       "title": "Takaichi Weighs Japan\u2019s Defense Ambitions Against Nervous Markets",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR1p4NmFDQktBbmZ1eUdocy1pSU9rTTBrZlpOZ001V3RUVDRuQ2JRZnFaSmtKdG5heGVyZkdhbzQzTmZMb2FidlBkN2pnSlV5VXhEQXRTeXcweE5DazM4dGxTdk9IZ2xGQzN2bUFmWHpLUUxRTS1GWnc1RnNnX19lT1ZlaXBlN25jdTFCdHRwZzg0My1kVFpKVXVfM3R6MTA5RXFoSXRNckRyT01BQ1JDS1lOR0ZxcVRPQ1NvdXFyZ3ZLaklXUEFV?oc=5",
+       "publisher": "Bloomberg.com",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Australian mid-year budget targets batteries, disability and defense spending",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNODlMaHhuMVlyR1Q4ZS1VeFFaUTFhd3hMRHFxSV9mOG84ckJPR3AyUDhhRkxVSURnbUt1cVRuRTdLMmNDdkZONDhDNGtpSDNqYlZ4ZHpYOFdELTBSUGVOR3g1S3dScXQzSVgyQ0FTVG55RmdJSm13cGpuRlFhNkF5U2N1VHlRLXNiaE5CSVpDbUFfWi15aUFGemZTa19EZ2ZLYWxWNUFoZUQxbmpKU2NPdGM2U19WMXEwSDVWdVRuUWpMemFk?oc=5",
+       "publisher": "Politico",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "AUKUS consuming other defence spending",
+       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zQUduV1dETExabXhXNW5Xb3FRNF80d0tVaDVJeng2dGtHZk0xLU04VWFJWThBTVZxVmU5blV5U0hlNU1jUDUtb01WT2o2OE5kMzl1d1Uta3N1OWdWbWZxQXV0aW9DU3FnNWEtaXhOS0dBSHBzR1pvRA?oc=5",
+       "publisher": "The Australian Naval Institute",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "With $1.15T defense budget, who is US preparing to confront? Justin Russell, executive director of Global Foreign Policy Center, weighs in \n\n#Q_News",
+       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa3Z4dTBjVnVURDJyRnR6WGMtUEJCQXJyS0Z1eVdjLV8zYXNkOVgySlJjYnZvVGFDX1pUS2I3a3N4d3VYaTl1WEQ1M1EwRVU0V3k4QXpWdmo2bnNlTEJBUEdGbVBvNlRGajN5VHdGOHUzaUFzMjZZMXhjcFdoVzR4anBaZnpmWC1lSnktQjdWLUNLQ3pUNDJDUnRWMTdvRE54X2VsQS1VTEhRZzdKS0VjWWNBMEtKVVpjcXFuaTNzdnZmOXpqYWZ6U1c2cXhZOGtxMDZZdm8yaw?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "'A huge geopolitical mistake': U.S. senators defend military ties with Canada | CBC News",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS1dPQkc3ajF3eTdTVW5ZaEVmUkVwNmVqTEtrSzZpY1RWR1ZZbWRkUVBwOV9sbnYzYU5qVk96c2p4MS1sY3Z5N3MtMHpXWnAyWDk4VE1MQVNPY1hKNlFEVjF0MWtTTmpmV2JjUUlZV1d2eHB4TlFucjd1cUExeDdvYW5mWGo0cm5hV1JR?oc=5",
+       "publisher": "CBC",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "MYEFO: submarine bases or services for Australians?",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGdPcFJONlJUUzZ5WjBaRkJDQmdTTWg3TDJZX29iMEZ2eXJBVmdsa1AzNXhaa3k0WTBMc0s1bkdfblZBR0ZYTWNrdnY4LXJhUUxtVWlpZFJ2VUlhSWxTTGJSTjBkM2JQVDlzeHphdmw1QTFqVnZEaXEteEFUMkRNRmRpeHF4VTNLcmtaM2EteXJreVQ4a1NVXzZIYWpsdw?oc=5",
+       "publisher": "Medianet News Hub",
+       "date": "2026-12-10",
+       "score": 0.0
+      }
+     ]
+    },
+    "drug_pricing": {
+     "label": "Drug-pricing / pharma policy",
+     "heat": 0.2,
+     "n": 98,
+     "why": "Routine legislative updates and localized healthcare news.",
+     "headlines": [
+      {
+       "title": "WATCH: House Democratic Caucus leaders Aguilar and Lieu hold news conference on legislative agenda",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5Wmp6bXdHZ3d4amZIanprYzRXZFBEbFNMTGZaR24wS2dzdmhJYUJHOE1yM3VQaEw2TlRseFpoNTNldmwyV1VJeE1fZWY4WWZZUzZiQ3pR?oc=5",
+       "publisher": "YouTube",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUW1kWUo2em5IbW9kMG5SRW5uSTNnblVXS0RYMHZmdXVhSHlvU0hFTHFSNjZnWEZMM2s5eGxXVmRyN0E0Vll3MDUwZWxxemNRaGdfUFJpX1l0Vy1kRXF4eFNNakJtN09MVFBmb2d4Z2ZIdVBEVXQ2VG9mSDliSVpSQnZFdk5SbmZKVUhBZFZOTEUxODFxMW9Xb0dNQU9SZWF4WjZyRTRIdXJaZVpMZFBUX2Q3UUlVS3htUFVN?oc=5",
+       "publisher": "PBS",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
+       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU04xaVR3Y0hpOTBQR19SejEtdXpER1Ytak03R2RYdS1NLXNIY2tpY1piYW8ycnZfQTZJcDRLaW9ZdnREeDcwWVVTY1pvQXRmTTdDVzlpMHpLdVZBUWdybU1CSk1qNWc2Zl9ZNmE0T1h2OXNOSWc3TjJDLUI5WEdhMXE3NXVSR3hEa3dDQm5vVkY1OTEtTnBrMVJZOG9iZ3dpR2hkTUloVXphRHpoWFhLcnJNZkdTeUhxcjN1dTNSR1g3TVVkbjNIWXR4aERqeC11?oc=5",
+       "publisher": "PBS",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Zelenskyy says Russia is boosting its forces near Poland and Lithuania",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQendxRTBodE5RamxCTkF0QmZDVXdCTWxPM0ZFWDlndHNpaXZUY3k2b003VEVzRkR0SF9XQ1dxWGg3SWlkMjJQd3FQUWFpbURxR1J4LWprRGttby1xOXkwc1BOcExlekZUalg3LU45dDdSRlNMX1VOSlVMQWgzTjAtSUpNN1hTaW1jbGo0ckNacW05QjJ6RXVKdXZ1NUFqa3ZITEdDUG5ZTFU?oc=5",
+       "publisher": "PBS",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Florida carries out last scheduled execution of year, state's 50th under outgoing Gov. DeSantis",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV3plSmpCR2JuUGVFZk1zS0JaNUkwUzB3X3YxOE8zVUJrMFdYRm5DVE82dEVJT2djNExZX2Y0a2dRaExiX0lvdTVBUGJ6SENDdEJPU1BHb0VHaW9HT1B2QWd0T2diSWJ6VHYyQlh1bV9YZk02SXd0RngyWGh1NFh3N0phS0FoZVp2a2NCdnR5UG5fZUMyaDU2bUZKRGFWNFptdlhlLTgxMzIzNFlaRHBQS29UUGZucm1oNTdCeWdmSUtkNWF6UEdR?oc=5",
+       "publisher": "PBS",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWHB6VnNCVmE2UGxpRHloWGhkVHFhYTJONzFsTFhDSE5HSXI2c1AxT1UtUUdLQUdER3dXNFEzV1p2ZmhlcXV5ZEk3VlNRNU1SQUNDaXhZdW0zRWRPVVluVU8ta01VSGxzOHNoQ2czdGJVdXdEUWlaYUdacnhiS3VoakxkOFY4Q29YQURRLTFLRUJubVFkekhCcThpbFBpRURfOXpTV09Sd2lqUkhTRkRj?oc=5",
+       "publisher": "PBS",
+       "date": "2026-12-10",
+       "score": 0.0
+      }
+     ]
+    },
+    "bank_regulation": {
+     "label": "Bank regulation / levies",
+     "heat": 0.5,
+     "n": 93,
+     "why": "Regulators finalize the Basel III capital framework, offering relief to smaller banks.",
+     "headlines": [
+      {
+       "title": "CAPITAL AND BASEL ACCORDS\u2014Agencies adopt final rules modernizing their regulatory capital framework",
+       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRkpOV0FNYllFdEstLWxJYmZ5dlloVkJURHRMZldkdGVJSERjdmJFM1JqbVZaTnhpMjJzaG9GRXV5dHFkRVpic3VTVjNQcDBkUlIxTW1JcVdGUk5VWjdMQ0VlQmY0RU1VRUtIYkkzYndzLTNEOWhqTDF6Y052TnV4c0FmYUF3NjlQdTdIZzNJWGxzbWl5TXUzVkFtaFRBbzJuMjlTbkw1cjRIeFB4d0R3MHR6Mkw4NGNnREpJYVk5OTdhOTRYY1F3RnAzbmxvQkdMQ2VrWklObHdxQUhhd2hkYUNqV3dhUFRISlNJekJJZ0tNNmhEcUtCenRIZw?oc=5",
+       "publisher": "VitalLaw.com",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "\u2022 ART BASEL MIAMI\u2022 \ud83d\udc97\ud83c\udfdd\ufe0f Running it back with the best squad!!! \ud83c\udfc0",
+       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01TmJhUE53WHc2NFF0Q1FncXpwSXM2NkdYeFVNRHBWdGZTSnlwbHZxZng0ejhfbzhrN3VMQzJuZkN4ZWNNb2ZCTHpnT2RBV0NZSkE?oc=5",
+       "publisher": "Instagram",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "How Digital Leaders Can Stress-Test Infrastructure Before Scaling AI",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeThvaThXZ0pBMGE5U2c2MFVwZFVQQzV2bVFaMEZXU09xaVFuek4xTGd6ckQ4WUxnVjVQOEszTXlYT2sxcGk0TU5la2FpMk15WEhaT244UGdkSlVMZlJXRnNHc1dOeG1jcU14Q2JPaEc1OFFjeEVBV2NrQXpWcWN6TEJVWXBBaEN0MGR2Mk1FclVKQ0tMZkZ4QURKcVRTXzQ?oc=5",
+       "publisher": "CDOTrends",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "U.S. Banks: Basel III Endgame Finally Crosses the Finish Line",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWxkNXF1bDlnam9SYnF0Y1MxYnZtSlluOGd0QnVSX0ZRdVFVVENWN1hxQ3JOS3ZKYzBjVHY0NmhCMktQZnNhRmNOVnBCRkRNMGRFSkRpZHhZb3F1aU5rUjFlNklya3JGWFZKZmkzZHAzcTlLU0J0N2ZCQllXMDlSU3ctNGttajdLTGJrTTFjbXZiYTYwQXp1Zng0NUJ4MWZiQ3lSVEdaU3hzQ2VjbWhHbktPdw?oc=5",
+       "publisher": "Morningstar DBRS",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "art basel in swim @laurensswim \u2b50\ufe0f",
+       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZbWh2Q28wN09FLW5KMDRqZ3BaR0VxWUxXcXNTOHltTFN0WWg0cnJJYXZxcXpIOXo2c0UwMlA3SjBRU0lQb0hnTGJaMElUZUJzVmc?oc=5",
+       "publisher": "Instagram",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "In my defense, it was Art Basel. That should tell you how fried my brain was by then. Although the way my shadow falls across it, I may have just made next year\u2019s piece. #not #ArtBasel #miami #miamiartweek #art",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqOEg5aVBQMk9iZ2RCRkZuZHljWEVzOGRlcVZONkVtOGdLMUFfUzVob2VNVlpaMkdCLVhBVTM1R1pFWnBueE1IUUtOdTZtakhKNFZWRXd3?oc=5",
+       "publisher": "Instagram",
+       "date": "2026-12-11",
+       "score": -0.5
+      }
+     ]
+    },
+    "deregulation": {
+     "label": "Deregulation (finance / energy / mining)",
+     "heat": 0.5,
+     "n": 19,
+     "why": "Push to cut red tape on energy projects and bank capital rules.",
+     "headlines": [
+      {
+       "title": "FUEL PRICE WATCH: Diesel and kerosene prices have fallen by nearly P4.00 per liter on the fourth day of world market trading, signaling a possible hefty rollback next week.\n\nAlvin Elchico reports.\n\nFollow ANC 24/7 for more updates.",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSVp3dkpSNzRqMVhnRndYM2RsQVk4UVJJRm1vTlViSU9nTWNpUjljN1BxNTl2alpQeVp4SGtyZGNtb0VFSlppMWtFLTd6aEp1OVU0YlNIRUpYazUyS1l5RzB3VkpWY3Z2SEhkMG4xeWZPQ2R1dVYwbmpPeWNhaktqWE1tZDdDalc0Rnh4bjhITGtJdEFWeWhROV85dDExYTVGRXdleTdBVHJQTU1Ibmo0dElWdm8xeDlaVWlibWlhMFhaTTFaVjhtNnRDanYyS0NVQXVQRHhB?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "ABISO SA MGA MOTORISTA \u26fd\ufe0e Motorists should expect a big-time rollback on pump prices of diesel and a less than P1 per liter hike in gasoline prices in the coming week. Bisitahin ang GMA News Online para sa iba pang balita.",
+       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fR0pfdDQ5Z0UxSzFuMzRlZXZzSndacmFDZlZDR0VySmE0SE12Z094cTdnR1YxZjlSdG9US3JqYnJnUmFSYVdhRUpLV3BYYUhaRGc?oc=5",
+       "publisher": "Instagram",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "ABISO SA MGA MOTORISTA \u26fd\ufe0e\n\nMotorists should expect a big-time rollback on pump prices of diesel and a less than P1 per liter hike in gasoline prices in the coming week.\n\nRead more:\nhttps://www.gmanetwork.com/news/money/companies/1012308/over-p3-liter-diesel-price-rollback-up-to-p0-40-liter-gasoline-hike-seen-next-week/story/",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY0xVUDdSejlMODZOZHY3a3J6bmxBNHVmaFFjeGFYQXNFZWxFMlVyNVdtaUU0dmJKNWl1VVd0VElDMmxwLXViQkxtck9HR2cwcllnamlNS253SVoybFlyZW9scC1yUVVtM0VtaGJ1T1lidnJTblZLWG1iM0hjc2hFZGFnTUdLdFdOUy1sdzdzN2pPZkxNWnVlbURSOUN0RHNpSENrRGdtMzhrY3lidWZHR2t2bU9mQ1k0UVMwY2tmVHFPT0FIQzZTdDhNM05GczR5ZHlF?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Diesel set for up to P3.50 rollback next week",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUUV2TGZPangtSDhTZHVsUTlfamtUVjl6d0NTNnRUdTQta0UwMGR0S3J2UGJwbVZtOHJOaVJYbThROTk5bXRWZzU2enUxWHZaNUJvQndQSFhJQnRjWmRPUFlncW84QTBqRUU0b0pWSlJ2cnVDX25ONUl2NUFHVUtnczVhUDNRcEFBOFJKTzUzYXc1LV9Tc3dzLXpvUXFLSW5fM3dQbVN4NEtSQVpp?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Trump Administration Stalls Release of Toxic Pollution Analysis",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGJQWjRjN2hmTkZ6ZXAyZ1lZUW1jS3NBSEhHdDBLYXFMVWUzRWhuWHF0QzRoRUw2MVBPS3RQZTFNcjA1S2UxQXM2dEtlTmlMVFJOTTdmMThNOFNMeGxDRXdHNGNuYUpSVFRrSTRReVRKU050VTh2TE11dWVlazg0RXpfbUJScHc3RW94ajNRQThxVURwX1ByNDdWMWNReG8wd3VsZ3dIcjFJUUhseEhvcjdXR1Q?oc=5",
+       "publisher": "Bloomberg.com",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Fed to Finalize Big Bank Capital Changes in Win for Wall Street",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUwxYkN6d1ByZG9kM2UzMmVSZl91aDBUendXRlhTcTZlb2VEc2hSMHhDTEVlOWVKTDJDeGlFZ185LTZXbVo2VU9IclB2ZHZfMWhZT1RHdXRyd2JHeDMwR005TFZCQ05YOXFlQ3Blck43STE2RGpvSS0zM21VN3NIRWtwbTdCVUF6Y0FPSjRpM1o3V3VwRVpVZC1wcnZITXZnVFYwMjl6Wjd1N2lVRGQ5WEd0Y3I?oc=5",
+       "publisher": "Bloomberg.com",
+       "date": "2026-12-10",
+       "score": 0.5
+      }
+     ]
+    },
+    "antitrust": {
+     "label": "Antitrust action on Big Tech",
+     "heat": 0.6,
+     "n": 85,
+     "why": "DOJ investigations and EU regulatory probes target major tech companies.",
+     "headlines": [
+      {
+       "title": "DOJ charges UFC fighters with rigging fights for bribes",
+       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcUY2Ml9jUEUyRTUwaEtKUFdScHNacEhYbjVxdloweXdiLVQ3b25aVGVwZUJNM0hmRDhEWjEwOWVlRnUtVHdjT19NMHpVV1lTWFlOOGVkZjNpejFSc0k1VC0wcU56U21NeUhlT3JIU0QwM292U3d4MnB6NXVNWUZfT09PU1FjZmdxM2fSAY8BQVVfeXFMTU51NmRTN2ZvOVdYLU5lSHBiVTMwUG5KMUJHMVJrMHUzN1VjSTVhVElrVEQzUGZHUjFNei1ubzdzQVBmOEl6aUhEQUNxTEFpZkZqUVNSS2xpNkF0aFFvRG1uMzV5SW00SUNnbnV1VElwbm53bzBOemk0T3FTbHcxRmthZFpxYUZuUS1jVFo1OEU?oc=5",
+       "publisher": "The Hill",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "\u2018Enough is enough\u2019: DOJ brings Venezuela TPS fight back to Supreme Court",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTVlMZXo3NVlCZnNkRzdGUEYwdXloZHhOVG04NlpRMjI1dXBIZm1kX3hoMFUxTVZWWUt6Wm5ObGN4Um8wRzhmdldxc2UyMDNlOUdOM1FhZ3dIb2d2elZIYUNxZjV1TnZ6T1g1bWY2aUVDMi1EUzY1N1g4a2dHOHpXS09wXy1heDVtMHpHQmNDVU5XU1EyX2tsZmZRNXgwY3dvdDZtMUt0b9IBrAFBVV95cUxQN1lsc3Nsc0V5X2VUdW1XNjhrZ0hkeFlhYWxzMVdRLUE5WUpzaWhBVmIxUUxMdkhNNmRHYW45ZFc5d1hlYXQ5VENkVXFLMHA5X1lkWkRPVkRSd29uSzYzMVNsR1hDbGE1cHFlNi1NT0FiVENmWGVrRkpYemJzTk5XclRXekV4VDhUb2F5eWFXM2pTbEhjdUNIdFdkMEZuSHphelduM201QTVGdHV4?oc=5",
+       "publisher": "The Hill",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "DOJ\u2019s doomed voter roll crusade takes two steps closer to the grave",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaU5YRHEtVzU3eHhJZjJ6T0VySlpPaWhReWxjX1dlV2o0cWlmVnphWU5yOTdPOGQwMm94XzB1dmxPTE5ENUdoakI0LTBvMTBaVThjdmhkbXNqdzN6SlVURTVmYU9vWFBlako1ZlhfaUJ5b1JGX1ZnZkNka0puX3lBdkFrckZtX3pLbGw2dlRiMVFDNnRHbE5EX0trNjZaenRvelpEUTg3bzlnYkhGaDlQdw?oc=5",
+       "publisher": "Democracy Docket",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "DOJ pretends to be civil rights champion while defending voter purge attempts",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb2JleEdWaGhaRmlDbW5BUVdRQzNhN1M4OExJX1NfNW1QOE14SEZtOTB2dlBBQ0NfOFF0Z2RMTjM3NzJ1VDV1dXpGZDc1YU5IQ0Y5LU56WmtZN2Q3QVNTRXZ5RVBycEFnSGFTMFZ2WlY4XzFEQUhjQ1Bka3VDa3p4bTg1RlNxWXRQMFQyWEdsZFNTZmpNaVZaYjU4UG84U0k0MWlnR0otLV84UFJWTlEzT3Q2S3p5NjJ2VU9lYUp5Zw?oc=5",
+       "publisher": "Democracy Docket",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "DOJ lawyer admits he can\u2019t defend Trump\u2019s voter data grab: \u2018I apologize. I don\u2019t know.\u2019",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlNmX1Z3REI3cVpib3FSZjVKM25wSDhJZ3ZrYmRkNWlFal96aXIxOHJ5Q0dBRl96bC1LSU4wRDF5V2VwcU9PUDR5dFVPMGZwRGVTV25TUUhrcVp1MG51MHh2Uk9hTkhjenZmbUM2VGwtYU9vb2pRWkNQWGlGX1E5VjdBT3RRT1FDa2ZHSURFX2l4ems1RTNqNzlRWmtld0tEQkYxYzBZc2lOTVRFdW9CcnNSSnNaWnVaR2VES29NcmRGdw?oc=5",
+       "publisher": "Democracy Docket",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Trump-appointed judge tears down DOJ arguments for seizing Wisconsin\u2019s full voter rolls",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR2dtc3BMT3ZZTm9UbG9ncDRBU25naHpwc2FXVjNUQVhISVZrcVNYcjI1U3dSNHZHZFFzcVdpNmtIQzRBQWUwdHdlQWNUZUxrcER3TWRwOTRyek82ZEtKbzVjQ2ZpX2lWckU2QVhmbDQwa2JqOXpuY2l3TzFnQzJqWWpibXQxc0ktcm5sT3VhQXBtRmFRVndwWEhQeU5qbExWbEphckczVGVXc1pWamxHQThyRjUwUlBQeUdNX2lVS3Y0d0kxUmd1YnFaWQ?oc=5",
+       "publisher": "Democracy Docket",
+       "date": "2026-12-10",
+       "score": 0.0
+      }
+     ]
+    },
+    "housing_policy": {
+     "label": "Housing & property policy",
+     "heat": 0.4,
+     "n": 85,
+     "why": "Affordability crises and mortgage rate rises drive legislative proposals.",
+     "headlines": [
+      {
+       "title": "The organization evaluated communities across nearly 100 factors, including housing affordability, transportation, health care, and social engagement, to identify the best places to live as you age.  Learn more at the link in the comments \u2b07\ufe0f",
+       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRFViRThKc2swZVY1MXFjaUtSNUpaNllWMGptMXB1SzlFZ2NzTms3aXAxYlBTUmp2VEMtelk5Z0dzZWlyZ1R6X0IwX0Q1cXU2VUlFekFqa19zb3hlcWlmcVd3U2l6UXEyNkN3dG9CRVZ2MGtOdHRkV2ZOZnJ1ZS1aSzNNWjA1RHFIVldsanM5TXQ4aDQ0eThqazJxRXl0bmZibHdRbWFOMlVzQ0JFSmZ6ZW5ROVZ6ZDVsN1BiTkRlRU5TOTBTdmZKcWt0U05WX214UU96d3ZwdDRtbUtGSXFv?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Your home loan should keep up with your changing needs. \ud83c\udfe1\u200b\n\nWith EastWest Home Loan Refinancing, explore competitive interest rates, potentially lower monthly payments, and flexible repayment terms that give you more room to manage your finances.\u200b\n\n\u200bMake a smart switch toward greater financial flexibility.\u200b\n\nApply now via Home Loan page or visit the nearest EWB Store! https://www.eastwestbanker.com/promos/home-loan-easyown-smartrate-deals\u200b\u200b\n\n*Terms and Conditions apply.\u200b\u200b\n\n\u200b\u200bFor inquiries and feedback, you may call the EastWest 24-Hour Customer Service Hotline at (+632)8888-1700, or e-mail ewb-homeloans@eastwestbanker.com.\u200b\u200b\n\nEastWest is regulated by the Bangko Sentral ng Pilipinas (BSP) https://www.bsp.gov.ph.\u200b\u200b\n\n#EastWestBank #EastWestHomeLoan #HomeLoanRefinancing",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQWZtWUV2dG9VQlJnSEJDNmRVYzNLcXB5SzY0cnRLVlFUcWNNZEVPV0F5aUF6Z1I5MGlqaFpROE1FUFRjaU8tSWN2UXUwc0dQWmdjZU1nc0RwZlR3Mmt2WFA5WUY5SHBQbXB1ZlFHR3dJNm1fd04xVXpNTXVTVGViTWtXNFhYbzBMX1E3NjVsaXA3d25XemVqdjRrakE4bEplTmFOMnRNTnNmeEJnMkZnRUsyZTdUU1FzZEg4eFBYbW5BY2xaSTdVakx0MG5xenpHdzcyMERUaHJCTWY3?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": -0.5
+      },
+      {
+       "title": "The council has major challenges to confront, including homelessness, housing affordability and nearly $8 billion in unfunded infrastructure needs. Nicole Crosby, the new councilmember for District 2, said the council needs to restore confidence in the city's ability to solve problems.",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM3hQd3U2bTd6Q09oMHRoOW13OGFUa2xEd3J5dm9pRk45Zkw1QXllOG9RLW1kbGNnN2R1YTdCOEtvMUJGand2VWx5d3ZwcWo2cUFlYzNJcXcyUUtFVDhBV3JkZkNOTnEzWWtyelRXbWx6Q053NlplTGI1QU9kTHExeE9hZzhTVzB1SldlUVhZY0pzOUwxYmtXUWRJVVpmTFhNa3Mza2QxdnBxSlI2WUgxQnEtQndiR3dZU3lpdXRwcjI5MlN3RkYyYmg4WFI0QWNhREJRUk12THUyZw?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Make your dream home a reality with UCO Bank Home Loan. Enjoy attractive interest rates starting at 7.85% p.a. and EMIs starting at \u20b9723 per lakh.\n\n#Ucobank #UCOHomeLoan #DreamHome #HomeLoans",
+       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQWtYNzJGdlJvWkxFLVhFN2ZvT2RlbFI1RVd1MGlrQUxic0M5NTJtVFlHWFktSmlnMXV0UEgzalExUXVjelk5Wm14V2JZTWo4MzRPdERhOFJFeVJQMzFXeldTZ3dTQmtTZW9IM1I3aFVraXVUY2pTUGg2cGgwSFhsamlPZW9JblRTSk1EZjlfVEVEN1ZVWXZpOHpTNWpsZ1ZLTERYeGhlZTBBd3NsWjBVLUVWSnNpN1ZGSXFYX0xXbGgyTDRfMTItUTBOXzZ2eW9BdXl6WG9xbUNibHFoSk40?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Top 674 Housing policy Jobs in Us(remote)",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wX3RTSzh2U2RaeWlYaEVwaEJCNlY4VkE3bG91VHZKeXNERkREMVRHMWtZSGFDdjFjS3g4ZDk1Vlh1MDAtZXNLNzRDbjUwWHdIX0FiY1hmOGNlTlNLZG8xdFBtM1dQN1VxbTZVUUpCeFgtWWxwVUM4?oc=5",
+       "publisher": "SimplyHired",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Your dream home is closer than you think with CBS Home Loan! \ud83c\udfe1\u2728\n\nWith a processing time of as fast as 1 to 3 days, you can turn your dream home into reality \u2014 subject to applicable requirements and evaluation.\n\nGet to know more about our Home Loans, visit our official website. You can also send us a message here on Facebook. Our AI chatbot Casey is ready to answer your questions. \n\n#CBS \n#CBSHomeLoan \n#Homeownership \n#DreamHome",
+       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRGFUSUpmd1NndGhWNUstNVNhcEZ0a1loOW5WS0UyeFZCa0dEdjlIMUFDME1NWjloekpRR3dwVFFtT19wN3hHckloRGYzYmhYQmN0V2VEQjRHUHZjeThZc0FNUHVUemZKVEdGOVJzay1ObE81ZU1iUWlsR1FTaWdrQWFmYjB4Nl9vRHp1ZVRsbG5KcnVNT0d0NkNGUmlyLVJSQkIzN0FIM2FWUGFqM0c1dU9ULWM4RGlwVHhZY1daZ21fdXpPckw1SlljYWxXaEZnV2poVURkU0JlSnFuWlNHMHFtOA?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      }
+     ]
+    },
+    "gold_haven": {
+     "label": "Safe-haven / central-bank gold buying",
+     "heat": 0.7,
+     "n": 80,
+     "why": "Market rout drives heavy safe-haven flows into the US dollar and bonds.",
+     "headlines": [
+      {
+       "title": "Rupee holds firm at 92.75 despite surge in safe-haven US dollar: Here's why - CNBC TV18",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUmt4NlR1ZHFfYWxmTWhmNGJoeEFoMzlYQUNkSHp3QkdDVU56RTQwVXlmblhSbGM0bEpZOXdORU5VZU4tVmN4RWZkZVNWMjQ5V3JhRHZUM0I1aWpTaXd5ZnlJSWI5TVJhbFlIWnQxVTJqQkFpQnM4VXlHeGtJQUJpQWJNMEpPYW1vSURYY3dydjRTWWlINm9GdDFsckl4anpsSkx6VFNLS1JXWVpoNFRGVXNVVjBvQlE?oc=5",
+       "publisher": "LinkedIn",
+       "date": "2026-12-11",
+       "score": 0.5
+      },
+      {
+       "title": "Price: 7200/- Lavender Gold Handwork Exclusive Linen-Tissue silk Saree \ud83d\ude0d",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSzBYWUJzU0RodFhGZVBVV1pGZ20xZlJuWFN3Um1FWk4zNjlIZ2ZnVHpMbGwtb1NlLU9pamZxa0txc0tRNmlzMHd1LU5MWl92VnoyLU9ZNU43MHlYM2R4QjFMVl8xR1BDNk54ZWx4eWxjREs4WDNWSS13cFhDenhoMl9kZnEwM3NNbTliS1ZxOURRLWJoMkVCZ0syZjRwU0o1SGt1aGdDeU0tSHZfNm1saG1YOXlMWUVvbk9SZUt0ZWlMYzJHOUYyeQ?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "China's gold demand from jewellery, technology and investment averages over 1,000t a year, over a quarter of mine output, the World Gold Council says. Shanghai Gold Exchange and Shanghai Futures Exchange contracts averaged US$75bn a day this year,",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1UmEzVEpXU0xBelFyTmwzNy1Lakp2YlBhQUF3MjBpUm51QWZOTi1GQUtBWDNpeG5FemNyWVBtQzgzRXEtNjNkbVY3MTJPcmFqOW9hVmxLdDU0MU0?oc=5",
+       "publisher": "X",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Stocks dive on AI financing worries, lifting bonds and dollar",
+       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+       "publisher": "Reuters",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Stocks sell off with AI shares, bonds get safe-haven bid\n\nStocks dropped on Thursday, driving a bid for safe-haven bonds, with the Nasdaq ending more than 3% lower on financing and other concerns for AI-related companies.\n\nThe US dollar strengthened against major currencies as investors digested \u200cWednesday's Federal Reserve interest rate hike and signal for more hikes ahead.\n\nNvidia-backed Nscale said it was pausing work at its West Virginia data center while it \u200csought financing. Shares in Caterpillar, a supplier for data center builders, fell 7.8%. Neocloud companies, which rent out AI computing capacity, also dropped, including CoreWeave.",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYXdQdWdIYkptZ0dQWkhaa2hxR0s1cUg0X1NHeGh0aFJid0MxdThYamxzMTdISUE3RHlrWDJtOFRMTmFJY1N6OWppYVQ0WGhMMVlIeW5PM3lHLW1LQVJ5Qi15akF4WERkUlFRSTNUWnJlQndjaktTbEFkVHFIV2NCYTdUZC1YeXYyeDExYWwzcXVXcVJNUDY3cXpvUHpmcjJ3NzcxeFl0SzdEN2hLdGRNLVJiajdObXBPTG04ekt1TE96aW5LbVZqTzI1NEgyY0JGOGFz?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": -0.5
+      },
+      {
+       "title": "Gracie 1 just looks so serious... - Shonio's Safe Haven, Inc",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZnRjWHpYN3ZJcnhwVm1xanVoQ0VaWWJwd0FUTEM0WmNPLTFVWE9xZ3duQVpBRWs5MkVUMFFYMnlBTUVwT0FoN29UMHNRV092dDBlMWZKZ2FEUzlaUTBVQkpSdTZmUzcxczhHM0hFS3gxZ0ZTckd2UHZkUjVONjFWdFViMWppUkNOeXY5THRR?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      }
+     ]
+    },
+    "election": {
+     "label": "Elections / political uncertainty / shutdown",
+     "heat": 0.6,
+     "n": 99,
+     "why": "Leadership changes in Israel and looming U.S. government shutdown threats.",
+     "headlines": [
+      {
+       "title": "Trump and Democrats put off a reckoning over the Iran war and a government shutdown, but it\u2019s still coming",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmxNbDZqYVlwa0IyY1BCZVl6ZG5tbTZuWVNWUzNGRjd6T3hoYlZ5LW9OZ0dFaFIxWUVQNkVfMFJac2Rfb2dLYkxvZVRQYkk2UjdRX2d5WkxlbFZkOF9Gd3pJaEwzQmU3VGZMWWF4a2pQN19Ea0ZNeUc5R3g2OGxITkxfUzFXWHo4?oc=5",
+       "publisher": "CNN",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81b2VlTHRlZjdCcVB1U2pEcW41OXRzRkN3NzJ6SVpKZXppMGtTTENleFZiVVJMWkllWWV4VEozSXRhSDdzaktfOFR5R0NZMW9ESk1ZdHRjTDM0NXcyMlU2MGs4M1IwZXd6QmM1dVdVSdIBdEFVX3lxTFBubUIzRWFZWFRyNWFjVnA0QnFrYThsNk9yeDVtV0ItTldqX3czaHZ4M2RFc3NpZmlOdjBiRUc0YmxFVEpRTEF3QlNjalRSRFVKQ2x0QlRZWlFFMnQ3WUdNNUhpTWZFT0RSRTlMYk1XX3BJRUVf?oc=5",
+       "publisher": "CNBC",
+       "date": "2026-12-11",
+       "score": -0.5
+      },
+      {
+       "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5",
+       "publisher": "CNBC",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Stocks plunge as concerns multiply: ABC World News Tonight with David Muir - Dec. 10, 2026",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vaXF4SjRmTkNYSm1fa1pRSDMzbVBQcTYzcXFuR0NhdFk3UG5wSGg3TnN2WXA3QW9qNWdwUlM5cVB6OFZuekx3QjNfTFF4V20yYTQ5YUJR?oc=5",
+       "publisher": "YouTube",
+       "date": "2026-12-11",
+       "score": -0.5
+      },
+      {
+       "title": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
+       "publisher": "Reuters",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Costco keeps its comeback alive, and we\u2019re raising our price target after a solid quarter",
+       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY2NRS2thcEk2Z0xjTFIyREdOWUVac2pHVndaajRjY2JVUUJVN052TVJJVTMxVkV5V05ObWxxVENSTlk0U0x4YXBNNlkyTzlMVl8zRXFDb3JqY3NCN2UxTmdNUVRRS0M3bFpWNDVlRGdpc2NSRFhDOVJuMTVESjVpSzd0aDZJSWFPaTYtUjQ1U0hyZXFyVmlDOTdCNWEwSDhXOXllQnZIVU52R3RmMGg0bWhpWkhjeTk0M3VpeGRnY0x4am44c0g2b0gyR3VHSWtjUUdGSA?oc=5",
+       "publisher": "CNBC",
+       "date": "2026-12-11",
+       "score": 0.0
+      }
+     ]
+    },
+    "pandemic": {
+     "label": "Disease outbreak / pandemic",
+     "heat": 0.4,
+     "n": 78,
+     "why": "Spreading measles outbreaks prompt localized public health warnings.",
+     "headlines": [
+      {
+       "title": "Mecosta County Confirms Five-Case Measles Outbreak as Michigan's 2026 Count Climbs to 54 With Six Hospitalized",
+       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeDBMUXlWVUJROHRaWldJNXhVVzV1NTd6c2M3SjRMeWVhWC00WVA3YVlBNk90R1hYcTlRSWxkZEp3dlJwT1Rya2M0b3lnQVRsaVl4dUZZaEFYd0gwOFozWnpkN0liZDJBcDYxUW15MFhjM0N5MV8wekJRSlA1cExWeFRzb0gxV2dGc2c?oc=5",
+       "publisher": "Medical Daily",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Omaha doctors brace for a measles outbreak as cases rise nationwide",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUnR1Uk1KSzdiME5WQkdXUl9NdEp2SHQ2VnFGRE54VzEwWF8tOF9oSy1KNWotN0NFRi1GZjhKVE15R0xmdjNBMktMQmtOU3RlbWwwUlZGazlkTTFKVngzeDlEQUVLam5MRHlEYVA4Mi1vd1JTSXBjaTdRY2tuNER1SE9oczFvbGpyR0w0?oc=5",
+       "publisher": "KETV",
+       "date": "2026-12-11",
+       "score": 0.5
+      },
+      {
+       "title": "Omaha pediatricians, local health leader brace for measles outbreak as cases rise outside Nebraska",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHcU5KRjZzS285WVF4U05iS0hJcFZMZ0oxQ3UwVVVFY0JURmxiSUMtNGZXNERGdkIzMHlBVmpmSU5RanF2N2Z1bDdRQ3hXbVA5bUg1UEVB?oc=5",
+       "publisher": "YouTube",
+       "date": "2026-12-11",
+       "score": 0.5
+      },
+      {
+       "title": "Congo's Ebola cases exceed 13,000 as insecurity hampers the response",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ0FMSFBROFBTRUllWkpSRXNKdzNlLXhLQlA1OW0yYmVJMTRFLUtUVjFTelV2TUc4ZWlZT3ktLVowVWVZcWd3ZHItOENQT2wxX0hjTS10WW9ydnZlSWZZZUNERWY5QTFTODhwbTV1cll0dkxZYkFpWHg3akt5dGpPNTBVWGpHMDNuNXlZMGxBSHZfNzFORWUxZlp1NVQwWkk4ODdnNFB1ZVM0NlUzVnBPYjl1QTVpREtFUmRGMndzNlBmWWkzMTV0dTJWRQ?oc=5",
+       "publisher": "Reuters",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "Wyoming County That Ranked Last In Childhood Vaccinations Faces Measles Outbreak",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOelY1dlNUOEdmNkJVTHUxTnZCdUotQUc5VjhGUVNpX3BodmluYTh2elFwblJIUlZfT2pqOVJ4RVh0azlmbHhOdlJ4Ri11cUJuWDB1NVFhOEpkejc2bi1KZTRzX1lfa21BajMzbXAwa09BY0FBWmRtRDNfbkNmYjBYcHVrYWdzZWEwd2lEeGZ0LWpwaWpFWmduMHJyaU9lblZLdUZqSGF4V1k1aExsRmJ6dUs1Umg4OWlpYnRz?oc=5",
+       "publisher": "Cowboy State Daily",
+       "date": "2026-12-10",
+       "score": 0.0
+      },
+      {
+       "title": "E. coli O145 outbreak reaches 44 cases, but investigators still have not identified a food source",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUWJjampRT0pkQXhMZTZ1N045NHg1YmJiRkVRQ3drSWJlb2Uxenpjb0FXZnpjajlvRXVoQ1NUREpiNmN1VzZ3RXFZQVh6d3F5OHJrOHA2enJKUUo2Yy1rV3RQc1dOTk01c1lKZHNnVHd5aWRrMG50c1hWYVZ0a1NrNTRld29mNjg?oc=5",
+       "publisher": "Medical Daily",
+       "date": "2026-12-10",
+       "score": 0.0
+      }
+     ]
+    },
+    "disasters": {
+     "label": "Natural disasters / extreme weather",
+     "heat": 0.3,
+     "n": 57,
+     "why": "Moderate earthquakes and regional floods prompt safety assessments.",
+     "headlines": [
+      {
+       "title": "Licensable video: Venezuela: Magnitude 4.6 Earthquake Rattles Caracas, No Major Damage Reported 2",
+       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVkhoX2tIdHRmOUJrTlRQcG9oay1nNWg2QlZKZS1ObmdVY2R5MmdmY3RoVlY4NGVvbHVfcndFb0tWOEswSlFvVk1rLUhPT2hmaWxlZUp1amo5NWM2Q2FTcjY3LXB1NTEyZE9OVzlYTUo4al9mYlh3TWdmSG5abi1aMHJIYWMySEZEcWE2V2xtX0VqVTE3ajluRmhDaXVmSkZENU1jRkNLSUp0Y3gzY3NfWlR5b21ma1o3MkcwS1JLUF9Ld19hOGNxLU5aeHZEWEdjanZkZUZrUmh1Qm1LSUlSUXhDd29HYnpuVkIwODhWYnRQSFYwTnFFcU82dUxhUnVz?oc=5",
+       "publisher": "Reuters Connect",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Palm Beach County Commission Approves $4.5 Million In Flood Relief For Homeowners",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRGdjS2dVeDhMRjhMdHJlbFlPWmJqU0wxUXVLektheGVyTTNZOVBFclNYakpYcUZvUHVtbGtOMHBybEZmYVhaYlNmZGxfNDJtSkswbzdQSk1JcEpwTDNvaUxaa0VJZEVCTE56N2RnRVU4c2FrVUJfdjNmSHI5WFZQYS1SZm9BVjJmRDk5YlpKQ09DeDgzWlFZVDBJaGpxODJhV3MwczVsTFN5ZGtUNzV6RXFPWQ?oc=5",
+       "publisher": "Town-Crier Newspaper",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "[1.0] Trinity Cyclone / Worldcutter - Master At Arms Duelist Build - League Starter to Endgame",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zV0JGVWNYa28zeGwxeWV2WjkxeElSRlBzQXVueFp4QnFnUFNCMmhUT0VwcWNZM1RSTFVWNFJsMDFrb0xrSnlaM1pGM2dsbEVVb0ZYcVpVVVA0c05sWVNDQ0VjMmhGSUpuVjZEZENtc2F0ekZfZDZoakF1ekYyQQ?oc=5",
+       "publisher": "Mobalytics",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Venezuela Earthquake: No Major Damage? Here's What Acting President Confirms | NewsX",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBETnNYbXlqcG9iRjdDTlZqbnRHS25WY09mOFNvMWpCZ2JVWGVZcHlydWtKUU85QTI4MEdGWHlqVy1PT0U4U2hlLVpDWmZUQ3laRzlrb2l3?oc=5",
+       "publisher": "YouTube",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "A 4.6-magnitude earthquake struck off Venezuela's coast, shaking Caracas and other areas, with acting President Delcy Rodriguez reporting no significant damage.",
+       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcXVoQloxenBYX3RKV3FoT200a1d2TGU3dnJHZi1JWERmRFF3aVdUSFl2cDM1UGtBLTg4YVNuZTZmWmI2OUdoTTlZbGpHbElrMkwwZEZhRmp6TXJ3QTVpQUtNXzYxS2ZTTHJiVUp0ZFd6OHhGRDNhUGdfZ3FvMDZmX3Z2bW9QWE5TdVNfN2x2alhwVWhKeE9vZFFpRTE3VEdLUGxTX0JsZl9DVkNQR2k5VVV3cDg3MUE3YUpzeG1JMkl0bFJGeXNHbFZmWF9RdFpLZnc?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "4.3-magnitude earthquake causes no damage or casualties in Venezuela",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6WlZtQ2w1eFpibmRKUGl0VzE5enFFSGdTQV9WOF9EMUdGLUExcmtjeFBNRjNTZ18yOFVZQ2VJV2FGUTBDWDkxY0hSeGJILXdya2pjODJB?oc=5",
+       "publisher": "YouTube",
+       "date": "2026-12-11",
+       "score": 0.0
+      }
+     ]
+    },
+    "food_ag": {
+     "label": "Farm & food shocks (drought, crop prices)",
+     "heat": 0.3,
+     "n": 81,
+     "why": "Drought conditions and USDA crop report revisions impact agricultural commodities.",
+     "headlines": [
+      {
+       "title": "Minnesota Vikings (@vikingnations)",
+       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVGh0S1F5UXZhV1BzV2tkMldkOVVpQ2JqUXFxM29kYmRUOEpZb3ZMd0g1cFBIaGtnZjRLQktzc1kyZFlZN1hram9CM0c1WWpLSktJdEc0SlVNWWhSWHlfcGxyN2pwa0RTX2tBZ3AzN1FlcVZhVldNSmpaam93TW9uZEZVcWo0YzdRODg3YXhuUnhUOGFvVXNlS251RFJiWlRSYVd5aGNMdlo3VngxQkxySjdjT1NjTUVuclpBU2Z5SUR0a2tYOWE1N0dzd3pIM29jSEE?oc=5",
+       "publisher": "Threads",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "ISLANDERS WAKEUP: Bo Horvat SNAPS Goal Drought but New York CONTINUE Power Play FAILS",
+       "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOLURMSGxMMlRlX19fLV9lTkY2N0pmeDBuZnNyZndveU81OFFuQUxSSklIV0xZUVRuRTlrMkVTTVVBSmVGamVPeUVKZXl6aWV0RVB1OVVERGQ5M2xsTlp2U3dWMWVfNlM0N3pSeE5MMVVGWmpNODlhTzNqX0lqbEtFZS1mb25tQkducGZFSDlJeG93eEgtVG01V0hzWE42MGlEc2cxY3pFdlpqdEVWeFlzME9vTlppQzl0U29kMDlIN0pEVUw1ZDNtdE1OQ3VCVTJtZjRXejBmSkhYcVY3Y0c1M0pad1lySmxPVERyYUIzOGJBaU1Jak1leHZEajZkZ1ZfRHhEVHM1U0ZtZk9rel9fTlUwRnp5RkpmXzlFR0VHZm8tTHhfeGhaUg?oc=5",
+       "publisher": "12newsnow.com",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "The drought is over! Jordan Mason gets the Vikings on the board! \ud83d\udd25",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PMnI3VHhrWWY2UXNDNEpRb2NvMklHNkRiVWg0eDN5ZXJETnFYY1N3NkVTQkRlQzI5VC1NczVwZ1ZCbXlfYXZPdzNEbXEydWNMLUZ1cWZB?oc=5",
+       "publisher": "YouTube",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Well, we are still officially snow free in Milwaukee. Our snow drought continues. We had a few snow showers in Jefferson county on Thursday morning (and even some freezing rain) but it changed to all rain by the time it reached the lakeshore. So we continue with no snow so far this season in Milwaukee. There is no snow in sight until maybe next week Wednesday, but that is a slight chance as of now. And even looking out towards Christmas Eve...mainly rain. #ElNi\u00f1o Posted: 9pm Thu. 12/10/26",
+       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMHZmbi1seXhpNWFuRGh5MGhGQVFndWxpMzJRVjk0UW5tck1wOWQ1MGpvRngwSHBqY0EtWWRyS0xlUDIzT2lFMDI3UFhvT2g4UUtNWE53c2pYTVhsbzVwYmlxZXR0am9VQlZlcEg5Sko3OHAyNGlHRlcwaFNfS25tQWNDaUZNdHoweGVyTWQzZFFUTTV1Y2ZkaG5oaG9wV1FQYmhDdGM0dTNtblh2WmNnMXktelJ3UjFpVW94QWdRdkpKMzhRZ19ybXJKRTBtbVM0V2QzQXVWOA?oc=5",
+       "publisher": "Facebook",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "The newest drought monitor was published today. Good news for Maine, as we are seeing real improvements in the drought, and we have more rain in the forecast. Click Watch Live at the link in our bio for the latest live news and updates.",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBbDdpME5nVGtaSUFuUVZUWjJTTGhaTEsyN1VtTG9mNHFaU3NZUEJ5eFVmYTdrMkhSNDJudU5UUGdsbXhTZGZGRFhzODh5Qm5zdUFZTnVR?oc=5",
+       "publisher": "Instagram",
+       "date": "2026-12-11",
+       "score": 0.0
+      },
+      {
+       "title": "Wallstedt pulled with 3:06 for a 6v5 and #mnwild just paid the price for it. Garland just broke a loooooooong goal drought dating back to last season with a loooooooong goal into an empty net. I believe that ends a 30-game goal drought for him. He's been good",
+       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DejU1QVRDN2JEV3lSTDd0a3BJbmlyTnVnZ2h5RDBNRlQtMFlRWFNhTENEUll2ejkyOWR0NnBDcmlnczM3Si1QdXZwemZZSmI3ZUQ3Vkx5SGdtUmlnNWtGa3lB?oc=5",
+       "publisher": "X",
+       "date": "2026-12-11",
+       "score": 0.0
+      }
+     ]
+    }
+   },
+   "events": [
+    {
+     "event": "US House Vote to Curb Iran War and Israeli Leadership Change",
+     "why": "Political shifts in the US and Israel signal potential de-escalation of the Iran conflict, removing geopolitical risk premiums from crude oil.",
+     "impacts": [
+      {
+       "target": "industry:Oil & Gas E&P",
+       "effect": -0.2
+      },
+      {
+       "target": "industry:Oil & Gas Integrated",
+       "effect": -0.2
+      },
+      {
+       "target": "industry:Airlines",
+       "effect": 0.2
+      }
+     ]
+    },
+    {
+     "event": "Hot US Inflation and Fed Rate Hike Expectations",
+     "why": "Elevated core inflation and continued hawkish Fed signals drive expectations of higher interest rates, pressuring high-multiple rate-sensitive assets.",
+     "impacts": [
+      {
+       "target": "sector:Technology",
+       "effect": -0.15
+      },
+      {
+       "target": "industry:Gold",
+       "effect": -0.2
+      },
+      {
+       "target": "industry:Banks - Diversified",
+       "effect": 0.1
+      }
+     ]
+    },
+    {
+     "event": "Nvidia Business Overhaul and AI Funding Scrutiny",
+     "why": "Growing investor skepticism regarding AI infrastructure financing and stricter regulatory/smuggling controls weigh heavily on high-flying tech chipmakers.",
+     "impacts": [
+      {
+       "target": "ticker:NVDA",
+       "effect": -0.3
+      },
+      {
+       "target": "industry:Semiconductors",
+       "effect": -0.25
+      },
+      {
+       "target": "industry:Semiconductor Equipment & Materials",
+       "effect": -0.2
+      }
+     ]
+    },
+    {
+     "event": "US-China Trade Truce Extension Ahead of Xi Meeting",
+     "why": "President Trump's announcement to extend the trade truce with China reduces near-term tariff and trade friction fears for global supply chains.",
+     "impacts": [
+      {
+       "target": "sector:Consumer Cyclical",
+       "effect": 0.15
+      },
+      {
+       "target": "industry:Auto Manufacturers",
+       "effect": 0.1
+      }
+     ]
+    },
+    {
+     "event": "India and Canada Advance Free Trade Agreement Discussions",
+     "why": "Renewed bilateral trade talks between India and Canada could open up critical resource and agricultural markets, boosting economic ties post-diplomatic tensions.",
+     "impacts": [
+      {
+       "target": "industry:Agricultural Inputs",
+       "effect": 0.1
+      },
+      {
+       "target": "industry:Chemicals",
+       "effect": 0.05
+      }
+     ]
+    }
+   ]
+  },
+  "requested": {},
+  "label_counts": {
+   "HOLD": 330,
+   "AVOID": 113,
+   "WATCH": 44,
+   "SELL": 8,
+   "BUY": 2,
+   "SHORT BUY": 47,
+   "LONG BUY": 56
+  }
+ }
+}
+05:47:27 WARNING could not save runlog_full.json privately: upload to private_files failed (500): {"code":"57014","details":null,"hint":null,"message":"canceling statement due to statement timeout"}

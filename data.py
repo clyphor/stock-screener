@@ -37,6 +37,45 @@ def _download(tickers, period):
     return out
 
 
+# price after / price before for share splits and consolidations. Yahoo sometimes doesn't adjust the history for a
+# split (e.g. Bank Alfalah's 2-for-1 in Feb 2026), which looks like a 50% crash and wrecks momentum, 52-week-high
+# and every other price-based number. Small bonus issues (e.g. 10%) can't be told apart from a normal day.
+SPLIT_RATIOS = [1 / 2, 1 / 3, 1 / 4, 1 / 5, 1 / 10, 2 / 3, 2, 3, 4, 5, 10]
+
+
+def fix_splits(close, volume):
+    """Find one-day moves that match a split ratio almost exactly and where the price then stays at the new level,
+    and rescale the earlier history (prices x ratio, volumes / ratio). Stocks only — coins and futures can't split."""
+    fixed = []
+    for t in close.columns:
+        if str(t).endswith(("-USD", "=F", "=X")) or str(t).startswith("^"):
+            continue
+        s = close[t].dropna()
+        if len(s) < 30:
+            continue
+        r = s / s.shift(1)
+        for i in range(1, len(s)):
+            x = r.iloc[i]
+            k = next((k for k in SPLIT_RATIOS if x == x and abs(x / k - 1) < 0.035), None)
+            if k is None:
+                continue
+            before, after = s.iloc[max(0, i - 5):i], s.iloc[i:i + 6]
+            if len(before) < 3 or len(after) < 3:
+                continue
+            # a split is a clean step: calm on both sides, no snap-back
+            if (before / s.iloc[i - 1] - 1).abs().max() > 0.15 or (after / s.iloc[i] - 1).abs().max() > 0.15:
+                continue
+            d = s.index[i]
+            close.loc[close.index < d, t] = close.loc[close.index < d, t] * k
+            if t in volume:
+                volume.loc[volume.index < d, t] = volume.loc[volume.index < d, t] / k
+            fixed.append(f"{t} {d.date()} x{k:.3g}")
+    if fixed:
+        print("adjusted price history for share splits Yahoo hadn't applied:", ", ".join(fixed))
+        diag.put("prices", splits_fixed=fixed[:30])
+    return close, volume
+
+
 def get_prices(tickers, period, batch=100, tries=4):
     """Return (close, volume) DataFrames. Downloads in batches and retries missing tickers."""
     got, todo = {}, list(dict.fromkeys(tickers))
@@ -70,6 +109,7 @@ def get_prices(tickers, period, batch=100, tries=4):
         stale = [t for t, d in last_valid.items() if d is not None and (close.index[-1] - d).days > 7]
         diag.put("prices", received=close.shape[1], last_date=str(close.index[-1].date()),
                  first_date=str(close.index[0].date()), stale=stale[:30])
+    close, volume = fix_splits(close, volume)
     return close[[t for t in tickers if t in close]], volume[[t for t in tickers if t in volume]]
 
 

@@ -245,6 +245,9 @@ function subTags(r){
   if (r.mo) { const k = r.mo==="Oversold" ? "oversold" : "overbought"; out.push(`<span class="chip ${r.mo==="Oversold"?"warn":"bad"}${st(k)}">${sx(k)}${r.mo}</span>`); }
   (r.dv||[]).forEach(t=>out.push(t==="Dividend at risk" ? `<span class="chip bad">${t}</span>` : `<span class="chip div-chip${st(...DVK[t]||[])}">${sx(...DVK[t]||[])}${t}${t!=="Dividend grower"&&r.dy!=null?` ${r.dy.toFixed(1)}%`:""}</span>`));
   if (r.wk || r.weakening) out.push(`<span class="chip bad">Weakening</span>`);
+  if (r.si) out.push(`<span class="chip good${st("smart")}" title="Famous investors holding it (latest 13F filings)">${sx("smart")}🏛 ${esc(r.sw&&r.sw[0]||"Famous investor")}${r.si>1?` +${r.si-1}`:""}${r.sn?" ↑":""}</span>`);
+  if (r.cb) out.push(`<span class="chip good${st("congress")}" title="Members of Congress disclosed buying it (last 120 days)">${sx("congress")}🏛 Congress bought${r.cb>1?" ×"+r.cb:""}</span>`);
+  else if (r.cs) out.push(`<span class="chip" title="Members of Congress disclosed selling it (last 120 days)">🏛 Congress sold${r.cs>1?" ×"+r.cs:""}</span>`);
   (r.flags||[]).forEach(f=>out.push(f==="REBOUND" ? `<span class="chip${st("rebound")}">${sx("rebound")}Rebound candidate</span>` : `<span class="chip">Take profit?</span>`));
   return out.join("");
 }
@@ -329,17 +332,19 @@ function lockedCard(r, i){
 /* ---- your preferences (chosen at sign-up, editable any time) ---- */
 const LABEL_OPTS = [["halal","Halal"],["dividend","Dividend stocks"],["highdiv","High dividend"],["divgrow","Dividend grower"],
   ["under","Undervalued"],["oversold","Oversold"],["overbought","Overbought"],["anbuy","Analysts BUY"],
-  ["sbuy","Short-term BUY"],["mbuy","Medium-term BUY"],["lbuy","Long-term BUY"],["rebound","Rebound setup"]];
+  ["sbuy","Short-term BUY"],["mbuy","Medium-term BUY"],["lbuy","Long-term BUY"],["rebound","Rebound setup"],
+  ["smart","Held by famous investors (US)"],["congress","Bought by Congress (US)"]];
 let PREF = (()=>{ try{ return JSON.parse(localStorage.getItem("prefs")||"null") || null; }catch(e){ return null; } })()
   || {markets:["US","ASX","PSX"], categories:["stocks","commodities","crypto"], labels:[], onboarded:false};
 function hasLabel(r, k){
   const dv = r.dv||[], h = hzOf(r);
   return {halal:r.hl==="HALAL", dividend:dv.includes("Dividend")||dv.includes("High dividend"), highdiv:dv.includes("High dividend"),
     divgrow:dv.includes("Dividend grower"), under:r.va==="Undervalued", oversold:r.mo==="Oversold", overbought:r.mo==="Overbought",
-    anbuy:analystLabel(r)==="BUY", sbuy:h[0]==="BUY", mbuy:h[1]==="BUY", lbuy:h[2]==="BUY", rebound:(r.flags||[]).includes("REBOUND")}[k] || false;
+    anbuy:analystLabel(r)==="BUY", sbuy:h[0]==="BUY", mbuy:h[1]==="BUY", lbuy:h[2]==="BUY", rebound:(r.flags||[]).includes("REBOUND"),
+    smart:(r.si||0)>0, congress:(r.cb||0)>0}[k] || false;
 }
 const DVK = {"Dividend":["dividend"], "High dividend":["dividend","highdiv"], "Dividend grower":["divgrow"]};
-const CHIP_LABELS = ["halal","under","oversold","overbought","dividend","highdiv","divgrow","rebound"];   // already shown as a chip (starred there)
+const CHIP_LABELS = ["halal","under","oversold","overbought","dividend","highdiv","divgrow","rebound","smart","congress"];   // already shown as a chip (starred there)
 function myLabelChips(r){ return (PREF.labels||[]).filter(k=>!CHIP_LABELS.includes(k) && hasLabel(r,k)).map(k=>`<span class="chip mylab">★ ${LABEL_OPTS.find(x=>x[0]===k)[1]}</span>`).join(""); }
 function openSetup(first){
   const ck = (name, v, l, on) => `<label class="ck"><input type="checkbox" name="${name}" value="${v}" ${on?"checked":""}> ${l}</label>`;
@@ -988,6 +993,8 @@ const SORTS = {
     [k+"_watch", {l:`${n}: WATCH first`, f:(a,b)=>(WORDER[tfLabel(a,i)]??5)-(WORDER[tfLabel(b,i)]??5) || b.score-a.score}],
     [k+"_avoid", {l:`${n}: AVOID / SELL first`, f:(a,b)=>(LORDER[tfLabel(b,i)]??5)-(LORDER[tfLabel(a,i)]??5) || a.score-b.score}]])),
   an:{l:"Analyst score", f:(a,b)=>(b.an??-1)-(a.an??-1)},
+  si:{l:"Most famous investors (US)", f:(a,b)=>(b.si||0)-(a.si||0) || (b.sn?1:0)-(a.sn?1:0) || b.score-a.score},
+  cg:{l:"Most Congress buys (US)", f:(a,b)=>((b.cb||0)-(b.cs||0))-((a.cb||0)-(a.cs||0)) || b.score-a.score},
   ml:{l:"Price model", f:(a,b)=>b.parts.ml-a.parts.ml},
   fundamental:{l:"Fundamentals", f:(a,b)=>b.parts.fundamental-a.parts.fundamental},
   news:{l:"Company news", f:(a,b)=>(b.ns??-9)-(a.ns??-9)},
@@ -1000,14 +1007,14 @@ const SORTS = {
   dy:{l:"Dividend yield (highest first)", f:(a,b)=>(b.dy??-1)-(a.dy??-1)},
   vu:{l:"Most undervalued (estimate)", f:(a,b)=>(b.vu??-9)-(a.vu??-9)},
 };
-const DEF = () => ({hal:"", div:"", val:"", mo:"", dymin:"", dymax:"", hz:[], mk:[], flg:[], sig:[], sec:[], smin:"", smax:"", parts:{}, pemin:"", pemax:"", rmin:"", rmax:"", rsimin:"", rsimax:"",
+const DEF = () => ({hal:"", div:"", val:"", mo:"", sm:"", dymin:"", dymax:"", hz:[], mk:[], flg:[], sig:[], sec:[], smin:"", smax:"", parts:{}, pemin:"", pemax:"", rmin:"", rmax:"", rsimin:"", rsimax:"",
   cap:"", news:"", macro:"", good:[], bad:[], tags:[], sort:"score", vqmin:{}});
 const FS = {};
 function getF(){ if(!FS[M]){ try{ FS[M] = Object.assign(DEF(), JSON.parse(localStorage.getItem("f_"+M)||"{}")); }catch(e){ FS[M]=DEF(); } FS[M].sig = FS[M].sig||[]; } return FS[M]; }
 function saveF(){ try{ localStorage.setItem("f_"+M, JSON.stringify(FS[M])); }catch(e){} }
 const num = v => v===""||v==null ? null : Number(v);
 function activeCount(F){ let n=0;
-  if(F.sig.length) n++; if(F.mylab) n++; if((F.flg||[]).length) n++; if((F.hz||[]).length) n++; if(F.hal) n++; if(F.div) n++; if(F.val) n++; if(F.mo) n++; if(F.dymin!==""||F.dymax!=="") n++; if((F.mk||[]).length) n++; if(F.sec.length) n++; if(F.smin!==""||F.smax!=="") n++;
+  if(F.sig.length) n++; if(F.mylab) n++; if((F.flg||[]).length) n++; if((F.hz||[]).length) n++; if(F.hal) n++; if(F.div) n++; if(F.val) n++; if(F.mo) n++; if(F.sm) n++; if(F.dymin!==""||F.dymax!=="") n++; if((F.mk||[]).length) n++; if(F.sec.length) n++; if(F.smin!==""||F.smax!=="") n++;
   n += Object.values(F.parts).filter(v=>v>0).length; n += Object.values(F.vqmin).filter(v=>v>0).length;
   if(F.pemin!==""||F.pemax!=="") n++; if(F.rmin!==""||F.rmax!=="") n++; if(F.rsimin!==""||F.rsimax!=="") n++;
   if(F.cap) n++; if(F.news) n++; if(F.macro) n++; n += F.good.length?1:0; n += F.bad.length?1:0; n += F.tags.length?1:0; return n; }
@@ -1020,6 +1027,10 @@ function passes(r, F){
   if (F.hal==="NOT HALAL" && r.hl!=="NOT HALAL") return false;
   if (F.val && r.va!==F.val) return false;
   if (F.mo==="none" ? !!r.mo : F.mo && r.mo!==F.mo) return false;
+  if (F.sm==="si" && !r.si) return false;
+  if (F.sm==="sinew" && !r.sn) return false;
+  if (F.sm==="cg" && !r.cb) return false;
+  if (F.sm==="cgs" && !r.cs) return false;
   const dv = r.dv||[];
   if (F.div==="pays" && !(r.dy>0)) return false;
   if (F.div==="div" && !(dv.includes("Dividend")||dv.includes("High dividend"))) return false;
@@ -1080,6 +1091,8 @@ function drawPanel(){
    <div class="fg"><span class="fl">Time horizon</span>${pills("hz",[["S","Short-term BUY"],["M","Medium-term BUY"],["L","Long-term BUY"],["SW","Short WATCH"],["LW","Long WATCH"]],F.hz||[])}</div>
    <div class="fg"><span class="fl">Shariah (halal)</span>${one("hal",[["","Any"],["HALAL","Halal only"],["OK","Halal + doubtful"],["NOT HALAL","Not halal"]],F.hal||"")}</div>
    ${A?"":`<div class="fg"><span class="fl">Valuation (estimate)</span>${one("val",[["","Any"],["Undervalued","Undervalued"],["Fairly valued","Fairly valued"],["Overvalued","Overvalued"]],F.val||"")}</div>`}
+   ${A?"":`<div class="fg"><span class="fl">Smart money (US stocks)</span>${one("sm",[["","Any"],["si","Held by a famous investor"],["sinew","Famous investor bought or added last quarter"],["cg","Bought by Congress (120 days)"],["cgs","Sold by Congress (120 days)"]],F.sm||"")}
+     <div class="mute" style="margin-top:4px">From funds' quarterly 13F filings (Buffett, Ackman, Burry, Druckenmiller…) and US House trade disclosures. Both arrive weeks after the trades.</div></div>`}
    <div class="fg"><span class="fl">Momentum</span>${one("mo",[["","Any"],["Oversold","Oversold"],["Overbought","Overbought"],["none","Neither"]],F.mo||"")}</div>
    ${A?"":`<div class="fg"><span class="fl">Dividends</span>${one("div",[["","Any"],["pays","Pays a dividend"],["div","Dividend stock"],["high","High dividend"],["grow","Dividend grower"],["safe","Dividend, not at risk"],["none","No dividend"]],F.div||"")}
      <div style="margin-top:6px">${rng("dymin","dymax","min yield % e.g. 3","max")}</div>
@@ -1099,7 +1112,7 @@ function drawPanel(){
    <div class="fg"><span class="fl">RSI (14 day)</span>${rng("rsimin","rsimax","min","max e.g. 70")}<div class="mute" style="margin-top:4px">Under 30 = oversold, over 70 = overbought.</div></div>
    ${MINE(M)||M==="COM"?"":`<div class="fg"><span class="fl">Market cap</span>${one("cap",caps,F.cap)}</div>`}
    ${tags.length?`<div class="fg"><span class="fl">Must have all of these tags</span>${pills("tags",tags.map(x=>[x,x]),F.tags)}</div>`:""}
-   <div class="fg"><label>Sort by</label><select onchange="setF('sort',this.value)">${Object.entries(SORTS).filter(([k])=>!(A&&["fundamental","pe_lo","dy","vu","an","a_buy","a_watch","a_avoid"].includes(k))&&!(M==="COM"&&k==="mcap")).map(([k,v])=>`<option value="${k}" ${F.sort===k?"selected":""}>${v.l}</option>`).join("")}</select></div>
+   <div class="fg"><label>Sort by</label><select onchange="setF('sort',this.value)">${Object.entries(SORTS).filter(([k])=>!(A&&["fundamental","pe_lo","dy","vu","an","a_buy","a_watch","a_avoid","si","cg"].includes(k))&&!(M==="COM"&&k==="mcap")).map(([k,v])=>`<option value="${k}" ${F.sort===k?"selected":""}>${v.l}</option>`).join("")}</select></div>
    <div class="fact"><button onclick="resetF()">Clear all</button><button class="pri" onclick="$('fpanel').classList.remove('open');window.scrollTo({top:$('count').offsetTop-60,behavior:'smooth'})">Show ${rowsFor(M).filter(r=>passes(r,F)).length} ${MINE(M)?"":NOUN(M)}</button></div>`;
 }
 function tog(g,v){ const F=getF(); const a=F[g]; const i=a.indexOf(v); i>=0?a.splice(i,1):a.push(v); saveF(); render(); }
@@ -1113,7 +1126,7 @@ $("freset").onclick = resetF;
 /* Sort dropdown: options that make sense for the open tab */
 function fillSort(key){
   const A = ASSET(M) && !MINE(M);
-  const ks = Object.keys(SORTS).filter(k=>!(A&&["fundamental","pe_lo","dy","vu","an","a_buy","a_watch","a_avoid"].includes(k)) && !(M==="COM"&&k==="mcap"));
+  const ks = Object.keys(SORTS).filter(k=>!(A&&["fundamental","pe_lo","dy","vu","an","a_buy","a_watch","a_avoid","si","cg"].includes(k)) && !(M==="COM"&&k==="mcap"));
   $("sortsel").innerHTML = ks.map(k=>`<option value="${k}" ${k===key?"selected":""}>${SORTS[k].l}</option>`).join("");
 }
 
@@ -1264,6 +1277,7 @@ async function openStock(t, push=true){
 
   ${ASSET(d.market)?"":valuationSection(d)}
   ${ASSET(d.market)?"":analystWhy(d)}
+  ${d.market==="US"?smartMoney(d):""}
 
   ${ASSET(d.market)?"":dividendSection(d)}
 
@@ -1346,6 +1360,30 @@ function analystTrend(d){
     <div class="mute" style="font-size:11px;margin-top:2px">Source: Finnhub</div></div>`;
 }
 /* Why analysts rate it the way they do: rating changes (Yahoo), analyst headlines, AI summary, target range */
+/* Famous investors (13F), Congress trades (House PTRs), official 8-K filings — US stocks */
+function smartMoney(d){
+  const sm = d.smart || {}, inv = sm.investors||[], cg = sm.congress||[], fl = sm.filings||[];
+  const act = x => x.status==="NEW" ? `<b class="good">New position</b>` : x.status==="ADDED" ? `<b class="good">Added${x.chg!=null?" +"+Math.round(x.chg)+"%":""}</b>`
+    : x.status==="TRIMMED" ? `<b class="bad">Trimmed${x.chg!=null?" "+Math.round(x.chg)+"%":""}</b>` : x.status==="SOLD OUT" ? `<b class="bad">Sold out</b>` : `<span class="mute">No change</span>`;
+  const period = inv[0]?.period, filed = inv[0]?.filed;
+  const invHtml = inv.length ? `<div class="fl" style="font-size:13px;font-weight:600">Famous investors</div>
+    <table class="ft" style="margin-top:4px">${inv.map(x=>`<tr><td><b>${esc(x.who)}</b>${x.broad?`<div class="mute" style="font-size:11px">holds hundreds of stocks</div>`:""}</td>
+      <td style="text-align:right">${x.status==="SOLD OUT"?"":`${x.pct}% of portfolio${x.rank?` <span class="mute">(#${x.rank})</span>`:""}`}<div style="font-size:12px">${act(x)} <span class="mute">last quarter</span></div></td></tr>`).join("")}</table>
+    <div class="mute" style="font-size:11px;margin-top:2px">From their 13F filings: holdings on ${esc(period||"–")}, filed ${esc(filed||"–")}. Shows long US stock positions only, up to 4½ months old.</div>`
+    : `<div class="mute" style="font-size:13px">None of the ${23} famous funds we follow held it at their last quarterly filing.</div>`;
+  const amt = x => esc((x.amount||"").replace(/\s+/g," "));
+  const cgHtml = cg.length ? `<div class="fl" style="font-size:13px;font-weight:600;margin-top:12px">Congress trades (last 120 days)</div>
+    <table class="ft" style="margin-top:4px">${cg.map(x=>`<tr><td><b>${esc((x.who||"").replace(/^Hon\.\s*/,""))}</b> <span class="mute">${esc(x.district||"")}</span>
+        <div class="mute" style="font-size:12px">traded ${esc(x.date||"–")} · disclosed ${esc(x.filed||"–")}${x.owner&&x.owner!=="self"?` · ${esc(x.owner)}`:""}</div></td>
+      <td style="text-align:right"><b class="${x.type==="P"?"good":String(x.type).startsWith("S")?"bad":""}">${x.type==="P"?"Bought":String(x.type).startsWith("S")?"Sold":esc(x.type)}${x.option?" (options)":""}</b>
+        <div class="mute" style="font-size:12px">${amt(x)}</div>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener" style="font-size:12px;color:var(--acc)">filing</a>`:""}</td></tr>`).join("")}</table>
+    <div class="mute" style="font-size:11px;margin-top:2px">US House disclosures under the STOCK Act — filed up to 45 days after the trade, amounts are ranges. Senate not included.</div>` : "";
+  const flHtml = fl.length ? `<div class="fl" style="font-size:13px;font-weight:600;margin-top:12px">Official filings (SEC 8-K, last 30 days)</div>
+    ${fl.map(x=>`<div class="news"><a href="${esc(x.url)}" target="_blank" rel="noopener">${x.items.length?x.items.map(([i,l])=>`<span class="${["1.03","4.02","3.01","2.04"].includes(i)?"bad":""}">${esc(l)}</span>`).join(" · "):"Company announcement"}</a>
+      <div class="mute">${esc(x.form)} · ${esc(x.date)}${x.important?" · important":""}</div></div>`).join("")}` : "";
+  return `<div class="sec"><h3>Smart money &amp; filings</h3>${invHtml}${cgHtml}${flHtml}</div>`;
+}
+/* Why analysts rate it */
 function analystWhy(d){
   const w = d.analyst_why || {}, a = d.analysts || {}, c = CUR(d.market);
   const lab = analystLabel({am:a.mean, anr:a.n});

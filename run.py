@@ -24,7 +24,8 @@ import assets
 LIST_COLS = ["market", "name", "sector", "price", "score", "ml", "fundamental", "news", "peers", "macro", "macro_raw",
              "mcap", "news_sent", "events", "value", "quality", "growth", "health", "f_score", "flags", "red_flags",
              "hz_short", "hz_long", "halal", "div_yield", "div_tags", "momentum_tag", "val_tag", "val_up", "analyst", "analyst_mean", "analyst_n", "weakening", "requested",
-             "fwd_pe", "ret_63", "rsi_14", "news_count", "reasons", "signal"]
+             "fwd_pe", "ret_63", "rsi_14", "news_count", "reasons", "signal",
+             "si_n", "si_who", "si_new", "cg_buy", "cg_sell"]
 import stability
 import tracked
 import macro
@@ -107,6 +108,7 @@ def red_flags(df):
     for t, r in df.iterrows():
         evs = r.get("events") if isinstance(r.get("events"), list) else []
         f = [__import__("events").LABEL[k] for k in evs if k in RED_FLAG_EVENTS]
+        f += [x for x in (r.get("sec_red") if isinstance(r.get("sec_red"), list) else []) if x not in f]   # 8-K filings
         # A sector-wide/political headwind blocks BUY (see "macro_ok") and shows as a tag, but is not a
         # company red flag: it shouldn't by itself tell you to sell a company whose own picture is fine.
         if pd.notna(r["altman_z"]) and r["altman_z"] < 1.8 and pd.notna(r["f_score"]) and r["f_score"] <= 3:
@@ -153,7 +155,8 @@ LONG_LABELS = {
 # are usually temporary for a strong company — they block the short/medium BUY but not the 12-month view.
 SEVERE_FLAGS = {"Financial distress risk", "Profit doesn't cover interest", "Heavy share dilution"} | {
     __import__("events").LABEL[k] for k in ("bankruptcy", "debt", "trial_fail", "rejection", "capital_raise", "dividend_cut")
-    if k in __import__("events").LABEL}
+    if k in __import__("events").LABEL} | {"Bankruptcy filing (SEC)", "Restated financials (SEC)",
+                                             "Delisting notice (SEC)", "Debt default (SEC)"}
 
 
 def horizon_checks(df, model_ok, reds):
@@ -865,6 +868,12 @@ def run_market(name, cfg, demo, extras=(), extras_only=None):
             pick = list(df.sort_values("score", ascending=False).index[:60])   # top picks first (free: 250 calls/day)
             fmp = thirdparty.fmp_values(pick)
         df["analyst_trend"] = pd.Series({t: recs.get(t) for t in df.index}, dtype=object)
+        if name == "US" and not demo:   # famous investors' holdings, Congress trades, 8-K filings (all US-only)
+            try:
+                import smartmoney
+                smartmoney.build(df)
+            except Exception as e:
+                print("WARNING smart money skipped:", e)
         valuation_info(df, fund, fmp)
     else:
         df["val_tag"], df["val_up"], df["val_info"] = None, np.nan, None
@@ -1173,6 +1182,7 @@ def write_details(df, ex, market, outdir, only=None):
                          "high": _num(fund.at[t, "targetHighPrice"], 2) if "targetHighPrice" in fund else None},
             "analyst_trend": r.get("analyst_trend") if isinstance(r.get("analyst_trend"), list) else None,
             "analyst_why": r.get("an_why") if isinstance(r.get("an_why"), dict) else None,
+            "smart": r.get("smart") if isinstance(r.get("smart"), dict) else None,
             "momentum": r.get("momentum_tag") if isinstance(r.get("momentum_tag"), str) else None,
             "hz": {"short": r["hz_short"], "medium": r["signal"] if r["signal"] in ("BUY", "WATCH") else "AVOID" if r["signal"] in ("AVOID", "SELL") else "", "long": r["hz_long"]},
             "short_checks": [{"label": SHORT_LABELS[c], "pass": bool(ex["hshort"].at[t, c])} for c in ex["hshort"].columns],
@@ -1456,7 +1466,11 @@ def list_row(t, r):
              "vq": [round(float(r[k]) * 100) if pd.notna(r[k]) else None for k in ("value", "quality", "growth", "health")],
              "f": _num(r["f_score"], 1),
              "events": [__import__("events").LABEL[k] for k in (r["events"] if isinstance(r["events"], list) else [])][:4],
-             "reasons": r["reasons"]}
+             "reasons": r["reasons"],
+             **({"si": int(r["si_n"]), "sw": r["si_who"] if isinstance(r.get("si_who"), list) else [], "sn": bool(r.get("si_new"))}
+                if pd.notna(r.get("si_n")) and r.get("si_n") else {}),
+             **({"cb": int(r.get("cg_buy") or 0), "cs": int(r.get("cg_sell") or 0)}
+                if pd.notna(r.get("cg_buy")) and ((r.get("cg_buy") or 0) or (r.get("cg_sell") or 0)) else {})}
 
 
 def _main_extras(a, stats):

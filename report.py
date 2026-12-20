@@ -1373,7 +1373,7 @@ function smartMoney(d){
     : `<div class="mute" style="font-size:13px">None of the ${23} famous funds we follow held it at their last quarterly filing.</div>`;
   const amt = x => esc((x.amount||"").replace(/\s+/g," "));
   const cgHtml = cg.length ? `<div class="fl" style="font-size:13px;font-weight:600;margin-top:12px">Congress trades (last 120 days)</div>
-    <table class="ft" style="margin-top:4px">${cg.map(x=>`<tr><td><b>${esc((x.who||"").replace(/^Hon\.\s*/,""))}</b> <span class="mute">${esc(x.district||"")}</span>
+    <table class="ft" style="margin-top:4px">${cg.map(x=>`<tr><td><b>${esc((x.who||"").replace(/\b(Hon|Mr|Mrs|Ms|Dr)\.?(?=\s|$)/g,"").replace(/\s+/g," ").trim())}</b> <span class="mute">${esc(x.district||"")}</span>
         <div class="mute" style="font-size:12px">traded ${esc(x.date||"–")} · disclosed ${esc(x.filed||"–")}${x.owner&&x.owner!=="self"?` · ${esc(x.owner)}`:""}</div></td>
       <td style="text-align:right"><b class="${x.type==="P"?"good":String(x.type).startsWith("S")?"bad":""}">${x.type==="P"?"Bought":String(x.type).startsWith("S")?"Sold":esc(x.type)}${x.option?" (options)":""}</b>
         <div class="mute" style="font-size:12px">${amt(x)}</div>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener" style="font-size:12px;color:var(--acc)">filing</a>`:""}</td></tr>`).join("")}</table>
